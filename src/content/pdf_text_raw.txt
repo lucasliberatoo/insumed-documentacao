@@ -1,0 +1,6620 @@
+
+===== PDF 1 =====
+       CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+              Ana Clara de Oliveira Freitas
+
+            Ana Lívia Silva de Menezes Alves
+
+                     Isabelly da Cruz Almeida
+
+                  Kayki da Silva de Oliveira
+
+              Lucas Marcelo Liberato da Silva
+
+                Sara Delespostis Nascimento
+
+
+
+
+
+INSUMED: Sistema Web para a Informatização da Gestão
+
+  Operacional e Agendamento da Coleta Periódica de
+
+              Insumos para a Saúde
+
+
+
+
+
+                               Projeto Final apresentado como requisito parcial
+
+                            para obtenção da nota de conclusão de curso
+
+                            Técnico em  Informática em  Internet da Escola
+
+                            Técnica Estadual de Volta Redonda
+
+                              Professor  Orientador:  M.Sc.  Luciane  Carvalho
+
+                           Jasmin de Deus
+
+
+
+
+
+                              Volta Redonda, 2026
+
+===== PDF 2 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+              Ana Clara de Oliveira Freitas
+
+            Ana Lívia Silva de Menezes Alves
+
+                      Isabelly da Cruz Almeida
+
+                  Kayki da Silva de Oliveira
+
+              Lucas Marcelo Liberato da Silva
+
+                Sara Delespostis Nascimento
+
+
+
+INSUMED: Sistema Web para a Informatização da Gestão
+
+   Operacional e Agendamento da Coleta Periódica de
+
+              Insumos para a Saúde
+
+
+
+
+
+Projeto  Final apresentado como  requisito  parcial para obtenção da nota de
+
+conclusão de curso Técnico de Informática para Internet, da Escola Técnica
+
+Estadual de Volta Redonda – FAETEC. Aprovado pela Banca Examinadora
+
+abaixo assinada, com grau ________.
+
+
+      _____________________________________________________
+
+  Professora Mestre Luciane Carvalho Jasmin de Deus – Professor Orientador
+
+
+      _____________________________________________________
+
+                  Professor Mestre Anderson Evandro Simeão
+
+
+      _____________________________________________________
+
+              Professor Mestre Henrique Barbosa de Souza Júnior
+
+
+
+
+                     Volta Redonda, 10 de dezembro de 2026
+
+===== PDF 3 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+   INSUMED: Sistema Web para a Informatização da Gestão Operacional e
+
+         Agendamento da Coleta Periódica de Insumos para a Saúde
+
+
+
+
+Resumo
+
+
+     A gestão adequada de insumos para a saúde é essencial para garantir que pacientes que
+
+dependem de materiais como curativos e bolsas de colostomia recebam os produtos necessários
+
+de forma contínua. Entretanto, falhas no controle de estoque, na organização interna e na
+
+comunicação entre pacientes e unidades de saúde podem ocasionar atrasos e dificuldades no
+
+acesso aos insumos. Diante desse cenário, o presente trabalho teve como objetivo desenvolver o
+
+INSUMED, uma aplicação web voltada à informatização da gestão operacional e à organização do
+
+agendamento das coletas periódicas de insumos. Para compreender as dificuldades relacionadas
+
+ao acesso e à distribuição de insumos para a saúde, foi realizada uma pesquisa exploratória que
+
+apontou como principais dificuldades a identificação dos materiais disponíveis e às datas de
+
+retirada,  reforçando a  necessidade de uma  solução  centralizada. O desenvolvimento da
+
+plataforma  INSUMED,  focou  nas  funcionalidades como  envio  de  prescrições  médicas,
+
+gerenciamento de solicitações, controle de disponibilidade, agendamento de coletas, notificações,
+
+histórico das ações realizadas em cada solicitação, agenda com turnos e vagas, comprovante com
+
+QR Code,  retirada recorrente para uso contínuo e consulta aos pontos de atendimento. O
+
+processo de desenvolvimento foi estruturado com base na linguagem de modelagem UML e em
+
+metodologias e práticas ágeis de desenvolvimento de software, como Design Thinking e Scrum.
+
+Os  resultados  obtidos demonstram a  viabilidade da  solução  proposta,  evidenciada  pela
+
+implementação e integração de seus principais módulos. A plataforma possibilita centralizar
+
+informações relevantes para pacientes e unidades de saúde, contribuindo para a redução de
+
+falhas operacionais, a melhoria da comunicação e a organização da distribuição dos insumos.
+
+Conclui-se que o INSUMED apresenta potencial para otimizar a gestão e a distribuição de
+
+insumos médicos, proporcionando maior previsibilidade no atendimento e contribuindo para a
+
+continuidade do cuidado aos pacientes.
+
+
+
+Palavras-chave: Gestão de insumos. Saúde. Sistema web. Agendamento. Tecnologia.
+
+===== PDF 4 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+Abstract
+
+
+      The proper management of healthcare supplies is essential to ensure that patients who
+
+depend on materials such as wound dressings and colostomy bags receive the necessary products
+
+on a  continuous  basis.  However,  failures  in  inventory  control,  internal  organization, and
+
+communication between patients and healthcare facilities can lead to delays and difficulties in
+
+accessing these supplies. In this context, the present study aimed to develop INSUMED, a web
+
+application designed to computerize operational management and organize the scheduling of
+
+periodic healthcare supply collections. To understand the  difficulties related to access to and
+
+distribution of healthcare supplies, an exploratory study was conducted, which identified the main
+
+challenges as determining the availability of materials and checking collection dates, highlighting
+
+the need for a centralized solution. The development of the INSUMED platform focused on features
+
+such as medical prescription submission, request management,  availability control, collection
+
+scheduling, notifications, a history of the actions performed on each request, scheduling by shifts
+
+and available slots, receipts with QR codes, recurring pickups for continuous use, and access to
+
+information about healthcare service locations. The development process was structured around
+
+the  Unified Modeling Language (UML) and  agile software development methodologies and
+
+practices, such as Design Thinking and Scrum. The results demonstrate the feasibility of the
+
+proposed solution, as evidenced by the implementation and integration of its main modules. The
+
+platform enables the centralization of relevant information for patients and healthcare facilities,
+
+contributing  to  the  reduction  of  operational  failures,  improved communication, and  better
+
+organization of supply distribution. It is concluded that INSUMED has the potential to optimize the
+
+management and distribution of medical supplies, providing greater predictability in service delivery
+
+and contributing to the continuity of patient care.
+
+
+
+Keywords: Supply management. Healthcare. Web system. Scheduling. Technology.
+
+===== PDF 5 =====
+SUMÁRIO
+
+
+  1.​    Apresentação​                                                           6
+
+  2.​     Justificativa​                                                             7
+
+  3.​   Problema​                                                             10
+
+  4.​    Hipótese​                                                              10
+
+  5.​    Objetivo Geral​                                                         10
+
+  6.​    Objetivos específicos​                                                    10
+
+  7.​    Metodologias​                                                          11
+
+  7.1.​  UML​                                                                 12
+
+  7.1.1.​  Diagrama de Caso de Uso​                                               12
+
+  7.1.2.​  MER – Modelo de Entidade e Relacionamento​                              12
+
+  7.2.​  Design Thinking​                                                        13
+
+  7.3.​  Metodologia Ágil​                                                       14
+
+  7.3.1.​  Scrum​                                                              14
+
+  8.​   Cronograma​                                                           16
+
+  9.​    Softwares Semelhantes​                                                  17
+
+  10.​   Alternativas e implementação​                                             17
+
+  10.1.​   Alternativa escolhida​                                                  19
+
+  11.​  Plataforma de Hardware mínima recomendada.​                              19
+
+  11.1.​   Plataforma de Software recomendada.​                                    19
+
+  12.​  Diagrama de Caso de Uso do Sistema​                                       21
+
+  12.1. ​   Descrição dos Atores​                                                  22
+
+  12.2.​   Tabelas de Caso de Uso​                                                23
+
+  12.3.​   História do Usuário e Teste de Aceitação​                                  35
+
+  12.4.   Modelo de Acompanhamento da HU​                                     45
+
+  12.5.​  Modelo de Entidades e Relacionamentos​                                  47
+
+  13.​   Front End​                                                             48
+
+  13.1.​   Padrão de Design​                                                     48
+
+  13.1.1.​  Mapa de navegação;​                                                 50
+
+  13.1.2.​   Protótipo de tela​                                                    51
+
+  13.1.2.1.​   Apresentação das Telas​                                             51
+
+  13.1.2.2.​   Elementos do Design​                                               64
+
+===== PDF 6 =====
+       CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+ 13.1.2.2.1.​    Tipografia​                                                      64
+
+ 13.1.2.2.2.​    Cores​                                                         65
+
+ 13.1.2.2.3.​    Imagens​                                                       69
+
+ 13.1.3.​   Estrutura em HTML 5​                                                70
+
+ 13.1.4.​   Regras de Ouro​                                                     71
+
+ 14.​  Back End​                                                              82
+
+ 14.1.​   Arquitetura​                                                          83
+
+   14.1.1  Visão Geral  ​                                                       83
+
+    14.1.2 Padrão arquitetural:​                                                  83
+
+    14.1.3 Estrutura de pastas:​                                                   84
+
+    14.2 Banco de Dados​                                                       85
+
+    14.3 Documentação da API (endpoints)​                                        96
+
+    14.3.3 Exemplos de requisição e resposta​                                      96
+
+    14.4 Segurança​                                                           103
+
+    14.5 Tratamento de Erros e Códigos HTTP​                                      105
+
+    15.​  Considerações Finais​                                                 108
+
+16.​    Referências Bibliográficas​         ​          ​           ​           ​           ​           ​          109
+
+
+
+
+
+                                                                                    pág. 5
+
+===== PDF 7 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+  1.​  Apresentação
+
+
+      Os insumos médicos desempenham um papel fundamental na continuidade dos cuidados
+
+de saúde, especialmente para pacientes que dependem de materiais de uso contínuo, como
+
+bolsas coletoras, curativos e outros produtos necessários à manutenção de seus tratamentos.
+
+Para essas pessoas, o acesso aos insumos não representa uma necessidade eventual, mas uma
+
+demanda recorrente que acompanha sua rotina e exige que os materiais sejam disponibilizados
+
+periodicamente, de acordo com as prescrições e as necessidades individuais. Nesse processo, a
+
+continuidade do tratamento não depende apenas da existência dos produtos, mas também da
+
+organização das etapas que permitem ao paciente solicitá-los, acompanhar sua disponibilidade e
+
+realizar a retirada no momento adequado.
+
+
+     A distribuição desses materiais envolve uma relação constante entre pacientes e unidades
+
+de saúde, na qual diferentes informações precisam ser registradas, atualizadas e compartilhadas
+
+para que o atendimento aconteça de maneira organizada. Desde a apresentação da prescrição
+
+até a autorização e a definição da próxima retirada, é necessário que os envolvidos consigam
+
+acompanhar o andamento das  solicitações,  consultar  quais materiais foram autorizados e
+
+identificar a data e o local em que poderão ser retirados. Quando essas informações ficam
+
+dispersas ou dependem de registros manuais e canais de comunicação pouco integrados, tanto os
+
+profissionais responsáveis pela administração quanto os próprios pacientes podem encontrar
+
+dificuldades para acompanhar o processo, situação que favorece desencontros de informações,
+
+deslocamentos desnecessários e incertezas sobre a retirada dos insumos.
+
+
+     É nesse cenário que se insere o INSUMED, desenvolvido como uma aplicação web
+
+destinada a apoiar a gestão e a organização da coleta de insumos médicos. O sistema propõe
+
+reunir em um único ambiente  digital as principais etapas desse processo, permitindo que o
+
+paciente encaminhe sua prescrição e acompanhe suas solicitações, enquanto os profissionais
+
+responsáveis podem realizar as análises necessárias, organizar as autorizações e programar as
+
+coletas. Ao centralizar essas informações e estabelecer um fluxo de acompanhamento entre os
+
+diferentes perfis de usuário, a aplicação busca tornar a comunicação mais clara e proporcionar
+
+maior previsibilidade sobre as retiradas, contribuindo para a organização das atividades realizadas
+
+pelas unidades de saúde.
+
+
+     O desenvolvimento do INSUMED ocorreu no âmbito do Curso Técnico em Informática
+
+para Internet da rede FAETEC, na unidade Volta Redonda  - Amaury César Vieira, a partir da
+
+integração de conhecimentos  relacionados a áreas como  Design, Linguagem Técnica de
+
+Programação, Banco de Dados, Aplicações Web e Tecnologia da Informação. A concepção do
+
+projeto  foi orientada por uma investigação sobre as dificuldades presentes na gestão e na
+
+distribuição de insumos médicos, considerando as experiências de  profissionais da saúde,
+
+responsáveis pela administração e pacientes. Dessa forma, as necessidades identificadas durante
+                                                                                     pág. 6
+
+===== PDF 8 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+a pesquisa serviram de referência para a definição do problema, o levantamento dos requisitos e o
+
+desenvolvimento da solução tecnológica apresentada neste trabalho.
+
+
+https://forms.gle/ataiGrW5QN9vfQsT7
+
+
+
+  2.​   Justificativa
+
+
+     A  carência de insumos  básicos em unidades de saúde  brasileiras pode provocar
+
+interrupções no tratamento de pacientes, comprometendo a continuidade do cuidado e sua
+
+qualidade de  vida. A ausência de materiais essenciais, como curativos e bolsas coletoras,
+
+representa uma dificuldade significativa para pessoas que dependem desses recursos de maneira
+
+contínua e afronta preceitos  legais. Esse cenário evidencia a importância não apenas da
+
+disponibilização dos materiais, mas também da organização dos processos envolvidos em sua
+
+distribuição e retirada. A proposta do INSUMED surge, portanto, de uma necessidade social e
+
+operacional, buscando contribuir para a melhoria da gestão dessas atividades por meio de uma
+
+solução digital.
+
+
+     O direito à saúde no Brasil está consagrado pela Constituição Federal de 1988, que
+
+estabelece a saúde como um direito de todos e dever do Estado, garantindo a universalidade e a
+
+integralidade do atendimento (BRASIL, 1988,  art. 196). A Lei Orgânica da Saúde  (Lei nº
+
+8.080/1990) reforça essa diretriz ao determinar que cabe ao poder público assegurar a assistência
+
+terapêutica integral, incluindo o fornecimento de insumos necessários ao tratamento (BRASIL,
+
+1990). Entretanto, a garantia desse direito não se limita ao âmbito do sistema público. No setor
+
+privado,  regulado  pela  Agência  Nacional de Saúde  Suplementar  (ANS), também há a
+
+obrigatoriedade  de  cobertura  de  tratamentos e  materiais  essenciais,  conforme  diretrizes
+
+estabelecidas para os planos de saúde (BRASIL, 2000). Dessa forma, tanto no sistema público
+
+quanto no privado, observa-se a responsabilidade institucional na oferta e organização dos
+
+insumos necessários à continuidade do cuidado. Na prática, contudo, inúmeros casos evidenciam
+
+falhas na efetivação desse direito, especialmente no que se refere à gestão, organização e acesso
+
+às informações relacionadas à disponibilização de materiais de saúde, impactando diretamente a
+
+continuidade do tratamento dos pacientes. Reportagens recentes relatam pacientes ostomizados
+
+sem  recebimento  regular de  bolsas  coletoras,  ficando tempos sem insumos e sofrendo
+
+consequências físicas e psicológicas graves. Em Teresina (PI), pacientes denunciaram falta de
+
+bolsas, com agravos como queimaduras na pele e risco de infecção. Em Campo Grande (MS), um
+
+idoso ficou com feridas abertas e sem curativos básicos (gaze, pomada, óleo) por falta de material
+
+em duas unidades de saúde da família. Em Cuiabá (MT), um paciente ostomizado afirmou não
+
+receber materiais há meses, o que significaria gastar até R$ 1 000 mensais, sem nenhum tipo de
+
+aviso prévio, para adquirir insumos. Essas evidências de jornais (JC, HNT, InfoNews, Campo
+
+Grande News, Notibras etc.) e dados coletados diretamente (pesquisa de campo aqui conduzida)
+                                                                                     pág. 7
+
+===== PDF 9 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+mostram que não saber quando, onde ou mesmo se receberá os insumos é rotina para muitos
+
+pacientes.
+
+
+     O problema, portanto, não é apenas eventual falta de estoque, mas uma fragmentação de
+
+processos: prescrições fazem-se sem registro acessível da data futura de retirada; pacientes
+
+desconhecem se o material foi reposto; e unidades de saúde carecem de visibilidade integrada do
+
+estoque. Esse conjunto de falhas organizacionais está em desacordo com a legislação e provoca
+
+custos  indiretos  altos  (internações  prolongadas, abandono de tratamento, gastos pessoais
+
+elevados). Em suma, existe uma demanda social clara e uma lacuna operacional na gestão de
+
+insumos que justifica o desenvolvimento do INSUMED.
+
+
+     A literatura científica confirma os efeitos terríveis da descontinuidade no fornecimento de
+
+insumos, seja ela por alguns dias ou por meses. Estudos sobre assistência domiciliar e primária de
+
+saúde destacam que a ausência de materiais adequados (p. ex., curativos, sondas, bolsas de
+
+ostomia)  atrasa  cicatrização, aumenta  risco de  infecção e sobrecarrega o paciente e os
+
+profissionais (SILVA  et  al., 2025). Em revisão recente,  Silva  et  al. (2025) concluiu que a
+
+insuficiência frequente de materiais especializados compromete a recuperação do paciente,
+
+gerando  práticas improvisadas e  riscos  adicionais. Em contexto  brasileiro, associações de
+
+pacientes e profissionais de saúde apontam a precariedade do sistema de distribuição: a própria
+
+CGU identificou R$ 2,3 bilhões em insumos vencidos ou devolvidos em 2021–2022, reflexo de
+
+estoques mal geridos (BRASIL, CGU, 2025, p. 339-347). Adicionalmente, a pesquisa local indica
+
+que 100% dos usuários de insumos, a cada 8 entrevistados, conforme o Gráfico 1, relataram o
+
+desejo da  possibilidade de consultar informações sobre seus agendamentos pela  internet,
+
+enquanto 87,5%, conforme o Gráfico 2, responderam que, em algum momento, já esqueceram a
+
+data certa de retirada dos insumos (dados próprios).
+
+
+
+
+
+                                   Gráfico 1: Questionário INSUMED  ​
+
+                                          ​       Fonte: Elaborado pelos autores (2026)
+
+
+
+
+                                                                                     pág. 8
+
+===== PDF 10 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+                               Gráfico 2: Questionário INSUMED  ​
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+     A  falta de insumos leva indivíduos a improvisar com materiais inadequados (sacolas
+
+plásticas para ostomia, ataduras e curativos com panos, remédios caseiros etc.), comprometendo
+
+sua dignidade e segurança (INFONEWSS, 2024). Muitas vezes, famílias chegam a escolher entre
+
+alimentação e compra de material, num claro conflito de necessidades básicas. Diante desse
+
+cenário, uma solução como o INSUMED ganha respaldo científico e social ao visar a mitigação
+
+desses impactos, promovendo eficiência na gestão de insumos.
+
+
+     O projeto INSUMED propõe-se a ser inovador. O sistema foca na comunicação direta
+
+entre o serviço de saúde e o paciente na gestão das coletas de insumos. O INSUMED permitirá
+
+agendar a próxima data de retirada a cada atendimento, enquanto disponibiliza ao paciente uma
+
+consulta  on-line  de  seus  agendamentos  e  histórico  de  coletas.  Essa  combinação  de
+
+funcionalidades (agendamento flexível, visibilidade de estoque) não tem paralelo em iniciativas
+
+atuais. A originalidade reside justamente em promover a autonomia do paciente e a coordenação
+
+assistencial, integrando diferentes perfis de usuário em um único fluxo digital.
+
+
+     O INSUMED foi concebido para atuar dentro do módulo de dispensação ambulatorial de
+
+insumos. Limita-se, portanto, à gestão de coletas agendadas; emergências ficarão fora do escopo.
+
+É importante ressaltar que o sistema não abrange o estoque como um todo, ele apenas informa a
+
+disponibilidade e a quantidade do insumo cadastrado. A eficácia do sistema também depende da
+
+adesão dos usuários e da infraestrutura local (conectividade de internet). Reconhece-se que
+
+regiões muito remotas podem  ter dificuldades  iniciais. Além disso, questões legais (LGPD)
+
+restringem o tipo de informação processada: serão armazenados apenas os dados necessários ao
+
+atendimento (identificação do paciente, arquivo da prescrição, datas, quantidades e insumos), com
+
+acesso restrito por perfil, senhas criptografadas e campos opcionais para gênero e cor/raça, e todo
+
+dado sensível seguirá normas de privacidade. Finalmente, o projeto não garante a disponibilidade
+
+
+                                                                                     pág. 9
+
+===== PDF 11 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+física do material — ele organiza a entrega, mas depende dos gestores garantirem a compra
+
+adequada.
+
+
+       Assim, a pesquisa justifica-se por sua relevância social, científica e tecnológica, ao propor
+
+uma solução inovadora para um problema recorrente na assistência à saúde, contribuindo para o
+
+aprimoramento da gestão de insumos, para a continuidade do cuidado e para a melhoria da
+
+qualidade de vida dos pacientes.
+
+  3.​  Problema
+
+     O sistema de coleta e distribuição de insumos médicos apresenta deficiências estruturais,
+
+sendo, em muitos casos, obsoleto ou inexistente, conforme evidenciado pela pesquisa realizada.
+
+Observa-se que grande parte dos pacientes depende diretamente do recebimento desses insumos
+
+em períodos regulares para a manutenção da saúde e da qualidade de vida. No entanto, o
+
+controle e o registro desses materiais ainda são frequentemente realizados por meio de planilhas
+
+descentralizadas  e  anotações  manuais,  o  que  compromete  a  eficiência  operacional, a
+
+rastreabilidade, a organização do processo e, consequentemente, a própria vida dos pacientes.
+
+Além disso, verifica-se a recorrente indisponibilidade desses insumos em unidades de saúde
+
+próximas, muitas vezes sem aviso prévio. Como consequência, o paciente se desloca até o posto
+
+ou polo de coleta e, ao chegar ao local, não encontra o material necessário. Essa situação o
+
+obriga a retornar sem atendimento e, em muitos casos, a buscar alternativas por conta própria,
+
+como a aquisição do insumo, o que nem sempre é  viável. Dessa forma, a ausência de
+
+comunicação prévia agrava o problema e pode comprometer diretamente a continuidade do
+
+tratamento e a saúde do paciente.
+
+
+  4.​  Hipótese
+
+       Implementar uma aplicação web para gestão e agendamento da coleta de insumos
+
+médicos, como o INSUMED, a fim de reduzir falhas na distribuição, melhorar a comunicação entre
+
+unidades de saúde e pacientes e garantir maior continuidade no tratamento.
+
+
+  5.​  Objetivo Geral
+
+     O sistema INSUMED irá otimizar o controle de coleta e distribuição de insumos médicos,
+
+garantindo maior eficiência, agilidade e organização no atendimento às demandas de pacientes e
+
+unidades hospitalares.
+
+
+  6.​  Objetivos específicos
+
+    ●​  Permitir que o paciente solicite insumos enviando a prescrição médica (imagem ou PDF).
+
+    ●​  Implementar um sistema de cadastro e gestão de insumos médicos por posto de coleta.
+
+    ●​  Reduzir desperdícios com controle de entrada e saída na tabela de insumos.
+
+                                                                                   pág. 10
+
+===== PDF 12 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+    ●​  Estruturar um fluxo de autorização das solicitações em duas etapas (administrador e
+
+        autorizador).
+    ●​  Realizar o agendamento da coleta, com data, turno, local, protocolo de atendimento e
+
+       comprovante com QR Code.
+    ●​  Permitir que o paciente acompanhe o status das suas solicitações e agendamentos.
+
+    ●​  Exibir os pontos de coleta no mapa, com a distância a partir do CEP do paciente.
+
+    ●​  Vincular cada solicitação do paciente à unidade de saúde escolhida para a análise e a
+
+        retirada dos insumos.
+    ●​  Implementar controle de acesso por perfil (paciente, administrador de unidade,
+
+        administrador universal e autorizador).
+    ●​  Melhorar a comunicação entre pacientes, profissionais de saúde e postos de coleta.
+
+    ●​  Manter um histórico consultável das solicitações e coletas.
+
+
+    ●​  Controlar o estoque reservado para as coletas agendadas.
+
+    ●​  Permitir a retirada recorrente para pacientes em uso contínuo, com agendamento
+
+       automático dos próximos ciclos até que a prescrição fique fora da validade.
+    ●​  Garantir a prioridade legal na análise das prescrições (pessoas idosas, com deficiência e
+
+        gestantes).
+    ●​  Registrar quem retirou os insumos, permitindo a retirada por pessoas autorizadas pelo
+
+        paciente, por exemplo em casos de pessoas acamadas.
+
+
+
+  7.​  Metodologias
+
+     A metodologia corresponde ao conjunto de métodos, técnicas e procedimentos utilizados
+
+para orientar o desenvolvimento de uma pesquisa ou projeto. Sua finalidade é definir o caminho a
+
+ser percorrido para alcançar os objetivos propostos, assegurando organização, coerência e rigor
+
+científico em todas as etapas do trabalho.
+
+      No desenvolvimento de sistemas, a adoção de metodologias adequadas é fundamental
+
+para estruturar as atividades, facilitar a análise dos requisitos, organizar a modelagem e garantir
+
+maior eficiência na execução das etapas. Nesse contexto, podem ser utilizadas metodologias
+
+híbridas, que combinam abordagens tradicionais e ágeis, reunindo os benefícios de ambas. As
+
+metodologias tradicionais oferecem maior formalização, documentação e planejamento detalhado,
+
+enquanto  as   metodologias   ágeis  proporcionam   flexibilidade,  adaptação  contínua  e
+
+acompanhamento interativo.
+
+      Além disso, abordagens centradas no usuário, como o Design Thinking, contribuem para a
+
+compreensão das necessidades reais e para a criação de soluções mais eficazes e inovadoras.
+
+                                                                                    pág. 11
+
+===== PDF 13 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+Dessa forma, a combinação entre diferentes metodologias permite integrar análise, planejamento,
+
+modelagem, prototipação e gestão, tornando o processo de desenvolvimento mais completo,
+
+organizado e alinhado às demandas contemporâneas.
+
+
+   7.1. UML
+
+      Segundo Larman  (2007), a UML é uma  linguagem de modelagem  utilizada no
+
+desenvolvimento de  software  para  auxiliar na  análise e no  projeto  orientado a  objetos,
+
+possibilitando a representação visual dos componentes do sistema e de suas interações. Dessa
+
+forma, contribui para uma melhor compreensão, organização e comunicação entre os envolvidos
+
+no desenvolvimento do projeto. Nesse contexto, a UML foi utilizada neste trabalho para auxiliar na
+
+modelagem  do  sistema,  possibilitando uma  melhor  compreensão  de  sua  estrutura  e
+
+funcionamento. Foram elaborados diagramas que representam as funcionalidades do sistema e a
+
+organização dos dados, contribuindo para o desenvolvimento de forma mais clara e organizada.
+
+
+        7.1.1.  Diagrama de Caso de Uso
+
+
+     O Diagrama de Caso de Uso é um dos diagramas mais utilizados da UML. Sua finalidade
+
+é representar as funcionalidades de um sistema sob a perspectiva do usuário, demonstrando
+
+como os diferentes atores interagem com a aplicação. Segundo Larman (2004), os casos de uso
+
+descrevem o comportamento do sistema conforme percebido pelos atores externos, permitindo
+
+identificar os requisitos funcionais e compreender como o sistema atende às necessidades dos
+
+usuários.
+
+      Nesse diagrama, os atores representam os usuários ou sistemas externos que interagem
+
+com a  aplicação, enquanto os casos de uso representam as funcionalidades ou serviços
+
+disponibilizados pelo sistema. Essa representação facilita a identificação dos requisitos funcionais,
+
+auxilia na definição do escopo do projeto e  contribui para uma melhor compreensão das
+
+responsabilidades de cada ator, proporcionando uma visão geral das principais interações e
+
+funcionalidades do sistema.
+
+
+       7.1.2.  MER – Modelo de Entidade e Relacionamentos
+
+
+     O Modelo de Entidade e Relacionamento (MER), quando representado graficamente, é
+
+uma técnica de modelagem de dados utilizada para descrever a estrutura lógica de um banco de
+
+dados. Segundo Heuser (2009), o modelo entidade-relacionamento possibilita representar os
+
+dados de um sistema por meio de entidades, atributos e relacionamentos, servindo como base
+
+para o projeto conceitual de bancos de dados.
+
+
+
+                                                                                   pág. 12
+
+===== PDF 14 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+      Nesse modelo, as entidades representam objetos ou conceitos relevantes para o domínio
+
+estudado, os atributos descrevem suas características e os relacionamentos demonstram como
+
+essas entidades se conectam entre si. A utilização do MER é essencial para o planejamento de
+
+bancos de dados, pois contribui para a organização das informações, reduz a redundância de
+
+dados, favorece sua integridade e facilita o armazenamento e a recuperação das informações.
+
+
+
+  7.2    Design Thinking
+
+
+     O Design Thinking é uma abordagem metodológica centrada no ser humano, voltada ao
+
+desenvolvimento de produtos e serviços com base nas necessidades, desejos e limitações dos
+
+usuários. Seu principal objetivo é transformar problemas e desafios em soluções que gerem valor
+
+tanto para o cliente quanto para a organização.
+
+
+      Segundo Brown (2010), o Design Thinking é uma abordagem para a inovação que utiliza a
+
+sensibilidade e os métodos do design para atender às necessidades das pessoas, conciliando
+
+viabilidade tecnológica e estratégia de negócios. Nesse contexto, a metodologia favorece a
+
+criação  de  soluções  inovadoras  por  meio  da  integração  entre  empatia,  criatividade e
+
+experimentação.
+
+
+      De acordo com Liedtka (2018), o Design Thinking deve ser compreendido como uma
+
+abordagem colaborativa e interativa para a resolução de problemas complexos, estimulando as
+
+organizações a desenvolverem soluções centradas no usuário de forma ágil e inovadora.
+
+
+     O Design Thinking é estruturado em cinco etapas interdependentes, que orientam o
+
+desenvolvimento das soluções:
+
+
+Empatia: consiste na compreensão profunda das necessidades dos usuários, buscando identificar
+
+seus problemas, desejos e comportamentos por meio de observação, entrevistas e pesquisas.
+
+
+Definição: nessa fase, as informações coletadas são analisadas e organizadas com o objetivo de
+
+delimitar claramente o problema a ser resolvido.
+
+
+Ideação: corresponde à geração de ideias e possíveis soluções, utilizando técnicas criativas que
+
+estimulam a inovação e a colaboração entre os envolvidos.
+
+
+Prototipação: as ideias são transformadas em modelos ou protótipos, permitindo visualizar e
+
+testar as soluções de forma prática e acessível.
+
+
+Teste e Implementação: os protótipos são avaliados junto aos usuários, possibilitando ajustes e
+
+melhorias antes da implementação final da solução.
+
+
+                                                                                   pág. 13
+
+===== PDF 15 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+                            Figura 1 – Diagrama do Design Thinking ​
+
+   Fonte: https://files.cercomp.ufg.br/weby/up/1229/o/Captura_de_tela_2024-09-11_132956.png
+
+
+   7.3   Metodologia Ágil
+
+
+      As  metodologias  ágeis  constituem  um  conjunto  de  abordagens  voltadas  ao
+
+desenvolvimento iterativo e incremental de projetos. Surgiram como alternativa aos modelos
+
+tradicionais, oferecendo maior flexibilidade, rapidez e capacidade de adaptação a mudanças.
+
+Seu foco está na entrega contínua de valor, na colaboração entre os membros da equipe e na
+
+resposta rápida às alterações de requisitos. Em vez de seguir um processo rígido e linear, as
+
+metodologias ágeis promovem ciclos curtos de desenvolvimento, revisão e aprimoramento. Entre
+
+seus principais princípios destacam-se:
+
+ ● colaboração constante entre equipe e stakeholders;
+
+ ● adaptação a mudanças;
+
+ ● entregas frequentes e incrementais;
+
+ ● melhoria contínua;
+
+ ● foco na qualidade e na satisfação do usuário.
+
+Essas  características tornam as metodologias ágeis especialmente adequadas para projetos
+
+dinâmicos e sujeitos a mudanças ao longo do desenvolvimento.
+
+
+
+   7.3.1.  Scrum
+
+
+     O Scrum é uma das metodologias ágeis mais utilizadas no gerenciamento de projetos,
+
+especialmente no desenvolvimento de software. Trata-se de um framework que organiza o
+
+trabalho em ciclos curtos e iterativos, denominados sprints, geralmente com duração de duas a
+
+quatro semanas.
+
+                                                                                   pág. 14
+
+===== PDF 16 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+      Segundo Schwaber e Sutherland (2020), o Scrum é fundamentado na transparência, na
+
+inspeção e na adaptação, permitindo que as equipes acompanhem continuamente o progresso do
+
+projeto e realizem ajustes sempre que necessário para alcançar os objetivos estabelecidos.
+
+
+O Scrum baseia-se em três pilares fundamentais:
+
+
+    ●​  Transparência: todas as informações relevantes devem estar visíveis para os envolvidos;
+
+    ●​  Inspeção: o progresso deve ser monitorado regularmente para identificar desvios ou
+
+       oportunidades de melhoria;
+
+    ●​  Adaptação:  ajustes devem  ser  realizados sempre que necessário, com base nos
+
+        resultados das inspeções.
+
+
+     O acompanhamento das atividades é frequentemente realizado por meio de quadros
+
+visuais, como o Kanban, ou por ferramentas digitais, como o Trello, que permitem visualizar
+
+tarefas pendentes, em andamento e concluídas, facilitando a organização e a colaboração da
+
+equipe.
+
+
+
+
+
+                                 Figura 2 – Scrum Resumido
+
+                     Fonte: https://tecnologia.benner.com.br/2023/12/scrum
+
+
+       Para a construção do “Quadro Scrum”, conforme Figura 2, será utilizado a ferramenta
+
+Trello, que mostra o quadro em um monitor que é visível por qualquer membro da equipe cujo
+
+acesso pode ser compartilhado. É o local onde se apresenta todos os detalhes necessários para
+
+cada tarefa na forma de comentários, listas de verificação, datas de entrega e anexos.
+
+
+
+
+
+                                                                                   pág. 15
+
+===== PDF 17 =====
+                     CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+8.​  Cronograma
+
+
+
+
+
+                                                      Figura 3 – Exemplo de cronograma
+
+                                                              Fonte: Cronograma
+
+
+
+                                                                                                                                     pág. 16
+
+===== PDF 18 =====
+          CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+    9. SITES SEMELHANTES
+
+FUNCIONA  Insumed    Hospitalar   Reservio   Mychart3   SUS     CREMERJ5   Hospital
+LIDADES                   Distribuidor    2                             Digital4                   Albert
+                      a 1                                                               Einstein 6
+Cadastrar   X       X        X       X        X       X        X
+Usuário
+Realizar             X        X       X        X       X        X
+Login
+Solicitar    X       X                                           X
+Insumo
+Gerenciar   X                 X
+Insumos
+Autorizar
+Insumos
+Emitir              X        X       X        X       X        X
+Notificações
+Agendamen                   X                                 X
+to de Coleta
+Visualizar            X        X       X        X
+Histórico
+Localizar            X        X                X                X
+Pontos  de
+Coleta
+                               Quadro 1 – Sites Semelhantes
+
+    10. Alternativas de implementação
+
+FUNCIONALIDADES       BÁSICA             INTERMEDIÁRIA      AVANÇADA
+CADASTRAR USUÁRIO    X                X                X
+REALIZAR LOGIN        X                X                X
+SOLICITAR INSUMOS     X                X                X
+GERENCIAR INSUMOS                      X                X
+AUTORIZAR INSUMOS                      X                X
+EMITIR NOTIFICAÇÕES                                      X
+AGENDAMENTO     DE  X                X                X
+COLETA
+VISUALIZAR HISTÓRICO                                      X
+LOCALIZAR PONTOS DE                                    X
+COLETA
+PRAZO                  1 MÊS               3 MESES             5 MESES
+INVESTIMENTO          R$ 6.720,00          R$ 20.160,00         R$ 33.600,00
+
+                          Quadro 2 – Alternativas de Implementação
+
+
+
+
+
+      1 Hospitalar Distribuidora
+
+      2 Reservio | Software grátis de agendamento online
+
+      3 MyChart | MyChart is Epic
+
+      4 Meu SUS Digital
+
+      5 Portal Médico | CREMERJ
+
+      6 Hospital Albert Israelita
+
+                                                                                        pág. 17
+
+===== PDF 19 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+Memória de Cálculo
+
+Para estimar o custo de desenvolvimento da aplicação, foram consideradas três alternativas de
+
+complexidade e duração: básica, intermediária e avançada. A estimativa utiliza como referência
+
+uma equipe composta por seis desenvolvedores, com dedicação de oito horas semanais por
+
+integrante, e o valor de R$ 35,00 por hora de trabalho de um programador júnior.
+
+
+Alternativa 1: Básico
+
+
+    ●​  Total de horas dedicadas ao projeto por semana: 8h
+
+    ●​  Total de semanas previstas para o desenvolvimento da alternativa: 4 semanas
+
+    ●​  Total de desenvolvedores: 6
+
+    ●​  Valor do salário hora do programador júnior: R$ 35,00
+
+
+Alternativa 2: Intermediário
+
+    ●​  Total de horas dedicadas ao projeto por semana:8h
+
+    ●​  Total de semanas previstas para o desenvolvimento da alternativa: 12 semanas
+
+    ●​  Total de desenvolvedores: 6
+
+    ●​  Valor do salário hora do programador júnior: R$ 35,00
+
+
+Alternativa 3: Avançada
+
+    ●​  Total de horas dedicadas ao projeto por semana:8h
+
+    ●​  Total de semanas previstas para o desenvolvimento da alternativa: 20 semanas
+
+    ●​  Total de desenvolvedores: 6
+
+    ●​  Valor do salário hora do programador júnior: R$ 35,00
+
+
+
+      Os   valores   apresentados   representam   estimativas  dos   custos   relacionados
+
+exclusivamente à mão de obra necessária para o desenvolvimento da aplicação. Não estão
+
+incluídas despesas adicionais, como hospedagem, domínio, infraestrutura de servidores, serviços
+
+de banco de dados, manutenção, suporte técnico e eventuais custos operacionais necessários à
+
+disponibilização contínua do sistema.
+
+
+      Dessa forma, a memória de cálculo permite visualizar como o tempo de desenvolvimento
+
+e a dedicação da equipe influenciam o investimento estimado para a construção de uma aplicação
+
+web. As três alternativas representam diferentes períodos de dedicação ao projeto, mantendo
+
+constantes o tamanho da equipe e o valor da hora de trabalho.
+
+
+
+
+
+                                                                                   pág. 18
+
+===== PDF 20 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+   10.1   Alternativa Escolhida
+
+
+     A Alternativa 3  foi escolhida por possibilitar o desenvolvimento de uma solução mais
+
+completa, segura, confiável e eficiente, considerando a relevância do sistema e sua aplicação no
+
+contexto da saúde. Por se tratar de uma ferramenta destinada à gestão e ao agendamento da
+
+entrega de materiais de saúde, é fundamental garantir rigor técnico, qualidade no desenvolvimento
+
+e consistência nas funcionalidades implementadas, uma vez que falhas no sistema podem
+
+comprometer o  controle dos insumos e  prejudicar o acesso dos pacientes aos materiais
+
+necessários. O maior prazo de desenvolvimento permite dedicar mais tempo à análise de
+
+requisitos, à modelagem, à prototipação, aos testes e à validação das funcionalidades, reduzindo
+
+a ocorrência de erros e aumentando a confiabilidade da aplicação. Dessa forma, embora exija um
+
+investimento maior de tempo e recursos, a alternativa avançada apresenta-se como a mais
+
+adequada para atender integralmente às necessidades identificadas, buscando solucionar o
+
+problema de forma  efetiva e  proporcionar maior segurança, organização e  eficiência aos
+
+processos envolvidos.
+
+
+   11.  Plataforma de Hardware Mínima Recomendada.
+
+
+     O  sistema  utiliza como  servidor um ambiente em nuvem baseado em  Node.js,
+
+responsável pela execução do backend da aplicação, garantindo o processamento das requisições
+
+e a comunicação com o banco de dados.
+
+
+     A hospedagem é realizada na plataforma Vercel, que oferece infraestrutura em nuvem,
+
+integração com repositórios no GitHub e suporte à implantação contínua (deploy), facilitando a
+
+publicação e a atualização da aplicação web. A plataforma permite disponibilizar o sistema por
+
+meio de uma URL pública, contribuindo para o acesso dos usuários às funcionalidades do
+
+INSUMED.
+
+
+     O registro de domínio pode ser realizado por meio do Registro.br, responsável pelos
+
+domínios  “.br”, permitindo que o sistema seja acessado por um endereço personalizado na
+
+internet. Alternativamente, podem ser utilizados serviços como GoDaddy ou Namecheap.
+
+
+Requisitos Mínimos:
+
+Para usuários (acesso via navegador)
+
+Processador: Dual-Core de 2,0 GHz ou superior;
+
+Memória RAM: 4 GB;
+
+Armazenamento: pelo menos 500 MB livres;
+
+Conexão com a internet: banda larga estável de, no mínimo, 10 Mbps.
+
+
+                                                                                   pág. 19
+
+===== PDF 21 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+   11.1.   Plataforma de Software Recomendada.
+
+Sistema operacional:
+
+-Windows 10 ou superior;
+
+- Distribuições Linux atualizadas;
+
+- macOS 11 ou superior;
+
+- Android 10 ou superior;
+
+- iOS 15 ou superior.
+
+
+Navegadores compatíveis (versões atualizadas):
+
+- Google Chrome
+
+- Mozilla Firefox
+
+- Microsoft Edge
+
+- Safari
+
+- Brave
+
+- Opera
+
+
+
+
+
+                                                                                   pág. 20
+
+===== PDF 22 =====
+                      CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+   12.  Diagrama de Caso de Uso do Sistema;
+
+     O diagrama a seguir representa as funcionalidades do INSUMED do ponto de vista dos seus atores. Ele reúne 25 casos de uso, dentro da
+
+fronteira do sistema, e seis atores: Paciente, Administrador, Administrador universal (especialização do Administrador), Autorizador, Rotina diária (ator
+
+temporal) e Serviços de localização (sistemas externos).
+
+
+
+
+
+                                                                                                         =
+
+                                                 Figura 4: Diagrama de Casos de Uso do INSUMED
+
+                                                Fonte: Elaborado pelos autores no LucidChart (2026)
+                                                                                                                                      pág. 21
+
+===== PDF 23 =====
+         CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+      12.1   Descrição dos Atores
+
+
+        Os atores representam os papéis que interagem com o INSUMED. O quadro a seguir
+
+   descreve cada um deles.
+
+Tabela 1: Descrição dos atores
+
+ Ator                  Descrição
+
+ Paciente              Pessoa que utiliza insumos de saúde de forma contínua ou eventual.
+                        Cadastra-se no sistema, envia prescrições, acompanha o andamento das
+                            solicitações, consulta e participa dos agendamentos de coleta, consulta seus
+                      insumos e localiza as unidades de saúde.
+
+ Administrador           Funcionário de uma unidade de saúde onde se realiza a coleta de insumos
+                        para a saúde. Analisa as prescrições recebidas pela sua unidade, controla o
+                       estoque de insumos, configura a agenda, agenda e registra as coletas e
+                     acompanha os pacientes da unidade.
+
+ Administrador universal  Especialização do Administrador que atua em todas as unidades da rede.
+                     Além das funções do Administrador, gerencia a equipe: convida, cadastra,
+                          desativa e reativa administradores e autorizadores.
+
+ Autorizador               Profissional responsável por decidir se uma prescrição revisada pela unidade
+                     é autorizada ou não autorizada, informando o motivo quando não autorizar.
+
+ Rotina diária (Tempo)    Ator temporal: tarefa agendada que o servidor executa uma vez por dia para
+                          enviar notificações lembretes, perguntar sobre a presença, tratar coletas
+                        atrasadas e prescrições vencidas e criar os agendamentos dos ciclos de uso
+                          contínuo.
+
+ Serviços de localização  Sistemas externos usados na localização das unidades: ViaCEP (consulta do
+                      CEP), OpenStreetMap/Nominatim (coordenadas do endereço) e Google Maps
+                             (rota até a unidade).
+
+
+
+
+
+                                                                                       pág. 22
+
+===== PDF 24 =====
+         CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+      12.2.   Tabelas de Caso de Uso
+
+
+Tabela 2: Descrição de Caso de Uso – CSU01 Cadastrar Paciente
+ Código        Nome
+
+CSU01       Cadastrar Paciente
+
+ Sumário
+
+ Coleta e validação dos dados de um novo paciente, criando a conta que dá acesso à área do paciente.
+
+ Ator Principal                                               Ator Secundário
+
+ Paciente
+
+ Requisitos funcionais do Sistema
+
+       -​   Solicita nome, e-mail, telefone, CPF, data de nascimento, CEP e endereço.
+
+       -​   Solicita gênero e cor/raça como campos opcionais, com as opções "Outro" e "Prefiro não
+
+        responder".
+
+       -​   Solicita a senha e a confirmação da senha, conferindo a regra de senha forte.
+
+       -​   Valida o CPF e o formato de e-mail, telefone e CEP, informando todos os erros de uma vez.
+
+       -​  Armazena a senha criptografada e gera o avatar com as iniciais do nome.
+
+
+
+Tabela 3: Descrição de Caso de Uso – CSU02 Realizar Login
+ Código        Nome
+
+CSU02        Realizar Login
+
+ Sumário
+
+ Autenticação do usuário por e-mail ou CPF e senha, com acesso às funcionalidades do seu perfil.
+
+ Ator Principal                                               Ator Secundário
+
+ Paciente, Administrador, Autorizador    —
+
+ Requisitos funcionais do Sistema
+
+       -​   Solicita o e-mail ou o CPF e a senha.
+
+       -​   Valida as credenciais e identifica o perfil (paciente, administrador ou autorizador).
+
+       -​  Informa quantas tentativas restam e bloqueia temporariamente o acesso após tentativas
+
+         incorretas sucessivas.
+
+       -​  Impede o acesso de contas desativadas.
+
+       -​  Exige a troca da senha no primeiro acesso quando a senha é provisória..
+
+       -​  A sessão é autenticada (token) e o usuário é direcionado à página inicial do seu perfil.
+
+                                                                                       pág. 23
+
+===== PDF 25 =====
+         CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+Tabela 4: Descrição de Caso de Uso – CSU03 Enviar Prescrição
+ Código        Nome
+
+CSU03       Enviar Prescrição
+
+ Sumário
+
+O paciente envia o arquivo da prescrição médica para a unidade de saúde escolhida, iniciando a
+
+ solicitação de insumos.
+
+ Ator Principal                                               Ator Secundário
+
+ Paciente                                  Administrador
+
+ Requisitos funcionais do Sistema
+
+       -​  Permite escolher a unidade de saúde que fará a análise e a entrega.
+
+       -​  Permite anexar a prescrição como imagem (JPG ou PNG) ou PDF, de até 5 MB, inclusive
+
+        arrastando o arquivo.
+
+       -​  Permite informar uma observação opcional.
+
+       -​  Impede o envio repetido do mesmo arquivo enquanto aguarda análise.
+
+       -​   Registra a solicitação com status "Pendente" e grava o evento no histórico.
+
+       -​   Inclui o caso de uso Emitir Notificação (confirmação ao paciente e aviso à fila da unidade).
+
+
+
+Tabela 5: Descrição de Caso de Uso – CSU04 Acompanhar Prescrições
+ Código        Nome
+
+CSU04      Acompanhar Prescrições
+
+ Sumário
+
+O paciente acompanha cada prescrição enviada, do envio até a retirada dos insumos, em um rastreio
+
+ por etapas.
+
+ Ator Principal                                               Ator Secundário
+
+ Paciente                  —
+
+ Requisitos funcionais do Sistema
+
+       -​   Lista as prescrições em andamento e as encerradas.
+
+       -​  Exibe o rastreio em etapas: enviada, análise na unidade, autorização, agendamento e retirada.
+
+       -​  Exibe a linha do tempo das ações registradas, sem expor o nome do servidor que as realizou.
+
+       -​  Exibe o motivo do pedido de reenvio ou da não autorização, quando houver.
+
+       -​  Exibe os agendamentos vinculados à prescrição e as versões anteriores do arquivo.
+
+
+
+
+
+                                                                                       pág. 24
+
+===== PDF 26 =====
+         CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+Tabela 6: Descrição de Caso de Uso – CSU05 Reenviar Prescrição Corrigida
+ Código        Nome
+
+CSU05       Reenviar Prescrição Corrigida
+
+ Sumário
+
+ Quando a unidade pede reenvio, o paciente envia um novo arquivo na mesma solicitação, mantendo o
+
+ histórico.
+
+ Ator Principal                                               Ator Secundário
+
+ Paciente                                  Administrador
+
+ Requisitos funcionais do Sistema
+
+       -​  Exibe o motivo informado pela unidade.
+
+       -​  Permite anexar o novo arquivo (imagem ou PDF, até 5 MB) e uma observação.
+
+       -​  Guarda a versão anterior do arquivo antes de substituí-la.
+
+       -​  Mantém o mesmo número de solicitação e registra o reenvio no histórico.
+
+       -​   Inclui o caso de uso Emitir Notificação (aviso à unidade).
+
+       -​  A prescrição do paciente volta com status "Reenvio".
+
+
+
+Tabela 7: Descrição de Caso de Uso – CSU06 Analisar Prescrição
+ Código        Nome
+
+CSU06        Analisar Prescrição
+
+ Sumário
+
+A unidade revisa a prescrição pendente, define os insumos, as quantidades, a validade e a
+
+ periodicidade, e a encaminha ao autorizador ou pede reenvio.
+
+ Ator Principal                                               Ator Secundário
+
+ Administrador                               Paciente, Autorizador
+
+ Requisitos funcionais do Sistema
+
+       -​   Lista as prescrições pendentes da unidade, ordenadas pela prioridade legal e pela data de
+
+         envio.
+
+       -​  Exibe o arquivo da prescrição e os dados do paciente.
+
+       -​  Permite escolher um ou mais insumos do estoque da unidade, com a quantidade por retirada.
+
+       -​  Exige a data de vencimento da prescrição, que não pode estar no passado.
+
+       -​  Permite informar a periodicidade de retirada (uso contínuo) ou deixar como retirada única.
+
+       -​  Permite pedir reenvio ao paciente, com motivo obrigatório.
+
+       -​   Registra cada decisão no histórico e inclui Emitir Notificação.
+
+                                                                                       pág. 25
+
+===== PDF 27 =====
+         CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+Tabela 8: Descrição de Caso de Uso – CSU07 Autorizar Prescrição
+ Código        Nome
+
+CSU07        Autorizar Prescrição
+
+ Sumário
+
+O autorizador analisa as prescrições revisadas pela unidade e decide autorizá-las ou não autorizá-las.
+
+ Ator Principal                                               Ator Secundário
+
+ Autorizador                                Administrador, Paciente
+
+ Requisitos funcionais do Sistema
+
+       -​   Lista as prescrições revisadas, com filtros por situação e busca.
+
+       -​  Exibe o arquivo da prescrição, os insumos, as quantidades, a periodicidade e a observação da
+
+        unidade.
+
+       -​  Permite autorizar ou não autorizar; a não autorização exige motivo.
+
+       -​  Impede a autorização de prescrição vencida.
+
+       -​  Impede uma segunda decisão sobre a mesma prescrição.
+
+       -​   Registra a decisão no histórico com o nome do autorizador e inclui Emitir Notificação.
+
+
+
+Tabela 9: Descrição de Caso de Uso – CSU08 Agendar Coleta
+ Código        Nome
+
+CSU08      Agendar Coleta
+
+ Sumário
+
+A unidade agenda a retirada dos insumos de uma prescrição autorizada, escolhendo dia e turno com
+
+ vaga.
+
+ Ator Principal                                               Ator Secundário
+
+ Administrador                             Paciente
+
+ Requisitos funcionais do Sistema
+
+       -​  Permite selecionar o paciente (busca por CPF ou nome) e a prescrição autorizada, dentro da
+
+        validade e sem agendamento em aberto.
+
+       -​  Exibe apenas dias e turnos de funcionamento da unidade, sem bloqueio e turnos com mais
+
+       vagas livres
+
+       -​  Carrega os insumos da prescrição e permite ajustar as quantidades, somente com insumos do
+
+        estoque da unidade.
+
+       -​  Informa o estoque disponível e pede confirmação quando não houver quantidade livre
+
+          suficiente.
+
+       -​  Gera o protocolo de atendimento e o código secreto do QR Code do comprovante.
+
+       -​   Registra o agendamento no histórico e inclui Emitir Notificação.
+
+
+                                                                                       pág. 26
+
+===== PDF 28 =====
+         CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+Tabela 10: Descrição de Caso de Uso – CSU09 Gerenciar Agendamentos
+ Código        Nome
+
+CSU09       Gerenciar Agendamentos
+
+ Sumário
+
+A unidade consulta, filtra e altera os agendamentos: remarca, cancela, deixa recado e responde pedidos
+
+ de outra data.
+
+ Ator Principal                                               Ator Secundário
+
+ Administrador                             Paciente
+
+ Requisitos funcionais do Sistema
+
+       -​   Lista os agendamentos com filtros por situação, nome, CPF ou protocolo e período.
+
+       -​  Exibe em aba própria os pedidos de outra data feitos pelos pacientes.
+
+       -​  Permite remarcar a data e o turno mantendo o mesmo protocolo e guardando a data anterior.
+
+       -​  Permite cancelar um agendamento em aberto, com motivo obrigatório.
+
+       -​  Permite aceitar o pedido de outra data (remarcação) ou recusá-lo com motivo.
+
+       -​   Inclui Emitir Notificação.
+
+       -​  Exibe a atualização do agendamento, com o histórico registrado e o paciente é notificado
+
+       -​  Permite o agendamento da sua unidade caso o Administrador seja autenticado, ou então, de
+
+        qualquer unidade caso o Administrador seja universal.
+
+
+
+
+Tabela 11: Descrição de Caso de Uso – CSU10 Registrar Retirada de Insumos
+ Código        Nome
+
+CSU10        Registrar Retirada de Insumos
+
+ Sumário
+
+No atendimento, a unidade localiza o agendamento do dia, confere quem está retirando e conclui a
+
+ coleta, dando baixa no estoque automaticamente.
+
+ Ator Principal                                               Ator Secundário
+
+ Administrador                             Paciente
+
+ Requisitos funcionais do Sistema
+
+       -​   Lista as coletas do dia e permite buscar por protocolo ou CPF.
+
+       -​  Permite ler o QR Code do comprovante por leitor, digitação ou câmera.
+
+       -​  Exibe os insumos a entregar e as pessoas autorizadas a retirar pelo paciente.
+
+       -​   Registra se a retirada foi feita pelo paciente ou por uma pessoa autorizada.
+
+       -​  Dá baixa no estoque de cada insumo, sem permitir estoque negativo, na mesma operação que
+
+         conclui o agendamento.
+
+       -​   Inclui Emitir Notificação (coleta concluída).
+
+
+
+                                                                                       pág. 27
+
+===== PDF 29 =====
+         CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+Tabela 12: Descrição de Caso de Uso – CSU11 Consultar Meus Agendamentos
+ Código        Nome
+
+CSU11       Consultar Meus Agendamentos
+
+ Sumário
+
+O paciente consulta seus agendamentos próximos e anteriores, com o comprovante e as orientações da
+
+ unidade.
+
+ Ator Principal                                               Ator Secundário
+
+ Paciente                  —
+
+ Requisitos funcionais do Sistema
+
+       -​  Exibe o próximo agendamento na página inicial.
+
+       -​   Lista os agendamentos em abas "Próximos" e "Anteriores".
+
+       -​  Exibe protocolo, data, turno, unidade, insumos, situação, recado da unidade e aviso de
+
+        remarcação.
+
+       -​  Exibe o comprovante com QR Code para apresentar na unidade.
+
+       -​  Oferece contato com a unidade pelo WhatsApp com mensagem pronta, quando a unidade tiver
+
+       número cadastrado.
+
+
+
+
+Tabela 13: Descrição de Caso de Uso – CSU12 Participar do Agendamento
+ Código        Nome
+
+CSU12        Participar do Agendamento
+
+ Sumário
+
+O paciente pede outra data, confirma se vai à coleta ou cancela o próprio agendamento.
+
+ Ator Principal                                               Ator Secundário
+
+ Paciente                                  Administrador
+
+ Requisitos funcionais do Sistema
+
+       -​  Exibe os dias e turnos com vaga até o vencimento da prescrição.
+
+       -​  Permite agendamento do paciente com status “agendado”
+
+       -​  Permite pedir outra data e turno, com motivo, até a véspera da coleta e um pedido por vez.
+
+       -​  Permite responder "vou" ou "não vou" à confirmação de presença.
+
+       -​  Permite cancelar o próprio agendamento, liberando o estoque reservado.
+
+       -​   Inclui Emitir Notificação.
+
+
+
+
+
+                                                                                       pág. 28
+
+===== PDF 30 =====
+         CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+Tabela 14: Descrição de Caso de Uso – CSU13 Gerenciar Insumos
+ Código        Nome
+
+CSU13       Gerenciar Insumos
+
+ Sumário
+
+A unidade cadastra insumos, consulta o estoque e registra entradas e saídas.
+
+ Ator Principal                                               Ator Secundário
+
+ Administrador               —
+
+ Requisitos funcionais do Sistema
+
+       -​   Lista os insumos da unidade com quantidade em estoque e quantidade disponível.
+
+       -​  Destaca os insumos com estoque baixo.
+
+       -​  Permite cadastrar insumo com nome, marca e quantidade inicial; um insumo zerado com o
+
+      mesmo nome e marca é reabastecido.
+
+       -​  Permite registrar entrada ou saída, exibindo o estoque resultante e impedindo saída maior que o
+
+        estoque.
+
+       -​  Avisa quando uma saída deixa o estoque abaixo do que está reservado para coletas
+
+       agendadas.
+
+
+
+
+Tabela 15: Descrição de Caso de Uso – CSU14 Consultar Meus Insumos
+ Código        Nome
+
+CSU14       Consultar Meus Insumos
+
+ Sumário
+
+O paciente consulta os insumos que recebe pelas prescrições autorizadas e a situação de cada um na
+
+ unidade.
+
+ Ator Principal                                               Ator Secundário
+
+ Paciente                  —
+
+ Requisitos funcionais do Sistema
+
+       -​   Lista os insumos das prescrições autorizadas e ainda válidas.
+
+       -​  Informa se cada insumo está "Disponível" ou "Indisponível" na unidade, sem mostrar a
+
+        quantidade em estoque.
+
+
+
+
+
+                                                                                       pág. 29
+
+===== PDF 31 =====
+         CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+Tabela 16: Descrição de Caso de Uso – CSU15 Localizar Pontos de Coleta
+ Código        Nome
+
+CSU15        Localizar Pontos de Coleta
+
+ Sumário
+
+ Consulta das unidades de saúde, com mapa, distância, horários e rota.
+
+ Ator Principal                                               Ator Secundário
+
+ Paciente                                  Administrador
+
+ Requisitos funcionais do Sistema
+
+       -​  Exibe as unidades cadastradas em lista e no mapa com distância e rota
+
+       -​  Calcula a distância a partir da localização do dispositivo ou do CEP informado.
+
+       -​  Exibe endereço, horários de funcionamento e situação (aberta ou fechada) de cada unidade.
+
+       -​  Abre a rota até a unidade no Google Maps.
+
+       -​  Oferece contato pelo WhatsApp da unidade, quando cadastrado.
+
+
+
+
+
+Tabela 17: Descrição de Caso de Uso – CSU16 Gerenciar Pacientes
+ Código        Nome
+
+CSU16       Gerenciar Pacientes
+
+ Sumário
+
+A unidade consulta a ficha do paciente, confere a prioridade legal e mantém as pessoas autorizadas a
+
+ retirar.
+
+ Ator Principal                                               Ator Secundário
+
+ Administrador                             Paciente
+
+ Requisitos funcionais do Sistema
+
+       -​  Busca pacientes por nome ou CPF.
+
+       -​  Exibe a ficha com dados, prescrições e agendamentos do paciente.
+
+       -​  Exibe dados de prioridade e pessoas autorizadas atualizados.
+
+       -​  Permite conferir (confirmar ou não) a prioridade declarada pelo paciente.
+
+       -​  Permite cadastrar, alterar e remover (desativar) pessoas autorizadas a retirar pelo paciente.
+
+
+
+
+
+                                                                                       pág. 30
+
+===== PDF 32 =====
+         CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+Tabela 18: Descrição de Caso de Uso – CSU17 Configurar Agenda da Unidade
+ Código        Nome
+
+CSU17       Configurar Agenda da Unidade
+
+ Sumário
+
+A unidade define os dias, turnos, horários e vagas de atendimento e os dias sem atendimento.
+
+ Ator Principal                                               Ator Secundário
+
+ Administrador               —
+
+ Requisitos funcionais do Sistema
+
+       -​  Permite definir, para cada dia da semana, os turnos da manhã e da tarde, com horário de
+
+        abertura e fechamento.
+
+       -​  Permite limitar o número de vagas por turno ou deixar sem limite.
+
+       -​  Permite cadastrar e remover dias sem atendimento, com motivo.
+
+       -​  Exibe a ocupação da agenda por dia e turno.
+
+
+
+
+Tabela 19: Descrição de Caso de Uso – CSU18 Gerar Lista de Separação
+ Código        Nome
+
+CSU18       Gerar Lista de Separação
+
+ Sumário
+
+A unidade obtém a lista do que separar para as coletas de um dia, por insumo e por paciente.
+
+ Ator Principal                                               Ator Secundário
+
+ Administrador               —
+
+ Requisitos funcionais do Sistema
+
+       -​  Permite escolher a data (e a unidade, para o administrador universal).
+
+       -​  Soma a quantidade de cada insumo a separar.
+
+       -​   Lista os pacientes do dia por turno, deixando riscados os que avisaram que não vão.
+
+       -​  Exibe lista de separação exibida para impressão ou conferência
+
+
+
+
+
+                                                                                       pág. 31
+
+===== PDF 33 =====
+         CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+Tabela 20: Descrição de Caso de Uso – CSU20 Visualizar Histórico
+ Código        Nome
+
+CSU19        Visualizar Histórico
+
+ Sumário
+
+ Consulta das ações registradas nas prescrições e nos agendamentos: quem fez, o quê e quando.
+
+ Ator Principal                                               Ator Secundário
+
+ Administrador                              Autorizador
+
+ Requisitos funcionais do Sistema
+
+       -​  Exibe as atividades da unidade em ordem cronológica, com filtros por tipo de ação e período.
+
+       -​  Exibe o histórico das prescrições analisadas, com filtro por situação e período.
+
+       -​   Exibe, para cada registro, a ação, a situação anterior e a nova, o detalhe e o nome de quem
+
+         realizou.
+
+       -​  Exige usuário autenticado com perfil de administrador ou autorizador.
+
+       -​   Restringe o administrador de unidade aos registros da sua unidade.
+
+       -​  Exibe ao autorizador as decisões que ele mesmo tomou, na sua página inicial.
+
+
+
+
+
+Tabela 21: Descrição de Caso de Uso – CSU21 Gerenciar Equipe
+ Código        Nome
+
+CSU20       Gerenciar Equipe
+
+ Sumário
+
+O administrador universal cadastra, convida, desativa e reativa administradores e autorizadores.
+
+ Ator Principal                                               Ator Secundário
+
+ Administrador universal                     Administrador, Autorizador
+
+ Requisitos funcionais do Sistema
+
+       -​   Lista os funcionários da rede, sem exibir senhas.
+
+       -​  Cadastrar administrador ou autorizador diretamente, gerando uma senha provisória exibida uma
+
+        única vez.
+
+       -​  Exige usuário autenticado como administrador universal.
+
+       -​  Gera convite de cadastro (link de uso único, válido por 7 dias), lista e cancela convites.
+
+       -​   Desativar e reativar contas; não permite desativar a própria conta nem um administrador
+
+         universal.
+
+
+
+                                                                                       pág. 32
+
+===== PDF 34 =====
+         CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+Tabela 22: Descrição de Caso de Uso – CSU22 Cadastrar Funcionário por Convite
+ Código        Nome
+
+CSU21       Cadastrar Funcionário por Convite
+
+ Sumário
+
+O funcionário que recebeu o link de convite completa o próprio cadastro como administrador ou
+
+ autorizador.
+
+ Ator Principal                                               Ator Secundário
+
+ Administrador, Autorizador                 Administrador universal
+
+ Requisitos funcionais do Sistema
+
+       -​  Exibe o perfil e a unidade definidos no convite.
+
+       -​   Solicita nome, e-mail, telefone, CPF, matrícula (administrador) e senha.
+
+       -​  Impede matrícula e e-mail já cadastrados.
+
+       -​  Marca o convite como usado.
+
+
+
+
+Tabela 23: Descrição de Caso de Uso – CSU23 Manter Perfil
+ Código        Nome
+
+CSU22       Manter Perfil
+
+ Sumário
+
+O usuário consulta e altera seus dados pessoais e sua senha; o paciente também declara prioridade
+
+ legal e consulta às pessoas autorizadas.
+
+ Ator Principal                                               Ator Secundário
+
+ Paciente, Administrador, Autorizador    —
+
+ Requisitos funcionais do Sistema
+
+       -​  Exibe os dados do usuário, para o administrador, exibe também a unidade de lotação.
+
+       -​  Permite alterar dados como nome, e-mail e telefone, com as mesmas validações do cadastro.
+
+       -​  Permite trocar a própria senha (obrigatório no primeiro acesso com senha provisória).
+
+       -​  Permite ao paciente declarar deficiência ou gestação para a prioridade legal.
+
+       -​  Permite ao paciente consultar as pessoas autorizadas a retirar por ele.
+
+
+
+
+
+                                                                                       pág. 33
+
+===== PDF 35 =====
+         CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+Tabela 24: Descrição de Caso de Uso – CSU24 Emitir Notificação
+ Código        Nome
+
+CSU23        Emitir Notificação
+
+ Sumário
+
+O sistema gera, a partir de cada ação registrada no histórico, os avisos para o paciente e para a equipe
+
+ responsável.
+
+ Ator Principal                                               Ator Secundário
+
+ Sistema (incluído por outros casos de uso)      Paciente, Administrador, Autorizador
+
+ Requisitos funcionais do Sistema
+
+       -​   Identifica as ações, registradas no histórico ou executadas pela rotina diária, (envio, revisão,
+
+        pedido de reenvio, autorização, agendamento, remarcação, cancelamento, conclusão etc.) e os
+
+         destinatários.
+
+       -​  Grava a notificação com título, mensagem, prioridade e link para a tela relacionada.
+
+       -​  Não se repete a mesma notificação quando um evento é processado de novo.
+
+       -​  Mostra à equipe apenas o primeiro nome do paciente e o protocolo, nunca o CPF.
+
+
+
+
+Tabela 25: Descrição de Caso de Uso – CSU25 Visualizar Notificações
+ Código        Nome
+
+CSU24        Visualizar Notificações
+
+ Sumário
+
+O usuário autenticado consulta os avisos recebidos no sino e os marca como lidos.
+
+ Ator Principal                                               Ator Secundário
+
+ Paciente, Administrador, Autorizador    —
+
+ Requisitos funcionais do Sistema
+
+       -​  Exibe o contador de notificações não lidas, atualizado periodicamente.
+
+       -​   Lista as notificações do usuário, das mais recentes para as mais antigas.
+
+       -​  Abre a tela relacionada ao clicar na notificação.
+
+       -​  Permite marcar uma ou todas como lidas.
+
+
+
+
+
+                                                                                       pág. 34
+
+===== PDF 36 =====
+         CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+Tabela 26: Descrição de Caso de Uso – CSU26 Executar Rotina Diária
+ Código        Nome
+
+ CSU25       Executar Rotina Diária
+
+ Sumário
+
+ Uma vez por dia, o sistema envia lembretes, trata coletas atrasadas e prescrições vencidas e agenda os
+
+ ciclos de uso contínuo.
+
+ Ator Principal                                               Ator Secundário
+
+ Rotina diária (Tempo)                        Paciente, Administrador
+
+ Requisitos funcionais do Sistema
+
+       -​   Enviar lembrete da coleta um dia antes e no dia.
+
+       -​  Pergunta ao paciente, dois dias antes, se ele vai à coleta.
+
+       -​  Avisa a unidade no dia seguinte a uma coleta sem baixa e marca "não compareceu" após sete
+
+         dias.
+
+       -​  Avisa o paciente sobre prescrição vencida e cancelar o agendamento ativo dessa prescrição.
+
+       -​   Cria o agendamento do próximo ciclo das prescrições de uso contínuo.
+
+       -​  Avisa a equipe sobre pendências paradas (análise, reenvio, autorizadas sem agendamento e
+
+         prescrições perto de vencer).
+
+       -​   Inclui Emitir Notificação.
+
+
+
+
+      12.3.   História do Usuário e Teste de Aceitação
+
+
+   Exemplo 1:
+
+    Usuário            Paciente
+
+     História 1: Como paciente, quero cadastrar minhas informações para acessar a área restrita
+
+    do site.
+
+     Teste de Aceitação:​
+
+
+         ●​ O sistema só deve efetuar o cadastro com os campos obrigatórios preenchidos e
+
+              válidos;
+
+         ●​ O sistema deve validar o CPF e não deve permitir CPF já cadastrado;
+
+         ●​ O sistema não deve permitir cadastrar um e-mail já usado por qualquer perfil;
+
+         ●​ O sistema deve exigir senha com 8 a 64 caracteres, letra maiúscula, letra minúscula,
+
+          número e caractere especial;
+
+         ●​  Após o cadastro, o paciente deve conseguir entrar com e-mail ou CPF e senha e
+
+            acessar apenas as funcionalidades do seu perfil.
+
+
+
+                                                                                       pág. 35
+
+===== PDF 37 =====
+       CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+Exemplo 2:
+
+ Usuário            Administrador
+
+ História 2: Como administrador, desejo remarcar ou cancelar agendamentos de coleta para
+
+ reorganizar a distribuição dos insumos.
+
+ Teste de Aceitação:​
+
+
+     ●​ O sistema deve permitir remarcar a data e o turno mantendo o mesmo protocolo;
+
+     ●​ O sistema só deve aceitar datas e turnos de funcionamento da unidade, com vaga e
+
+        dentro da validade da prescrição;
+
+     ●​ O sistema deve exigir o motivo ao cancelar um agendamento;
+
+     ●​ O sistema deve registrar no histórico quem remarcou ou cancelou;
+
+     ●​ O paciente deve ser avisado da remarcação ou do cancelamento.
+
+
+
+
+
+Exemplo 3:
+
+ Usuário            Administrador
+
+ História 3: Como administrador, eu quero agendar a coleta dos insumos de uma prescrição
+
+ autorizada para organizar a retirada na data, no turno e na unidade definidos.
+
+ Teste de Aceitação:​
+
+
+     ●​ O sistema deverá permitir selecionar o paciente e a prescrição autorizada;
+
+     ●​ O sistema deverá impedir datas fora do funcionamento da unidade, em dia bloqueado,
+
+      sem vaga ou após o vencimento da prescrição;
+
+     ●​ O sistema deverá avisar quando não houver estoque disponível e pedir confirmação;
+
+     ●​ O sistema deverá gerar o protocolo e o comprovante com QR Code;
+
+     ●​ O sistema deverá disponibilizar as informações do agendamento ao paciente.
+
+
+
+
+
+                                                                                   pág. 36
+
+===== PDF 38 =====
+       CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+Exemplo 4:
+
+ Usuário            Paciente
+
+ História 4: Como paciente, desejo receber notificações sobre minhas prescrições e coletas
+
+ para não perder nenhuma etapa.
+
+ Teste de Aceitação:
+
+
+     ●​ O sistema deve notificar o paciente quando a prescrição for recebida, revisada,
+
+         autorizada ou não autorizada, ou quando for pedido reenvio;
+
+     ●​ O sistema deve notificar novos agendamentos, remarcações, cancelamentos e coletas
+
+         concluídas;
+
+     ●​ O sistema deve lembrar a coleta um dia antes e no dia, e perguntar dois dias antes se
+
+       o paciente vai;
+
+     ●​ O sistema deve exibir no sino a quantidade de notificações não lidas e permitir
+
+        marcá-las como lidas;
+
+     ●​ O sistema não deve enviar a mesma notificação duas vezes.
+
+
+
+
+
+Exemplo 5:
+
+ Usuário            Administrador
+
+ História 5: Como administrador, desejo controlar o estoque de insumos da minha unidade para
+
+ saber o que está disponível.
+
+ Teste de Aceitação:​
+
+
+     ●​ O sistema deverá permitir cadastrar insumos com nome, marca e quantidade;
+
+     ●​ O sistema deverá registrar entradas e saídas, atualizando a quantidade em estoque;
+
+     ●​ O sistema não deverá permitir saída maior que o estoque;
+
+     ●​ O sistema deverá exibir, para cada insumo, o estoque, o reservado para coletas
+
+       agendadas e o disponível;
+
+     ●​ O sistema deverá destacar os insumos com 15 unidades ou menos.
+
+
+
+
+
+                                                                                   pág. 37
+
+===== PDF 39 =====
+       CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+Exemplo 6:
+
+ Usuário            Paciente
+
+ História 6: Como paciente, eu desejo enviar a minha prescrição para solicitar meus insumos.
+
+ Teste de Aceitação:​
+
+
+     ●​ O paciente deverá selecionar a unidade de saúde;
+
+     ●​ O sistema deverá aceitar imagem (JPG ou PNG) ou PDF de até 5 MB;
+
+     ●​ O sistema deverá impedir o envio repetido do mesmo arquivo enquanto ele aguarda
+
+         análise;
+
+     ●​ O sistema deverá registrar a solicitação com status "Pendente";
+
+     ●​ O sistema deverá encaminhar a solicitação para análise da unidade e avisar o
+
+         paciente.
+
+
+
+
+
+Exemplo 7:
+
+ Usuário            Autorizador
+
+ História 7: Como autorizador, eu desejo analisar as prescrições revisadas pelo administrador
+
+ para autorizar ou não autorizar os pedidos.
+
+ Teste de Aceitação:​
+
+
+     ●​ O sistema deve apresentar apenas as prescrições revisadas pelo administrador;
+
+     ●​ O autorizador deve visualizar o arquivo da prescrição, os insumos e as quantidades;
+
+     ●​ O sistema deve exigir o motivo quando a prescrição não for autorizada;
+
+     ●​ O sistema não deve permitir autorizar prescrição vencida;
+
+     ●​ O sistema deve registrar a decisão e avisar o paciente e a unidade, que poderá
+
+        agendar a coleta.
+
+
+
+
+
+                                                                                   pág. 38
+
+===== PDF 40 =====
+       CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+Exemplo 8:
+
+ Usuário            Administrador
+
+ História 8: Como administrador, eu quero deixar um recado no agendamento para orientar o
+
+ paciente sobre a retirada.
+
+ Teste de Aceitação:​
+
+
+     ●​ O sistema deve permitir escrever, alterar ou apagar o recado de um agendamento
+
+        ainda não realizado;
+
+     ●​ O recado deve aparecer para o paciente no agendamento e no comprovante;
+
+     ●​ O sistema deve avisar o paciente quando houver novo recado;
+
+     ●​ O sistema deve registrar no histórico quem deixou o recado.
+
+
+
+
+Exemplo 9:
+
+ Usuário            Paciente
+
+ História 9: Como paciente, eu desejo visualizar os pontos de coleta para retirar meus insumos
+
+ no local indicado.
+
+ Teste de Aceitação:​
+
+
+     ●​ O sistema deve listar as unidades e mostrá-las no mapa;
+
+     ●​ O sistema deve informar o endereço e os horários de cada unidade;
+
+     ●​ O sistema deve calcular a distância pela localização do dispositivo ou pelo CEP
+
+        informado;
+
+     ●​ O sistema deve abrir a rota até a unidade.
+
+
+
+
+
+Exemplo 10:
+
+ Usuário            Paciente
+
+ História 10: Como paciente, eu quero acompanhar minhas prescrições e coletas para saber
+
+ em que etapa está cada pedido.
+
+ Teste de Aceitação:​
+
+
+     ●​ O sistema deve exibir as prescrições do paciente em andamento e encerradas;
+
+     ●​ O sistema deve apresentar o rastreio em etapas, do envio até a retirada;
+
+     ●​ O sistema deve mostrar as datas das coletas agendadas e realizadas;
+
+     ●​ O sistema deve mostrar o motivo de pedido de reenvio ou de não autorização;
+
+     ●​ O paciente deve visualizar apenas as suas próprias prescrições.
+
+                                                                                   pág. 39
+
+===== PDF 41 =====
+       CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+Exemplo 11:
+
+ Usuário            Administrador
+
+ História 11: Como administrador, eu quero revisar as prescrições recebidas pela minha
+
+ unidade para encaminhá-las ao autorizador com os insumos corretos.
+
+ Teste de Aceitação:​
+
+
+     ●​ O sistema deve listar as prescrições pendentes da unidade pela prioridade legal e pela
+
+        data de envio;
+
+     ●​ O sistema deve permitir escolher um ou mais insumos do estoque da unidade e a
+
+        quantidade de cada um;
+
+     ●​ O sistema deve exigir uma data de vencimento que não esteja no passado;
+
+     ●​ O sistema deve permitir pedir reenvio ao paciente informando o motivo;
+
+     ●​ O sistema deve encaminhar a prescrição revisada ao autorizador.
+
+
+Exemplo 12:
+
+ Usuário            Paciente
+
+ História 12: Como paciente, eu quero reenviar a prescrição corrigida quando a unidade pedir,
+
+ para que meu pedido continue sendo analisado.
+
+ Teste de Aceitação:​
+
+
+     ●​ O sistema deve mostrar o motivo do pedido de reenvio;
+
+     ●​ O sistema deve aceitar o novo arquivo na mesma solicitação;
+
+     ●​ O sistema deve guardar a versão anterior;
+
+     ●​ A prescrição deve voltar para análise da unidade.
+
+
+
+
+Exemplo 13:
+
+ Usuário            Administrador
+
+ História 13: Como administrador, eu quero registrar a retirada lendo o QR Code do
+
+ comprovante para entregar os insumos com rapidez e segurança.
+
+ Teste de Aceitação:​
+
+
+     ●​ O sistema deve listar as coletas do dia e permitir buscar por protocolo ou CPF;
+
+     ●​ O sistema deve abrir o agendamento ao ler o QR Code do comprovante;
+
+     ●​ O sistema deve exibir as pessoas autorizadas a retirar pelo paciente;
+
+     ●​ O sistema deve registrar quem retirou e baixar o estoque ao concluir;
+
+     ●​ O sistema não deve concluir coleta de prescrição vencida.
+
+                                                                                   pág. 40
+
+===== PDF 42 =====
+       CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+Exemplo 14:
+
+ Usuário            Paciente
+
+ História 14: Como paciente, eu quero pedir outra data, confirmar minha presença ou cancelar
+
+ minha coleta para ajustar o agendamento à minha rotina.
+
+ Teste de Aceitação:​
+
+
+     ●​ O sistema deve mostrar apenas dias e turnos com vaga até o vencimento da
+
+         prescrição;
+
+     ●​ O pedido de outra data deve ser possível até a véspera, um pedido por vez;
+
+     ●​ O sistema deve permitir responder "vou" ou "não vou";
+
+     ●​ O sistema deve permitir cancelar o agendamento em aberto;
+
+     ●​ A unidade deve ser avisada do pedido, do "não vou" e do cancelamento.
+
+
+
+
+Exemplo 15:
+
+ Usuário            Paciente
+
+ História 15: Como paciente, eu quero consultar meus agendamentos e o comprovante para
+
+ saber quando e onde retirar meus insumos.
+
+ Teste de Aceitação:​
+
+
+     ●​ O sistema deve mostrar o próximo agendamento na página inicial;
+
+     ●​ O sistema deve separar os agendamentos em próximos e anteriores;
+
+     ●​ O comprovante deve trazer o protocolo e o QR Code;
+
+     ●​ O sistema deve mostrar o recado da unidade e o aviso de remarcação.
+
+
+
+
+Exemplo 16:
+
+ Usuário            Administrador
+
+ História 16: Como administrador, eu quero configurar os horários, turnos e vagas da minha
+
+ unidade para que os agendamentos respeitem a capacidade de atendimento.
+
+ Teste de Aceitação:​
+
+
+     ●​ O sistema deve permitir definir os turnos de cada dia da semana com horário de
+
+         abertura e fechamento;
+
+     ●​ O sistema deve permitir limitar as vagas por turno ou deixar sem limite;
+
+     ●​ O sistema deve permitir bloquear datas com motivo;
+
+     ●​ Os agendamentos devem respeitar essa configuração.
+
+
+
+                                                                                   pág. 41
+
+===== PDF 43 =====
+       CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+Exemplo 17:
+
+ Usuário            Administrador
+
+ História 17: Como administrador, eu quero cadastrar as pessoas autorizadas a retirar insumos
+
+ para um paciente para atender quem não pode ir à unidade.
+
+ Teste de Aceitação:​
+
+
+     ●​ O sistema deve permitir cadastrar nome, CPF, parentesco e telefone da pessoa
+
+         autorizada;
+
+     ●​ O sistema não deve permitir o mesmo CPF duas vezes entre os autorizados ativos do
+
+         paciente;
+
+     ●​  Remover uma pessoa deve apenas desativá-la, mantendo o histórico;
+
+     ●​ O paciente deve conseguir consultar quem está autorizado.
+
+
+
+
+Exemplo 18:
+
+ Usuário            Paciente
+
+ História 18: Como paciente idoso, com deficiência ou gestante, quero ter prioridade na análise
+
+ das minhas prescrições, conforme a lei.
+
+ Teste de Aceitação:​
+
+
+     ●​ O paciente com 80 anos ou mais deve vir primeiro na fila de análise;
+
+     ●​  Depois devem vir pacientes com 60 anos ou mais e, após conferência da unidade,
+
+        pessoas com deficiência e gestantes;
+
+     ●​ O paciente deve poder declarar deficiência ou gestação no perfil;
+
+     ●​ A unidade deve poder confirmar ou não a declaração.
+
+
+Exemplo 19:
+
+ Usuário            Administrador
+
+ História 19: Como administrador, eu quero definir a periodicidade das prescrições de uso
+
+ contínuo para que as próximas retiradas sejam agendadas automaticamente.
+
+ Teste de Aceitação:​
+
+
+     ●​ O sistema deve permitir informar a periodicidade, em dias, na revisão;
+
+     ●​ O sistema deve criar o agendamento do ciclo seguinte 7 dias antes da data prevista;
+
+     ●​ O sistema não deve criar ciclos depois do vencimento da prescrição;
+
+     ●​ O paciente deve ser avisado do novo agendamento.
+
+
+
+                                                                                   pág. 42
+
+===== PDF 44 =====
+       CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+Exemplo 20:
+
+ Usuário            Administrador universal
+
+ História 20: Como administrador universal, eu quero gerenciar a equipe da rede para controlar
+
+ quem acessa o sistema.
+
+ Teste de Aceitação:​
+
+
+     ●​ O sistema deve permitir cadastrar um funcionário com senha provisória, exibida uma
+
+        única vez;
+
+     ●​ O sistema deve gerar convites de uso único, válidos por 7 dias, e permitir cancelá-los;
+
+     ●​ O sistema deve permitir desativar e reativar contas;
+
+     ●​ A conta desativada deve perder o acesso imediatamente;
+
+     ●​ O funcionário com senha provisória deve trocá-la no primeiro acesso.
+
+
+
+
+Exemplo 21:
+
+ Usuário            Administrador
+
+ História 21: Como administrador, eu quero gerar a lista de separação do dia para preparar os
+
+ insumos antes de os pacientes chegarem.
+
+ Teste de Aceitação:​
+
+
+     ●​ O sistema deve somar a quantidade de cada insumo a separar na data escolhida;
+
+     ●​ O sistema deve listar os pacientes por turno;
+
+     ●​ Quem avisou que não vai deve aparecer riscado e ficar fora do total.
+
+
+
+
+
+Exemplo 22:
+
+ Usuário            Administrador
+
+ História 22: Como administrador, eu quero ver a previsão de demanda dos insumos para pedir
+
+ reposição antes que o estoque acabe.
+
+ Teste de Aceitação:​
+
+
+     ●​ O sistema deve permitir escolher 30, 60 ou 90 dias;
+
+     ●​ O sistema deve considerar coletas agendadas, ciclos de uso contínuo, prescrições
+
+         autorizadas sem agendamento e a média das retiradas avulsas;
+
+     ●​ O sistema deve indicar a data provável em que cada insumo acaba.
+
+
+
+                                                                                   pág. 43
+
+===== PDF 45 =====
+       CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+Exemplo 23:
+
+ Usuário            Paciente
+
+ História 23: Como paciente, eu quero saber se os insumos que eu recebo estão disponíveis na
+
+ unidade para não ir até lá sem necessidade.
+
+ Teste de Aceitação:​
+
+
+     ●​ O sistema deve listar os insumos das prescrições autorizadas e válidas;
+
+     ●​ O sistema deve mostrar "Disponível" ou "Indisponível" para cada insumo;
+
+     ●​ O sistema não deve mostrar a quantidade em estoque ao paciente.
+
+
+
+
+Exemplo 24:
+
+ Usuário            Administrador
+
+ História 24: Como administrador, eu quero consultar as atividades da unidade para saber
+
+ quem fez cada ação e quando.
+
+ Teste de Aceitação:​
+
+
+     ●​ O sistema deve listar as ações do mais recente para o mais antigo;
+
+     ●​ O sistema deve permitir filtrar por tipo de ação e período;
+
+     ●​  Cada registro deve mostrar a ação, a situação anterior e a nova e o nome de quem a
+
+          realizou;
+
+     ●​ O administrador de unidade deve ver apenas os registros da sua unidade.
+
+
+
+
+
+Exemplo 25:
+
+ Usuário            Administrador
+
+ História 25: Como administrador, eu quero refazer o pedido de uma prescrição não autorizada
+
+ para que o autorizador a análise de novo com a minha observação.
+
+ Teste de Aceitação:​
+
+
+     ●​ O sistema só deve permitir refazer pedidos de prescrições não autorizadas;
+
+     ●​ O sistema deve exigir a observação da unidade;
+
+     ●​ A prescrição deve voltar à fila do autorizador;
+
+     ●​ O paciente deve ser avisado da nova análise.
+
+
+
+
+                                                                                   pág. 44
+
+===== PDF 46 =====
+           CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+      12.4.  Modelo de Acompanhamento da HU
+
+
+
+        Histórias            Estimativas          Semana          Tota  Desvi  Responsável
+                                        1    2    3   4     5         l     o
+   Cadastrar Usuário                                               3     +1    Ana Lívia e Kayki
+
+      Realizar Login                                                3     0    Ana Lívia e Kayki
+
+    Emitir Notificação                                               3     0       Lucas, Sara
+
+   Localizar pontos de                                              3     0       Isabelly e Ana
+
+         Coleta                                                                                          Lívia
+
+    Agendar coleta                                                3     +1     Lucas, Isabelly
+
+   Gerenciar insumos                                              3      -1    Ana Clara, Kayki
+
+    Enviar Prescrição                                               3     +2    Ana Clara, Ana
+
+                                                                                                           Lívia
+
+  Visualizar Notificações                                             3     0       Lucas, Kayki
+
+   Visualizar Histórico                                              3     0     Lucas, Kayki, Ana
+
+                                                                                                           Lívia
+
+   Autorizar Prescrição                                              3     +1       Sara, Lucas
+
+   Analisar Prescrição                                              3      -1    Ana Lívia, Lucas
+
+
+  Reenviar Prescrição                                              3      -1    Ana Lívia, Lucas
+
+        Corrigida
+
+     Consultar Meus                                                3     0    Ana Clara, Lucas
+
+    Agendamentos
+
+  Configurar Agenda da                                             3     0      Lucas, Isabelly
+
+       Unidade
+
+  Gerenciar Pacientes                                              3     +1     Isabelly, Ana Lívia
+
+Gerenciar Agendamentos                                            3     +1    Ana Clara, Lucas
+
+      Manter Perfil                                                 3     0        Kayki, Lucas
+
+    Gerenciar Equipe                                               3     +1    Lucas, Ana Clara
+
+Gerar Lista de Separação                                            3     0       Ana Clara,
+
+                                                                                                         Isabelly
+
+                                                                                          pág. 45
+
+===== PDF 47 =====
+            CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+ Consultar Meus Insumos                                            3     +1     Sara, Ana Clara
+
+  Executar Rotina Diária                                             3     0      Sara, Ana Clara
+
+ Acompanha Prescrições                                            3     0    Ana Lívia, Lucas
+
+       Participar do                                                 3     0        Kayki, Lucas
+
+     Agendamento
+
+Cadastrar Funcionário por                                           3      -1     Sara e Ana Lívia
+
+        Convite
+
+  Registrar Retirada de                                             3      -1       Isabelly, Kaiky
+
+       Insumos
+
+
+                   Tabela 27 – Quadro de Acompanhamento Diário (TELES, 2004, p. 258)
+
+
+
+
+
+                                                                                          pág. 46
+
+===== PDF 48 =====
+               CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+12.5.  Modelo de Entidades e Relacionamento
+
+
+
+
+
+                          Figura 5 – Modelo de Entidades e Relacionamentos (MER) do INSUMED.
+                                     Elaborado pelos autores no brModelo (2026).
+
+                                                                                                                           pág. 47
+
+===== PDF 49 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+13. Front End
+
+   O Front End do sistema Insumed corresponde à parte visual e interativa da aplicação,
+
+responsável  pela comunicação  entre  os  usuários e  as  funcionalidades  disponíveis. Seu
+
+desenvolvimento  foi realizado utilizando React, TypeScript, Vite, HTML5, CSS3 e Tailwind. a
+
+interface foi organizada de acordo com os diferentes perfis de acesso do sistema, contemplando
+
+pacientes, administradores e autorizadores. Foram desenvolvidas telas específicas para cada
+
+perfil, buscando proporcionar uma navegação intuitiva, organizada e de fácil compreensão.
+
+
+    13.1  Padrão de Design
+
+     O padrão de design do Insumed foi desenvolvido com o objetivo de manter a identidade
+
+visual e a consistência entre as diferentes telas do sistema. Para isso, foram estabelecidos
+
+padrões de cores, tipografia, botões, campos de preenchimento, menus e demais elementos da
+
+interface. A organização visual busca facilitar a compreensão das informações e a utilização das
+
+funcionalidades,  proporcionando  uma   experiência  simples  e   intuitiva  aos  pacientes,
+
+administradores e autorizadores. Além disso, os componentes visuais foram padronizados para
+
+manter a uniformidade durante a navegação pelo sistema.
+
+
+
+
+
+                        Figura 6 – Padrão de Design em Componentes
+
+                        Fonte: Elaborado pelos autores no Figma (2026)
+                                                                                   pág. 48
+
+===== PDF 50 =====
+CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+        Figura 7 – Padrão de Design em Ícones e Tamanhos
+
+          Fonte: Elaborado pelos autores no Figma (2026)
+                                                                      pág. 49
+
+===== PDF 51 =====
+                      CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+    13.1.1.  Mapa de navegação
+
+     É um diagrama que mostra a estrutura de um site ou sistema, indicando como as páginas se conectam e como o usuário pode navegar entre
+
+elas. Ele ajuda a planejar uma navegação clara e eficiente, melhorando a experiência do usuário.
+
+
+
+
+
+                                                          Figura 8 – Mapa de Navegação
+
+​                                                Fonte: Elaborado pelos autores no Lucidchart (2026)
+
+                                                                                                                                      pág. 50
+
+===== PDF 52 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+13.1.2   Protótipo de tela
+
+   13.1.2.1. Apresentação de Telas
+
+
+       Esta seção apresenta as principais telas da aplicação web INSUMED, desenvolvida para
+
+facilitar o acesso dos usuários às funcionalidades do sistema. Cada tela está relacionada ao seu
+
+respectivo  caso de  uso,  permitindo compreender como as  funcionalidades  previstas são
+
+disponibilizadas na aplicação. As telas a seguir foram capturadas em outubro de 2026, na versão
+
+atual do sistema, executada com dados fictícios de teste, e estão na ordem dos casos de uso.
+
+CSU01 – Cadastrar Paciente:
+
+
+
+
+
+                                 Figura 9 - Cadastrar Paciente
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+CSU02 – Realizar Login:
+
+
+
+
+
+                                  Figura 10 - Realizar Login
+
+                            Fonte: Elaborado pelos autores (2026)
+                                                                                   pág. 51
+
+===== PDF 53 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+CSU03 – Enviar Prescrição:
+
+
+
+
+
+                                 Figura 11 - Enviar Prescrição
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+CSU04 – Acompanhar Prescrições:
+
+
+
+
+
+                                Figura 12 - Minhas Prescrições
+
+                            Fonte: Elaborado pelos autores (2026)
+
+                                                                                   pág. 52
+
+===== PDF 54 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+CSU05 – Reenviar Prescrição Corrigida:
+
+
+
+
+
+                                Figura 13 - Reenviar Prescrição
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+CSU06 – Analisar Prescrição:
+
+
+
+
+
+                        Figura 14 - Solicitações Pendentes da Unidade
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+                                                                                   pág. 53
+
+===== PDF 55 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+                               Figura 15 - Revisão da Prescrição
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+CSU07 – Autorizar Prescrição:
+
+
+
+
+
+                    Figura 16 - Prescrições para Análise do Ator Autorizador
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+                                                                                   pág. 54
+
+===== PDF 56 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+                                Figura 17 - Autorizar Prescrição
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+CSU08 – Agendar Coleta:
+
+
+
+
+
+                            Figura 18 - Modal “Novo Agendamento”
+
+                            Fonte: Elaborado pelos autores (2026)
+
+                                                                                   pág. 55
+
+===== PDF 57 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+CSU09 – Gerenciar Agendamentos:
+
+
+
+
+
+                            Figura 19 - Agendamentos da Unidade
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+CSU10 – Registrar Retirada de Insumos:
+
+
+
+
+
+                             Figura 20 - Página “Coletas de hoje”
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+                                                                                   pág. 56
+
+===== PDF 58 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+                         Figura 21 - Atendimento aberto pelo QR Code
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+
+CSU11  e CSU12  –  Consultar Meus  Agendamentos  e  Participar do
+
+Agendamento:
+
+
+
+
+
+                           Figura 22 - Página “Meus agendamentos”
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+                                                                                   pág. 57
+
+===== PDF 59 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+CSU13 – Gerenciar Insumos:
+
+
+
+
+
+                                Figura 23 - Gerenciar Insumos
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+
+CSU14 – Consultar Meus Insumos:
+
+
+
+
+
+                              Figura 24 - Página “Meus Insumos”
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+
+                                                                                   pág. 58
+
+===== PDF 60 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+CSU15 – Localizar Pontos de Coleta:
+
+
+
+
+
+                            Figura 25 - Localizar Pontos de Coleta
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+CSU16 – Gerenciar Pacientes:
+
+
+
+
+
+                                 Figura 26 - Ficha do Paciente
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+                                                                                   pág. 59
+
+===== PDF 61 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+CSU17 – Configurar Agenda da Unidade:
+
+
+
+
+
+                                Figura 27 - Horários da unidade
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+CSU18 – Gerar Lista de Separação:
+
+
+
+
+
+                            Figura 28 - Página “Lista de Separação”
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+                                                                                   pág. 60
+
+===== PDF 62 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+CSU20 – Visualizar Histórico:
+
+
+
+
+
+                          Figura 29 - Página “Atividades da unidade”
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+                          Figura 30 - Página “Histórico da Prescrição”
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+                                                                                   pág. 61
+
+===== PDF 63 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+CSU21 – Gerenciar Equipe:
+
+
+
+
+
+                             Figura 31 - Página “Equipe da Rede”
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+CSU22 – Cadastrar Funcionário por Convite:
+
+
+
+
+
+                       Figura 32 - Cadastro de Administrador por Convite
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+                                                                                   pág. 62
+
+===== PDF 64 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+CSU23 – Manter Perfil:
+
+
+
+
+
+                                 Figura 33 - Perfil do Paciente
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+                            Figura 34 - Perfil do Ator Administrador
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+                                                                                   pág. 63
+
+===== PDF 65 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+CSU24 e CSU25 – Emitir e Visualizar Notificações:
+
+
+
+
+
+                              Figura 35 - Notificações do paciente
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+   13.1.2.2.   Elementos do Design
+
+
+      Os elementos visuais do INSUMED foram definidos com o objetivo de estabelecer uma
+
+identidade visual consistente e proporcionar uma experiência de utilização clara e intuitiva. A
+
+escolha das cores, tipografias e demais componentes da interface considera a organização das
+
+informações, a hierarquia visual e a facilidade de navegação, buscando manter um padrão entre
+
+as diferentes telas e funcionalidades do sistema.
+
+   13.1.2.2.1.   Tipografia
+
+
+       Para a composição visual da aplicação, foram selecionadas três famílias tipográficas:
+
+Inter, Poppins e Montserrat. A escolha considera características como legibilidade, clareza e
+
+versatilidade, além da possibilidade de estabelecer diferentes níveis de hierarquia entre as
+
+informações apresentadas.
+
+
+     A fonte Inter é utilizada nos títulos e textos principais, por apresentar boa legibilidade em
+
+interfaces digitais e favorecer a leitura de diferentes conteúdos. A Poppins é aplicada aos textos
+
+de apoio, contribuindo para uma apresentação visual organizada e equilibrada. Já a Montserrat é
+
+utilizada em menus e botões, destacando elementos de navegação e ações disponíveis ao
+
+usuário.
+
+
+     A combinação dessas fontes permite diferenciar títulos, informações complementares e
+
+elementos interativos sem comprometer a unidade visual da aplicação. Também são utilizadas
+                                                                                   pág. 64
+
+===== PDF 66 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+diferentes espessuras tipográficas para destacar conteúdos e estabelecer prioridades de leitura.
+
+Dessa forma, a tipografia contribui para uma interface mais organizada, legível e acessível,
+
+considerando também a diversidade de informações e os diferentes dispositivos utilizados para
+
+acessar o sistema.
+
+
+
+
+
+                     ​       Figura 36 - Guia das Fontes Usadas na Construção da Aplicação
+
+                                 Fonte: Elaborado pelos autores (2026)
+
+
+   13.1.2.2.2.  Cores
+
+
+     A paleta de cores do INSUMED foi construída predominantemente a partir de tons de azul,
+
+associados visualmente à saúde, à confiança e à segurança, aspectos considerados relevantes
+
+para um sistema que trabalha com informações de pacientes e com a distribuição de insumos
+
+médicos. O azul-escuro (#12009E) é utilizado em elementos estruturais, como cabeçalho e
+
+navegação,  contribuindo  para a  identidade  visual e a  hierarquia da  interface. Os  azuis
+
+intermediários (#001ED3 e #0042EC) são aplicados em botões e ações principais, facilitando a
+
+identificação das funcionalidades disponíveis em cada tela. Já o azul-claro (#0192FE) aparece em
+
+elementos de destaque, links e informações complementares.
+
+
+      As cores foram centralizadas em variáveis de tema e utilizadas de maneira padronizada
+
+nas diferentes páginas e perfis, contribuindo para a consistência visual da aplicação e facilitando a
+
+manutenção de sua identidade. As combinações entre textos e fundos também devem considerar
+
+critérios de contraste e legibilidade, especialmente nos elementos que apresentam informações
+
+importantes ao usuário.
+
+
+      As cores secundárias são utilizadas principalmente para representar os estados e as
+
+situações  do  sistema,  seguindo  convenções  visuais amplamente  reconhecidas. O  verde
+
+(#22C55E)  indica  operações  bem-sucedidas, como uma  solicitação  aprovada; o amarelo
+
+(#FBB404)  sinaliza  alertas ou pendências, como uma prescrição aguardando  análise; e o
+
+vermelho  (#D30000)  representa  erros  ou  recusas. Essas  cores são acompanhadas de
+
+                                                                                   pág. 65
+
+===== PDF 67 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+identificações textuais, permitindo que o usuário compreenda a situação de cada solicitação sem
+
+depender exclusivamente da diferenciação cromática.
+
+
+Paleta de Cores Primárias:
+
+
+
+
+
+                             Figura 37 - Paleta de Cores Primárias
+
+     Fonte: Elaborado pelos autores (2026), a partir das cores do arquivo de tema do sistema.
+
+
+Paleta de Cores de Apoio:
+
+
+
+
+
+                             Figura 38 - Paleta de Cores de Apoio
+
+     Fonte: Elaborado pelos autores (2026), a partir das cores do arquivo de tema do sistema.
+
+
+
+Paleta de Cores de Status:
+
+
+
+
+
+                             Figura 39 - Paleta de Cores de Status
+
+     Fonte: Elaborado pelos autores (2026), a partir das cores do arquivo de tema do sistema.
+                                                                                   pág. 66
+
+===== PDF 68 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+                               Paleta de Cores de Neutros:
+
+
+
+
+
+                          Figura 40 - Paleta de Cores de Tons Neutros
+
+     Fonte: Elaborado pelos autores (2026), a partir das cores do arquivo de tema do sistema.
+
+
+
+Gradientes:
+
+
+
+
+
+                               Figura 41 - Paleta de Gradientes
+
+     Fonte: Elaborado pelos autores (2026), a partir das cores do arquivo de tema do sistema.
+
+
+
+Cabeçalho e rodapé: utilizam gradientes lineares definidos no tema da aplicação. No cabeçalho,
+
+a transição ocorre entre os tons de azul #001ED3, #0042EC e #0192FE. No rodapé, são utilizados
+
+tons mais escuros, com transição de #0042EC a #12009E.
+
+
+Destaques e botões: utilizam tons de azul da identidade visual, especialmente #001ED3,
+
+#0042EC e #0192FE, conforme a finalidade de cada elemento.
+
+
+Fundo das páginas: utiliza cinza-azulado claro (#F5F7FB), enquanto os cartões e áreas de
+
+conteúdo utilizam branco (#FFFFFF), criando separação visual entre os componentes da interface.
+
+
+
+
+
+                                                                                   pág. 67
+
+===== PDF 69 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+                               Figura 42 - Footer com Gradiente
+
+                            Fonte: Elaborado pelos autores (2026).
+
+
+
+Cor de destaque: azul escuro, utilizado para realçar elementos da interface e estabelecer
+hierarquia visual.
+
+Cor dos títulos sobre fundo azul: branco (#FFFFFF), garantindo destaque e legibilidade.
+
+Cor dos títulos sobre fundo branco: azul principal da identidade visual, utilizado para manter a
+padronização e destacar os títulos.
+
+Cor do texto principal: cinza-azulado (#5B6475), utilizado na apresentação de informações e
+conteúdos gerais.
+
+Cor do texto em destaque: grafite escuro (#1F2430), empregado em informações que
+necessitam de maior evidência visual.
+
+As combinações de cores são definidas considerando a legibilidade e o contraste entre os textos e
+
+seus respectivos fundos, de modo a  facilitar a identificação das informações e a leitura dos
+
+conteúdos
+
+
+
+
+
+          .                                                                                                                                          ​
+                              Figura 43 - Mostra de Tons no Site.
+
+                            Fonte: Elaborado pelos autores (2026).
+
+
+
+                                                                                   pág. 68
+
+===== PDF 70 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+13.1.2.2.3. Imagens
+
+
+      As imagens do site são servidas no formato WebP, mais leve que JPG e PNG, e o banner
+
+principal tem versões de 768, 1440 e 2160 pixels de largura, carregadas de acordo com o
+
+tamanho da tela. As figuras a seguir mostram as imagens criadas pela equipe para a interface.
+
+
+
+
+
+                                    Figura 44 - Header.jpg
+
+                            Fonte: Elaborado pelos autores(2026).
+
+
+
+
+
+                               Figura 45 - Variações de Banners
+
+                            Fonte: Elaborado pelos autores(2026).
+
+
+
+                                                                                   pág. 69
+
+===== PDF 71 =====
+      CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+13.1.3.   Estrutura em HTML 5
+
+
+
+
+
+                                Figura 46 - Arquitetura 1
+
+                                   Fonte:(figma.com).
+
+
+
+
+
+                                Figura 47 - Arquitetura 2
+
+                                   Fonte:(figma.com).
+                                                                                pág. 70
+
+===== PDF 72 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+13.1.4 Regras de Ouro
+
+      As Oito Regras de Ouro do design de interfaces foram propostas por Ben Shneiderman
+
+como princípios práticos para tornar sistemas interativos mais fáceis de aprender, mais eficientes e
+
+menos sujeitos a erros (SHNEIDERMAN et al., 2016). Elas não são uma lista de verificação rígida,
+
+mas orientações que devem ser interpretadas de acordo com o público e o contexto de uso de
+
+cada sistema.
+
+      No caso do INSUMED, esse cuidado é ainda mais importante, porque o sistema atende
+
+três perfis com necessidades muito diferentes: o paciente, que pode ter pouca familiaridade com
+
+tecnologia e acessar pelo celular; o administrador do posto de saúde, que lida diariamente com
+
+prescrições, estoque e agendamentos; e o autorizador, responsável por aprovar as prescrições
+
+encaminhadas. A seguir, cada regra é explicada, associada a uma ou mais telas do sistema e
+
+acompanhada de uma figura que comprova sua aplicação.
+
+
+1. Esforce-se pela consistência
+
+
+       Sequências de ações semelhantes devem ser executadas de maneira uniforme em
+
+situações análogas. Isso implica a adoção de terminologia, cores, tipografia, ícones e disposição
+
+de elementos padronizados em toda a interface, de modo que o conhecimento adquirido pelo
+
+usuário em uma tela possa ser aplicado às demais.
+
+
+      No INSUMED, todas as definições de cores, fontes, tamanhos e espaçamentos foram
+
+centralizadas em um único arquivo de tema, elaborado em conformidade com os Elementos do
+
+Design descritos na seção 13.1.2.2: títulos e textos em Inter, textos de apoio em Poppins, menus e
+
+botões em Montserrat, e paleta cromática. Essa centralização assegura que qualquer alteração
+
+visual seja refletida de forma homogênea em todo o sistema.
+
+
+     A consistência estende-se também à estrutura das páginas. As telas destinadas ao
+
+paciente (Agendamentos, Enviar Prescrição, Pontos de Coleta e Perfil) compartilham o mesmo
+
+cabeçalho, composto pelo botão de menu à esquerda, pela saudação com o nome do usuário e
+
+pelo cartão de identificação com nome e CPF à direita; apresentam, logo abaixo, o mesmo botão
+
+"← Voltar"; e são finalizadas pelo mesmo rodapé. As mensagens do sistema seguem um padrão
+
+único  de  janela  de  diálogo  (biblioteca  SweetAlert2), com  ícone  verde  para  operações
+
+bem-sucedidas e vermelho para falhas.
+
+
+
+
+
+                                                                                   pág. 71
+
+===== PDF 73 =====
+      CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+        Figura 48 - Página Inicial com Cabeçalho e Demais Elementos Padronizados
+
+                          Fonte: Elaborado pelos autores (2026).
+
+
+
+
+
+Figura 49 - Página “Enviar Prescrição” com Cabeçalho e Demais Elementos Padronizados ao
+
+             Fundo e Cor Verde indicando Sucesso ao Anexar Prescrição
+
+                          Fonte: Elaborado pelos autores (2026).
+                                                                                 pág. 72
+
+===== PDF 74 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+2. Atender a usabilidade universal
+
+
+     A  interface deve reconhecer as necessidades de  usuários  diversos, considerando
+
+diferenças de experiência  (iniciantes e  especialistas),  faixa  etária,  dispositivo de acesso e
+
+eventuais deficiências. Explicações destinadas a usuários iniciantes e atalhos voltados a usuários
+
+experientes contribuem para tornar o sistema acessível a um público amplo.
+
+
+       Considerando que o site deve atender a usuários com diferentes perfis e níveis de
+
+familiaridade com a tecnologia, especialmente aqueles que apresentam dificuldades na utilização
+
+de plataformas digitais, a página inicial do paciente conta com a seção "Está com dificuldade de
+
+usar nosso site?", que disponibiliza um vídeo tutorial elaborado pela equipe para auxiliar na
+
+navegação. Os atalhos da página são apresentados em cartões amplos, compostos por ícones e
+
+textos descritivos, em substituição a links de dimensões reduzidas. Essa organização facilita o
+
+acesso direto às principais funcionalidades, sem a necessidade de abrir o menu lateral. A tela de
+
+envio de prescrição, por sua vez, apresenta, em linguagem acessível, a seção "Por que enviar sua
+
+prescrição?" antes de solicitar qualquer informação, além de informar os formatos de arquivo
+
+aceitos (JPG, PNG ou PDF) e o tamanho máximo permitido.
+
+
+     O sistema também se adapta ao dispositivo utilizado. Em telas com largura de até 768 px,
+
+correspondentes a smartphones, as páginas do paciente assumem o estilo de aplicativo e passam
+
+a exibir uma barra de navegação inferior com quatro botões amplos e identificados por texto
+
+(Início, Agenda, Prescrições e Enviar) e o botão "Mais", que reúne Meus insumos, Pontos de
+
+coleta e Meu  perfil. No que se refere à acessibilidade, o documento é declarado em língua
+
+portuguesa; todo elemento que recebe foco por meio do teclado apresenta contorno azul visível;
+
+os botões compostos apenas por ícones possuem rótulos para leitores de tela (como "Voltar" e
+
+"Fechar"); e as imagens dispõem de texto alternativo. Todas as páginas oferecem ainda o VLibras,
+
+para tradução em Libras, e um painel de acessibilidade que permite aumentar o texto para 115%
+
+ou 130%, ativar o alto contraste e ouvir a leitura da tela em voz alta, além de um atalho para pular
+
+direto ao conteúdo.
+
+
+
+
+
+                    Figura 50 - Informativo na Página de Enviar Prescrições
+
+                            Fonte: Elaborado pelos autores (2026).
+
+
+
+
+                                                                                   pág. 73
+
+===== PDF 75 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+                            Figura 51 - Sessão com Vídeo Tutorial
+
+                            Fonte: Elaborado pelos autores (2026).
+
+
+
+
+
+                              Figura 52 - Atalhos e Acessibilidade
+
+                            Fonte: Elaborado pelos autores (2026).
+
+
+3. Oferecer um feedback informativo
+
+
+       Toda ação do usuário deve ser acompanhada de uma resposta do sistema. Ações
+
+frequentes e de menor relevância admitem respostas discretas, ao passo que ações infrequentes
+
+ou de maior importância demandam respostas mais evidentes. O objetivo é que o usuário jamais
+
+permaneça em dúvida quanto ao resultado de suas ações.
+
+      Na tentativa de acesso com e-mail ou senha incorretos, a tela de login exibe a mensagem
+
+"E-mail ou senha incorretos." e informa quantas tentativas restam antes do bloqueio temporário do
+
+                                                                                   pág. 74
+
+===== PDF 76 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+acesso. Durante operações que dependem de comunicação com o servidor, os botões têm seu
+
+rótulo alterado e são temporariamente desabilitados: "Enviar" passa a exibir "Enviando..." na tela
+
+de prescrição; "Buscar" passa a exibir "Buscando..." na pesquisa por CEP; e "Confirmar" passa a
+
+exibir "Salvando..." no controle de estoque. Dessa forma, o usuário é informado de que a operação
+
+está em andamento, o que também evita o envio duplicado de solicitações.
+
+     O feedback manifesta-se, ainda, por meio de informações de acompanhamento. Na tela
+
+de Prescrições, cada prescrição enviada pelo paciente apresenta uma etiqueta colorida com sua
+
+situação atual e um rastreio em etapas, do envio até a retirada dos insumos. Na tela de Pontos de
+
+Coleta, cada unidade exibe sua distância em quilômetros em relação à localização do usuário.
+
+Para o administrador, a tela de Insumos apresenta os indicadores "Total de Insumos" e "Insumos
+
+Acabando", sendo este último calculado a partir dos itens com quantidade igual ou inferior a 15
+
+unidades.
+
+
+
+
+
+                        Figura 53 - Feedback ao Errar a Senha ou Email
+
+                            Fonte: Elaborado pelos autores (2026).
+
+
+
+
+
+                  Figura 54 - Feedback ao Carregar o Envio de uma Prescrição
+
+                            Fonte: Elaborado pelos autores (2026).
+
+
+                                                                                   pág. 75
+
+===== PDF 77 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+                  Figura 55 - Feedback Sobre o Andamento de uma Prescrição
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+4. Diálogos que indiquem o fim de uma ação
+
+      As sequências de ações devem ser organizadas em grupos com  início, meio e fim
+
+claramente definidos. A confirmação explícita da conclusão de uma tarefa proporciona ao usuário
+
+a sensação de realização, reduz a incerteza e o prepara para a atividade seguinte.
+
+      As principais tarefas de cada perfil são encerradas com uma janela de confirmação. Ao
+
+enviar a prescrição, o paciente recebe a mensagem "Prescrição Enviada com sucesso!", e o
+
+formulário é automaticamente esvaziado, sinalizando a conclusão daquele envio. Ao finalizar o
+
+cadastro, é exibida a mensagem "Cadastro realizado!", e o usuário é redirecionado à tela de login,
+
+que constitui a etapa subsequente natural do fluxo.
+
+      No perfil do administrador, a criação de um agendamento de coleta é confirmada pela
+
+janela "Agendamento criado com sucesso!", que informa o número de protocolo gerado, enquanto
+
+a lista de agendamentos é atualizada imediatamente. A revisão de uma prescrição e o pedido de
+
+reenvio são confirmados, respectivamente, pelas mensagens "Prescrição revisada" e "Reenvio
+
+solicitado", após as quais o sistema retorna à lista de pendências. No controle de estoque, a
+                                                                                   pág. 76
+
+===== PDF 78 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+mensagem "Movimentação  registrada!” encerra o  ciclo de  registro de entrada ou saída de
+
+insumos. No balcão, a conclusão da coleta é confirmada em uma janela com o protocolo, o nome
+
+do paciente e os insumos, e depois o atendimento passa para a lista de coletas concluídas.
+
+
+
+
+
+                                Figura 56 - Exemplo de acerto
+
+                            Fonte: Elaborado pelos autores (2026).
+
+
+
+
+5. Evite erros
+
+     O sistema deve ser projetado de modo a minimizar a possibilidade de o usuário cometer
+
+erros graves. Caso um erro ocorra, ele deve ser detectado o mais cedo possível, e o sistema deve
+
+oferecer instruções simples, construtivas e específicas para sua correção.
+
+      Na tela de cadastro, os campos obrigatórios são validados pelo próprio navegador, que
+
+impede o envio do formulário enquanto houver campos não preenchidos. A senha deve obedecer
+
+a um padrão mínimo de segurança (de 8 a 64 caracteres, sem espaços, contendo letra maiúscula,
+
+letra minúscula, número e caractere especial), o qual é informado ao usuário caso não seja
+
+atendido. O campo "Confirme sua senha" realiza a comparação entre as senhas em tempo real:
+
+sua borda torna-se vermelha quando os valores divergem e verde quando coincidem, permitindo a
+
+identificação do erro antes mesmo da submissão. Os campos de data utilizam o seletor de
+
+calendário nativo do navegador, e as opções de gênero e cor são apresentadas em listas de
+
+seleção, o que elimina a possibilidade de valores digitados incorretamente.
+
+
+
+                                                                                   pág. 77
+
+===== PDF 79 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+     O mecanismo de prevenção mais robusto encontra-se no controle de estoque do
+
+administrador. No modal "Fazer Movimentação", o sistema apresenta o estoque atual do insumo
+
+selecionado e calcula, em tempo real, o estoque resultante da operação. Caso o administrador
+
+tente registrar uma saída superior à quantidade disponível, a linha correspondente é destacada
+
+em vermelho com o aviso "Estoque insuficiente" no lugar do estoque resultante, e o botão
+
+"Confirmar" é desabilitado, impossibilitando o registro de estoque negativo. Outros exemplos
+
+incluem: a pesquisa por CEP, que aceita apenas caracteres numéricos e aplica automaticamente a
+
+máscara 00000-000; a revisão de prescrições, que exige a data de vencimento e não aceita data
+
+passada; e o envio de prescrições, que admite somente arquivos de imagem e PDF.
+
+
+
+
+
+                   Figura 57 - Erro de Cadastro por Preenchimento Incorreto
+
+                            Fonte: Elaborado pelos autores (2026).
+
+
+
+
+
+            Figura 58 - Bloqueio de Saída de Insumos Acima da Quantia em Estoque
+
+                            Fonte: Elaborado pelos autores (2026).
+                                                                                   pág. 78
+
+===== PDF 80 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+6. Permitir a fácil reversão de ações
+
+      Sempre que possível, a interface deve oferecer alternativas para corrigir ou cancelar
+
+ações realizadas pelo usuário. Esse princípio reduz as consequências de possíveis equívocos e
+
+proporciona maior segurança durante a utilização do sistema.​
+
+​     No INSUMED, esse princípio é aplicado principalmente por meio de recursos de edição e
+
+cancelamento de operações. Na tela de Perfil, o paciente pode alterar seus dados utilizando o
+
+ícone de edição ao lado de cada campo. A janela correspondente apresenta os valores atuais e
+
+oferece  as opções  "Salvar" e  "Cancelar",  permitindo  desistir da  alteração antes de sua
+
+confirmação.​
+
+​     No cadastro, o botão "Limpar" permite reiniciar o preenchimento do formulário. Já no
+
+modal "Novo Agendamento", destinado ao administrador, os produtos adicionados podem ser
+
+removidos individualmente antes da confirmação, e a opção "Cancelar" permite encerrar a
+
+operação sem criar o agendamento.​
+
+​     De maneira semelhante, o modal "Fazer Movimentação" pode ser fechado sem registrar a
+
+operação, por meio do botão "Cancelar", do ícone de fechamento ou da tecla Esc. Esses recursos
+
+permitem  interromper operações ainda não confirmadas e  corrigir seleções antes de sua
+
+execução.​
+
+​      Embora nem todas as ações realizadas no sistema possuam um mecanismo de desfazer,
+
+os recursos de edição e cancelamento disponíveis oferecem alternativas para corrigir informações
+
+e evitar a confirmação de operações indesejadas.
+
+
+                                               ​            ​            ​            ​            ​            ​
+
+
+
+
+
+                              Figura 59 - Editar Dados Pessoais
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+                       Figura 60 - Botão “Limpar” da Página de Cadastro
+
+                            Fonte: Elaborado pelos autores (2026).
+                                                                                   pág. 79
+
+===== PDF 81 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+7. Suportar o controle do usuário
+
+
+       Usuários experientes desejam a sensação de que estão no comando da interface e de
+
+que o sistema responde às suas ações, e não o contrário. A interface deve, portanto, evitar
+
+comportamentos inesperados e permitir que o usuário determine o percurso e o ritmo de sua
+
+interação.
+
+     O paciente dispõe de autonomia para definir sua navegação, que pode ser realizada pelo
+
+menu lateral, o qual destaca a página corrente e oferece a opção "Sair"; pela barra de navegação
+
+inferior, em dispositivos móveis; pelos cartões de atalho da página inicial; ou pelos links do rodapé.
+
+Na tela de Pontos de Coleta, cabe ao usuário decidir se compartilha ou não sua localização; em
+
+caso de recusa, o sistema disponibiliza a pesquisa por CEP como alternativa. Para cada unidade
+
+de saúde, o usuário pode optar entre "Ver no mapa" e "Ver rota", sendo que esta última abre o
+
+trajeto correspondente no Google Maps.
+
+      No perfil do administrador, a tela de Agendamentos confere ao usuário o controle sobre as
+
+informações exibidas, permitindo pesquisar por nome, CPF ou protocolo,  filtrar por situação
+
+(Todos, Agendado, Concluído, Cancelado e Não compareceu), consultar em aba própria os
+
+pedidos de outra data feitos pelos pacientes e delimitar o período por datas, com atualização da
+
+lista conforme os critérios selecionados. Cabe igualmente ao administrador decidir o momento de
+
+concluir ou cancelar cada agendamento.
+
+
+
+
+
+                            Figura 61 - Agendamentos (Autorizador)
+
+                            Fonte: Elaborado pelos autores (2026).
+
+
+
+                                                                                   pág. 80
+
+===== PDF 82 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+    Figura 62 - Após Não Permitir Acesso a Localização, o Site Disponibiliza a Busca Por CEP
+
+                            Fonte: Elaborado pelos autores (2026).
+
+
+8. Reduzir a carga de memória de curta duração
+
+
+     A capacidade humana de processamento de informações na memória de curto prazo é
+
+limitada. Assim, a interface deve apresentar as informações necessárias no momento em que são
+
+utilizadas, evitando que o usuário precise memorizar dados de uma tela para outra, uma vez que
+
+reconhecer uma informação exige menor esforço cognitivo do que recordá-la.
+
+     O cabeçalho das telas do paciente exibe permanentemente o nome e o CPF do usuário
+
+autenticado, e a página inicial apresenta o cartão "Seu próximo agendamento", com protocolo,
+
+insumos, data, horário e local da coleta. Desse modo, o paciente não necessita anotar ou
+
+memorizar quando e onde deverá retirar seus insumos. Os campos dos formulários apresentam
+
+exemplos do formato esperado, como "(99) 99999-9999", "123.456.789-00" e "00000-000", e os
+
+itens de menu combinam  ícones e  rótulos  textuais para  facilitar o reconhecimento das
+
+funcionalidades.
+
+      No modal "Novo Agendamento", o administrador não precisa memorizar os dados do
+
+paciente: à medida que o CPF é digitado, o sistema sugere os pacientes correspondentes,
+
+exibindo nome e CPF, bastando selecionar o registro adequado. No modal "Fazer Movimentação",
+
+o estoque atual do insumo é exibido na própria janela, juntamente com o estoque resultante da
+
+operação, dispensando a consulta à tabela de insumos. Na tela de Pontos de Coleta, cada
+
+unidade apresenta sua distância em relação ao usuário, e o botão "Ver rota" gera o trajeto
+
+automaticamente.
+
+
+
+
+
+                             Figura 63 - Buscar Paciente por CPF
+
+                            Fonte: Elaborado pelos autores (2026).
+                                                                                   pág. 81
+
+===== PDF 83 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+                 Figura 71: Agendamento e Prescrição Visíveis na Página Inicial
+
+                   Fonte: Elaborado pelos autores (2026), com dados fictícios.
+
+
+
+
+
+                         Figura 64 - Nome e CPF Fixos no Cabeçalho
+
+                            Fonte: Elaborado pelos autores (2026).
+
+
+
+
+14.​  Back End
+
+     O back end do sistema Insumed foi desenvolvido como uma API REST utilizando Node.js
+
+e Express.js, sendo responsável pelo processamento das requisições, pela execução das regras
+
+de  negócio,  pela comunicação com o banco de dados e  pelo  controle de acesso às
+
+funcionalidades da aplicação. Diferentemente do front end, essa camada não tem como finalidade
+
+apresentar a interface visual ao usuário, mas processar as solicitações recebidas e fornecer as
+
+respostas necessárias ao funcionamento do sistema.
+
+     A comunicação entre o back end e o front-end ocorre por meio de requisições HTTP, nas
+
+quais os dados são enviados e recebidos em formato JSON. Além disso, o back end utiliza rotas,
+
+controladores e middlewares para organizar o processamento das solicitações, executar as
+
+operações  necessárias e  aplicar mecanismos de  autenticação e  validação. Conforme a
+
+documentação  oficial  Express,js  (2026), o  framework  oferece  recursos de roteamento e
+
+middleware que permitem organizar o tratamento das requisições e respostas HTTP.
+
+
+
+
+
+                                                                                   pág. 82
+
+===== PDF 84 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+14.1    Arquitetura
+
+     A arquitetura do back end do INSUMED  foi pensada a  partir das características do
+
+    sistema: uma plataforma que atende três perfis distintos (paciente, administrador do posto de
+
+   saúde e autorizador) e que manipula dados pessoais e de saúde. Por isso, optou-se por
+
+    organizar a aplicação em camadas com responsabilidades bem delimitadas, de modo que
+
+   cada requisição passe por verificações de autenticação, validação e regras de negócio antes
+
+   de acessar qualquer informação armazenada, o que facilita a manutenção e o controle de
+
+    acesso.
+
+      Essa organização também mantém o back end independente do front end, pois ambos se
+
+   comunicam apenas por requisições e respostas, e se adequa à execução em nuvem na
+
+    plataforma Vercel. A seguir, apresentam-se a visão geral da comunicação entre front end, API
+
+   e banco de dados, o padrão arquitetural adotado e a estrutura de pastas do projeto
+
+
+      14.1.1​Visão geral:
+
+
+
+
+
+                                    Figura 65 - Arquitetura
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+14.1.2 Padrão arquitetural:
+
+arquitetura em camadas, Rotas → Controllers → Services → Models/Repositories → Banco.
+
+            ○​  Rotas: Definem os endpoints e direcionam as requisições.
+
+            ○​  Controllers:Recebem as requisições, acionam os serviços e retornam as respostas
+
+            ○​  Services: Concentram e executam as regras de negócio.
+
+            ○​  Models/Repositories: Realizam o acesso e as operações com o banco de dados
+
+            ○​  Middlewares: Executam funções intermediárias, como autenticação, validação e
+
+               tratamento de erros.
+                                                                                   pág. 83
+
+===== PDF 85 =====
+       CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+   ●​  14.1.3 Estrutura de pastas:
+
+Backend-Insumed/
+
+├── node_modules/
+
+├── public/
+
+├── src/
+
+│ ├── controllers/
+
+│ ├── database/
+
+│ ├── middlewares/
+
+│ ├── notificacoes/
+
+│ └── utils/
+
+├── .env
+
+├── routes.js
+
+├── server.js
+
+├── knexfile.js
+
+├── package.json
+
+├── package-lock.json
+
+├── gitignore
+
+├── README.md
+
+└── vercel.json
+
+
+
+
+
+                               Figura 66 - Estrutura de Pastas
+
+                           Fonte: Elaborado pelos autores (2026)
+
+                                                                                  pág. 84
+
+===== PDF 86 =====
+           CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+       14.2  Banco de Dados
+
+        O SGBD escolhido para o desenvolvimento do Insumed foi o PostgreSQL. A escolha se
+
+        justifica por ser uma solução gratuita, de código aberto e confiável, que oferece recursos de
+
+      integridade referencial, relacionamentos entre tabelas e suporte à linguagem SQL, atendendo às
+
+      necessidades de armazenamento e gerenciamento das informações do sistema.
+
+    SGBD: PostgreSQL
+
+      Versão: PostgreSQL 18.7
+
+      Licença: PostgreSQL License (licença de código aberto e gratuita).
+
+
+    Modelo Físico e Dicionário de Dados
+
+
+          Os quadros a seguir descrevem a estrutura física de cada tabela do banco de dados, no
+
+      formato do modelo físico: PK = chave primária; AUTOINC = valor gerado automaticamente; FK =
+
+     chave estrangeira; REQ. = preenchimento obrigatório; CAMPO REF. e TABELA REF. = origem da
+
+     chave estrangeira. FKs marcadas com (lógica) não estão declaradas no banco.
+
+
+
+
+
+Tabela 28:
+
+NOME FÍSICO: postosdesaude
+NOME LÓGICO: POSTO DE SAÚDE
+
+
+Nº  NOME                     TIPO          TAM.  PK  AUTOINC  FK       REQ.  CAMPO REF.  TABELA REF.
+
+1   pos_id                     Integer            X   X                X
+
+2   pos_nome               Varchar     100                        X
+
+3   pos_endereco            Varchar     200                        X
+
+4    pos_latitude             Numeric                                X
+
+5    pos_longitude           Numeric                                X
+
+6   pos_whatsapp            Text        20
+
+
+
+
+
+                                                                                         pág. 85
+
+===== PDF 87 =====
+           CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+Tabela 29:
+
+NOME FÍSICO: autorizador
+NOME LÓGICO: AUTORIZADOR
+
+
+Nº  NOME                     TIPO          TAM.  PK  AUTOINC  FK       REQ.  CAMPO REF.  TABELA REF.
+
+1   aut_id                     Integer          X  X            X
+
+2   aut_nome                Varchar     100                   X
+
+3   aut_email                Varchar     150                   X
+
+4   aut_senha               Varchar     255                   X
+
+5   aut_cpf                  Varchar     14                    X
+
+6    aut_tel                   Varchar     20                    X
+
+7   aut_ativo               Boolean                         X
+
+8   aut_senha_provisoria     Boolean                         X
+
+
+
+Tabela 30:
+
+NOME FÍSICO: administrador
+NOME LÓGICO: ADMINISTRADOR
+
+
+Nº  NOME                     TIPO          TAM.  PK  AUTOINC  FK       REQ.  CAMPO REF.  TABELA REF.
+
+1   adm_matricula           Varchar     100  X                X
+
+
+2   adm_cpf                 Varchar     14                    X
+
+
+3   adm_senha              Varchar     255                   X
+
+
+4   adm_nome              Varchar     100                   X
+
+
+5   adm_tel                 Varchar     20                    X
+
+
+6   adm_email               Varchar     255                   X
+
+
+7   pos_id                     Integer                    X              pos_id     postosdesaude
+
+
+8    tp_universal             Boolean
+
+
+9   adm_id                    Integer             X            X
+
+
+10  adm_ativo              Boolean                         X
+
+
+11   adm_senha_provisoria    Boolean                         X
+
+
+                                                                                         pág. 86
+
+===== PDF 88 =====
+           CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+Tabela 31:
+
+NOME FÍSICO: pacientes
+NOME LÓGICO: PACIENTE
+
+
+Nº  NOME                     TIPO          TAM.  PK  AUTOINC   FK      REQ.  CAMPO REF.  TABELA REF.
+
+1   pac_id                       Integer             X   X                X
+
+2   pac_nome                 Varchar      50                         X
+
+3   pac_email                 Varchar      60                         X
+
+4    pac_telefone               Varchar      15                         X
+
+5   pac_sexo                  Varchar      15
+
+6   pac_senha                Varchar      255                        X
+
+7   pac_cpf                    Varchar      15                         X
+
+8   pac_endereco             Varchar      100                        X
+
+9   pac_data_nasc           Date                                   X
+
+10  pac_raca                  Varchar      30
+
+11  pac_cep                   Varchar      15                         X
+
+12   pac_avatar                Varchar      10
+
+13  pac_pcd                  Boolean                                 X
+
+14   pac_gestante             Boolean                                 X
+
+15   pac_prioridade_conferida  Boolean
+
+
+
+Tabela 32:
+
+NOME FÍSICO: administrador
+NOME LÓGICO: ADMINISTRADOR
+
+
+Nº  NOME                     TIPO          TAM.  PK  AUTOINC  FK       REQ.  CAMPO REF.  TABELA REF.
+
+1   adm_matricula           Varchar     100  X                X
+
+
+2   adm_cpf                 Varchar     14                    X
+
+
+3   adm_senha              Varchar     255                   X
+
+
+4   adm_nome              Varchar     100                   X
+
+
+
+                                                                                         pág. 87
+
+===== PDF 89 =====
+           CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+NOME FÍSICO: administrador
+NOME LÓGICO: ADMINISTRADOR
+
+
+Nº  NOME                     TIPO          TAM.  PK  AUTOINC  FK       REQ.  CAMPO REF.  TABELA REF.
+
+5   adm_tel                 Varchar     20                    X
+
+
+6   adm_email               Varchar     255                   X
+
+
+7   pos_id                     Integer                    X              pos_id     postosdesaude
+
+
+8    tp_universal             Boolean
+
+
+9   adm_id                    Integer             X            X
+
+
+10  adm_ativo              Boolean                         X
+
+
+11   adm_senha_provisoria    Boolean                         X
+
+
+
+
+Tabela 33:
+
+NOME FÍSICO: insumo
+NOME LÓGICO: INSUMO
+
+
+Nº  NOME                     TIPO          TAM.  PK  AUTOINC   FK      REQ.  CAMPO REF.  TABELA REF.
+
+1    ins_id                     Integer          X  X            X
+
+2   ins_nome                 Text        150                   X
+
+3   ins_quantidade          Numeric                         X
+
+4   ins_marca               Varchar     100                   X
+
+5   pos_id                     Integer                    X             pos_id     postosdesaude
+
+
+
+
+Tabela 34:
+
+NOME FÍSICO: paciente_autorizado
+NOME LÓGICO: PESSOA AUTORIZADA
+
+Nº NOME                TIPO       TAM. PK  AUTOINC FK  REQ CAMPO   TABELA REF.
+                                                                                                                              .     REF.
+
+1   pau_id                    Integer          X   X            X
+
+2   pac_id                     Integer                      X   X     pac_id      pacientes
+
+                                                                                         pág. 88
+
+===== PDF 90 =====
+           CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+NOME FÍSICO: paciente_autorizado
+NOME LÓGICO: PESSOA AUTORIZADA
+
+Nº NOME                TIPO       TAM. PK  AUTOINC FK  REQ CAMPO   TABELA REF.
+                                                                                                                              .     REF.
+
+3   pau_nome                Text        100                   X
+
+4   pau_cpf                   Text        14                    X
+
+5   pau_parentesco           Text        50
+
+6   pau_telefone              Text        20
+
+7   pau_ativo               Boolean                         X
+
+8   pau_criado_em          Timestampt                       X
+                             z
+
+9   pau_criado_por           Text
+
+
+
+
+Tabela 35:
+
+NOME FÍSICO: solicitação
+NOME LÓGICO: SOLICITAÇÃO (PRESCRIÇÃO/AGENDAMENTO)
+
+
+Nº  NOME                   TIPO         TAM.  PK   AUTOINC   FK     REQ.  CAMPO    TABELA REF.
+                                                                                       REF.
+
+
+1     sol_id                          Integer            X    X                X
+
+
+2    sol_insumo_quant            Numeric                                 X
+
+
+3    pos_id                          Integer                           X                pos_id      postosdesaude
+
+
+4    pac_id                          Integer                           X                pac_id       pacientes
+
+
+5     ins_id                          Integer                           X                  ins_id       insumo
+
+
+6    sol_data_solicitacao          Timestamp
+
+
+7    sol_prescricao               Bytea
+
+8    sol_observacao                Text         150
+
+9    sol_status                    Varchar      30
+
+10   sol_motivo_reenvio            Varchar      255
+
+11   sol_prescricao_tipo            Varchar      50
+
+
+12   sol_data_de_coleta           Date
+
+
+                                                                                         pág. 89
+
+===== PDF 91 =====
+           CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+NOME FÍSICO: solicitação
+NOME LÓGICO: SOLICITAÇÃO (PRESCRIÇÃO/AGENDAMENTO)
+
+
+Nº  NOME                   TIPO         TAM.  PK   AUTOINC   FK     REQ.  CAMPO    TABELA REF.
+                                                                                      REF.
+
+13   sol_protocolo                 Varchar      20
+
+
+14   sol_data_vencimento         Date
+
+15   sol_motivo_nao_autorizado     Text         150
+
+16   sol_motivo_cancelamento      Text         150
+
+
+17   sol_data_cancelamento       Timestamptz
+
+
+18   sol_cancelado_por             Integer                           X              adm_id      administrador
+
+
+19   sol_origem_id                  Integer                           X                  sol_id        solicitacao
+
+
+20   sol_recado                     Text
+
+
+21   sol_data_anterior             Date
+
+22   sol_observacao_equipe        Text         150
+
+
+23   sol_codigo_qr                Uuid
+
+
+24   sol_periodicidade_dias         Integer
+
+
+25   sol_ciclo                        Integer                                  X
+
+26   sol_turno                      Text         20
+
+
+27   sol_pedido_data             Date
+
+28   sol_pedido_turno               Text         20
+
+29   sol_pedido_motivo             Text         150
+
+30   sol_pedido_situacao           Text         50
+
+31   sol_pedido_resposta           Text         150
+
+
+32   sol_pedido_em               Timestamptz
+
+33   sol_presenca                  Text         30
+
+
+34   sol_presenca_em             Timestamptz
+
+
+35   sol_retirado_por                Integer                           X                pau_id       paciente_autorizad
+                                                                                             (lógica)                     o
+
+36   sol_retirado_por_nome         Text         150
+
+
+                                                                                         pág. 90
+
+===== PDF 92 =====
+           CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+Tabela 36:
+
+NOME FÍSICO: solicitacao_item
+NOME LÓGICO: ITEM DA SOLICITAÇÃO
+
+Nº NOME                TIPO       TAM. PK  AUTOINC FK  REQ. CAMPO   TABELA REF.
+                                                                       REF.
+
+1    sit_id                      Integer          X   X           X
+
+2    sol_id                     Integer                      X   X       sol_id        solicitacao
+
+3    ins_id                     Integer                      X   X       ins_id      insumo
+
+4   sit_quantidade             Integer                          X
+
+
+
+
+Tabela 37:
+
+NOME FÍSICO: prescricao_versao
+NOME LÓGICO: VERSÃO DA PRESCRIÇÃO
+
+Nº NOME                TIPO       TAM. PK  AUTOINC  FK  REQ.  CAMPO  TABELA REF.
+                                                                         REF.
+
+1   ver_id                     Integer          X   X            X
+
+2    sol_id                     Integer                       X   X       sol_id      solicitacao
+
+3   ver_numero               Integer                           X
+
+4   ver_prescricao           Bytea
+
+5   ver_prescricao_tipo       Text         50
+
+6   ver_observacao           Text         150
+
+7   ver_motivo_reenvio       Text         150
+
+8   ver_enviada_em         Timestamptz
+
+9   ver_substituida_em       Timestamptz                        X
+
+
+
+
+
+                                                                                         pág. 91
+
+===== PDF 93 =====
+           CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+Tabela 38:
+
+NOME FÍSICO: hiatorico_solicitação
+NOME LÓGICO: HISTÓRICO
+
+
+Nº  NOME                     TIPO          TAM.  PK  AUTOINC  FK      REQ.  CAMPO REF.  TABELA REF.
+
+1    his_id                     Integer          X  X            X
+
+2    sol_id                     Integer                    X     X      sol_id       solicitacao
+
+3   his_acao                  Text        100                   X
+
+4    his_status_anterior        Text        50
+
+5   his_status_novo           Text        50
+
+6   his_detalhe               Text        150
+
+7   his_usuario_tipo          Text        30
+
+8   his_usuario_id             Integer
+
+9   his_usuario_nome         Text        100
+
+10  his_criado_em           Timestamptz                      X
+
+
+
+
+Tabela 39:
+
+NOME FÍSICO: notificacao
+NOME LÓGICO: NOTIFICAÇÃO
+
+
+Nº  NOME                     TIPO          TAM.  PK  AUTOINC   FK      REQ.  CAMPO REF.  TABELA REF.
+
+
+1    not_id                          Integer            X   X               X
+
+2    not_dest_tipo                  Text         30                       X
+
+
+3    not_dest_id                     Integer                                X
+
+4    not_evento                     Text         100                      X
+
+5    not_tom                       Text         30                       X
+
+6     not_titulo                      Text         150                      X
+
+7   not_mensagem                Text         150                      X
+
+
+8    not_prioridade                  Integer                                X
+
+9     not_link                        Text         255
+
+
+                                                                                         pág. 92
+
+===== PDF 94 =====
+           CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+NOME FÍSICO: notificacao
+NOME LÓGICO: NOTIFICAÇÃO
+
+
+Nº  NOME                     TIPO          TAM.  PK  AUTOINC   FK      REQ.  CAMPO REF.  TABELA REF.
+
+
+10   sol_id                          Integer                         X                  sol_id          solicitacao
+
+
+11   his_id                          Integer                         X                  his_id          historico_solicitacao
+                                                                                          (lógica)
+
+12   not_chave                  Text        255                      X
+
+
+13   not_criada_em               Timestamptz                            X
+
+
+14   not_atualizada_em           Timestamptz                            X
+
+
+15   not_lida_em                 Timestamptz
+
+
+
+
+Tabela 40:
+
+NOME FÍSICO: convite_equipe
+NOME LÓGICO: CONVITE DA EQUIPE
+
+
+Nº  NOME                     TIPO          TAM.  PK  AUTOINC  FK       REQ.  CAMPO REF.  TABELA REF.
+
+1   cnv_id                     Integer          X  X            X
+
+2    cnv_perfil                 Text        20                   X
+
+3   pos_id                     Integer                   X              pos_id     postosdesaude
+
+4   cnv_codigo_hash         Text        255                   X
+
+5   cnv_expira_em          Timestamptz                      X
+
+6   cnv_criado_por            Integer                   X             adm_id     administrador
+                                                                          (lógica)
+
+7   cnv_criado_em          Timestamptz                      X
+
+8   cnv_usado_em          Timestamptz
+
+9   cnv_usado_email         Text        150
+
+10  cnv_cancelado_em       Timestamptz
+
+
+
+
+
+                                                                                         pág. 93
+
+===== PDF 95 =====
+           CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+Tabela 41:
+
+NOME FÍSICO: posto_horaio
+NOME LÓGICO: HORÁRIO DO POSTO
+
+
+Nº  NOME                     TIPO          TAM.  PK  AUTOINC  FK      REQ.  CAMPO REF.  TABELA REF.
+
+1   phr_id                     Integer          X  X            X
+
+2   pos_id                     Integer                    X     X     pos_id     postosdesaude
+
+3   phr_dia_semana          Integer                          X
+
+4   phr_turno                 Text        20                    X
+
+5   phr_abre                  Text        5                    X
+
+6   phr_fecha                 Text        5                    X
+
+7   phr_vagas                 Integer
+
+
+
+
+Tabela 42:
+
+NOME FÍSICO: posto_bloqueio
+NOME LÓGICO: BLOQUEIO DO POSTO
+
+
+Nº  NOME                     TIPO          TAM.  PK  AUTOINC  FK       REQ.  CAMPO REF.  TABELA REF.
+
+1    pbl_id                     Integer          X  X            X
+
+2   pos_id                     Integer                    X     X     pos_id     postosdesaude
+
+3   pbl_data                Date                            X
+
+4   pbl_motivo                Text        150
+
+
+
+
+Tabela 43:
+
+NOME FÍSICO: coleta
+NOME LÓGICO: COLETA (ITEM AGENDAMENTO)
+
+
+Nº  NOME                     TIPO          TAM.  PK  AUTOINC  FK       REQ.  CAMPO REF.  TABELA REF.
+
+1    sol_id                     Integer          X         X     X      sol_id       solicitacao
+
+2    ins_id                     Integer          X         X     X      ins_id      insumo
+
+3   quantidade                Integer                          X
+
+
+
+
+                                                                                         pág. 94
+
+===== PDF 96 =====
+           CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+Tabela 44:
+
+NOME FÍSICO: notificacao_evento
+NOME LÓGICO: EVENTO DE NOTIFICAÇÃO
+
+
+Nº  NOME                 TIPO           TAM.   PK   AUTOINC  FK       REQ.  CAMPO REF.  TABELA REF.
+
+1    his_id                  Integer           X          X      X     his_id        historico_solicita
+                                                                           (lógica)                   cao
+
+2   nev_token             Text          255                     X
+
+3   nev_status            Text          30                      X
+
+4    nev_tentativas         Integer                             X
+
+5   nev_erro              Text          150
+
+6   nev_atualizado       Timestamptz                         X
+
+
+
+
+      Biblioteca de acesso ao banco
+
+            Para realizar a comunicação entre o backend do sistema Insumed e o banco de dados
+
+     PostgreSQL,  foi  utilizado a  biblioteca Knex.js, juntamente com o pacote pg(node-postgres),
+
+      responsável por estabelecer a conexão com o banco de dados.
+
+        O Knex.js é uma ferramenta desenvolvida para o ambiente JavaScript que facilita a
+
+      construção e a execução de consultas SQL, permitindo realizar operações de inserção, consulta,
+
+      atualização e exclusão de registros de maneira organizada e eficiente. Além disso, possibilita
+
+       estruturar as operações no banco de dados por meio de código JavaScript, reduzindo a
+
+      necessidade de escrever manualmente todas as instruções SQL.
+
+        O pacote pg atua como driver de conexão entre a aplicação e o PostgreSQL, permitindo
+
+     que o backend envie comandos ao banco de dados e receba os resultados das operações
+
+      realizadas.
+
+          No Insumed, essa combinação é utilizada para gerenciar as informações relacionadas aos
+
+      pacientes, postos de saúde, insumos, solicitações de prescrições e agendamentos de coleta.
+
+     Dessa forma, a integração entre o Knex.js e o pg contribui para o funcionamento das operações
+
+      entre a aplicação e o banco de dados.
+
+
+
+
+
+                                                                                         pág. 95
+
+===== PDF 97 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+14.3 Documentação da API (endpoints)
+
+
+A API segue o estilo REST: cada recurso do sistema possui uma URL e a ação desejada é
+
+indicada pelo método HTTP. Os dados trafegam em formato JSON. A URL base da API é
+
+https://backend-insumed-lhac.vercel.app
+
+
+
+Os métodos HTTP (e o CRUD)
+
+
+Tabela 45: CRUD
+
+Método    Ação      CRUD   Exemplo
+
+GET          Buscar/listar   Read     GET /pacientesall
+
+POST             Criar      Create     POST /pacientes
+
+PUT/PATCH    Atualizar    Update   PUT /pacientes/perfil
+
+DELETE         Excluir     Delete   DELETE /convites/:id
+
+
+   14.3.3  Exemplos de requisição e resposta
+
+
+Endpoint: GET/pacientesall (É responsável por permitir que o administrador obtenha os dados
+
+de todos pacientes.)
+
+
+Requisição enviada pelo front end:
+
+GET pacientesall HTTP/1.1
+
+Host: https://backend-insumed-lhac.vercel.app/pacientesall
+
+Content-Type: application/json
+
+Authorization: Bearer [token] eyJhbGciOiJIUzI1NiIs...
+
+
+Resposta de sucesso (200 – OK):
+
+
+
+
+
+                              Figura 67 - Código de Confirmação
+
+                            Fonte: Elaborado pelos autores (2026)
+                                                                                   pág. 96
+
+===== PDF 98 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+Resposta de erro de autenticação (401 – Unauthorized):
+
+
+
+
+
+                            Figura 68 - Código Erro de Autenticação
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+Endpoint: GET/prescricoes/historico (É responsável por permitir que o administrador visualize
+
+todo o histórico de prescrições de cada paciente.)
+
+Requisição enviada pelo front end:
+
+GET solicitacao/:id/prescricao HTTP/1.1
+
+Host: https://backend-insumed-lhac.vercel.app/prescricoes/historico
+
+Content-Type: application/json
+
+Authorization: Bearer [token] eyJhbGciOiJIUzI1NiIs...
+
+
+Resposta de sucesso (200 – OK):
+
+
+
+
+
+                              Figura 69 - Código de Confirmação
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+Resposta de erro de autenticação (401 – Unauthorized):
+
+
+
+
+
+                            Figura 70 - Código Erro de Autenticação
+
+                            Fonte: Elaborado pelos autores (2026)
+                                                                                   pág. 97
+
+===== PDF 99 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+Endpoint: POST /pacientes (E responsável pela realização de cadastro de pacientes )
+
+
+Requisição enviada pelo front end:
+
+POST /pacientes HTTP/1.1
+
+Host: https://backend-insumed-lhac.vercel.app/pacientes
+
+Content-Type: application/json
+
+JSON
+
+
+
+
+
+                                 Figura 71 - Post pacientes
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+Resposta de sucesso (201 – Created):
+
+
+
+
+
+                              Figura 72 - Código de Confirmação
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+Resposta de erro de validação da requisição (400 – Bad Request):
+
+
+
+
+
+                            Figura 73 - Código Erro de Validação
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+                                                                                   pág. 98
+
+===== PDF 100 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+Endpoint: POST /solicitacoes (E responsável por permitir o envio de uma nova prescrição pelo
+
+paciente. )
+
+
+Requisição enviada pelo front end:
+
+POST /solicitacoes HTTP/1.1
+
+Host: https://backend-insumed-lhac.vercel.app/solicitacoes
+
+Content-Type: application/json
+
+Authorization: Bearer [token] eyJhbGciOiJIUzI1NiIs...
+
+JSON
+
+
+
+
+
+                                 Figura 74 - Requisição Post
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+Resposta de sucesso (201 – Created):
+
+
+
+
+
+                              Figura 75 - Código de Confirmação
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+Resposta de erro de permissão de acesso (403 – Forbidden):
+
+
+
+
+
+                       Figura 76 - Código Erro de Permissão de Acesso
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+                                                                                   pág. 99
+
+===== PDF 101 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+Endpoint: PUT /minha-senha (E responsável por alterar a senha atual, inclusive concluir a troca
+
+exigida no primeiro acesso.)
+
+
+Requisição enviada pelo front end:
+
+PUT /minha-senha HTTP/1.1
+
+Host: https://backend-insumed-lhac.vercel.app/solicitacoes
+
+Content-Type: application/json
+
+Authorization: Bearer [token] eyJhbGciOiJIUzI1NiIs...
+
+JSON
+
+
+
+
+
+                           Figura 77 - Requisição PUT/minha-senha
+
+                            Fonte: Elaborado pelos autores (2026)
+
+Resposta de sucesso (200 – Ok):
+
+
+
+
+
+                              Figura 78 - Código de Confirmação
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+Resposta de erro de validação da requisição (400 – Bad Request):
+
+
+
+
+
+                             Figura 79 - Código Erro de Validação
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+                                                                                  pág. 100
+
+===== PDF 102 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+Endpoint: PATCH /insumos/:id (É responsável por registrar entrada ou saída de estoque .)
+
+
+Requisição enviada pelo front end:
+
+PATCH /insumos/:id HTTP/1.1
+
+Host: https://backend-insumed-lhac.vercel.app/insumos/:id
+
+Content-Type: application/json
+
+Authorization: Bearer [token] eyJhbGciOiJIUzI1NiIs..
+
+JSON
+
+
+
+
+
+                                Figura 80 - Código Atualização
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+
+Resposta de sucesso (200 – Ok):
+
+
+
+
+
+                                Figura 81 - Código de Sucesso
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+Resposta de erro de recurso não encontrado (404 – Not Found).
+
+
+
+
+
+                                  Figura 82 - Código de Erro
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+Endpoint: DELETE /convites/:id (É responsável por cancelar o convite que ainda não foi
+
+utilizado e convite dentro da validade.)
+
+                                                                                  pág. 101
+
+===== PDF 103 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+Requisição enviada pelo front end:
+
+DELETE /convites/:id HTTP/1.1
+Host: https://backend-insumed-lhac.vercel.app/convites/:id
+
+Content-Type: application/json
+
+Authorization: Bearer [token] eyJhbGciOiJIUzI1NiIs..
+
+Resposta de sucesso (200 – Ok):
+
+
+
+
+
+                            Figura 83 - Código de Validação Correta
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+Resposta de erro de conflito na requisição (409 – Conflict)
+
+
+
+
+
+                             Figura 84 - Código Erro de Requisição
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+Endpoint: DELETE /postos/:id/bloqueios/bloqueio (É responsável por reabrir um dia
+
+estabelecido como inativo pelo posto)
+
+
+Requisição enviada pelo front end:
+
+DELETE /postos/:id/bloqueios/:bloqueio HTTP/1.1
+Host:https://backend-insumed-lhac.vercel.app/postos/:id/bloqueios/:bloqueio
+
+Content-Type: application/json
+
+Authorization: Bearer [token] eyJhbGciOiJIUzI1NiIs..
+
+Resposta de sucesso (200 – Ok):
+
+
+
+
+
+                                Figura 85 - Código de Sucesso
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+                                                                                  pág. 102
+
+===== PDF 104 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+Resposta de erro de recurso não encontrado (404 – Not Found).
+
+
+
+
+
+                      Figura 86 - Código Erro de Recurso Não Encontrado
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+14.4 Segurança
+
+
+A segurança do INSUMED foi considerada desde o desenvolvimento do Back-End, em razão de a
+
+plataforma manipular informações pessoais e dados sensíveis relacionados à saúde. Nesse
+
+sentido, foram adotados mecanismos de autenticação, controle de acesso e proteção das
+
+informações armazenadas e transmitidas.
+
+
+As senhas dos usuários são protegidas por meio do bcrypt, algoritmo de hash que impede o
+
+armazenamento das credenciais em texto puro. Para a autenticação, foi implementado o JSON
+
+Web Token (JWT), que permite identificar usuários autenticados por meio de tokens assinados e
+
+com tempo de expiração definido. O controle de acesso às funcionalidades é realizado por
+
+middlewares, responsáveis por verificar a autenticação e as permissões associadas aos diferentes
+
+perfis de usuário. Dessa maneira, cada requisição passa pelas verificações necessárias antes de
+
+acessar determinadas funcionalidades da API.
+
+
+Além disso, são utilizadas validações de dados no servidor e consultas parametrizadas, a fim de
+
+reduzir os riscos de ataques de SQL Injection, bem como configurações de segurança por meio do
+
+Helmet e do CORS. As informações sensíveis de configuração, como credenciais e chaves de
+
+acesso, são mantidas em variáveis de ambiente (.env), o que evita sua exposição direta no
+
+código-fonte e nos repositórios.
+
+
+Essas medidas relacionam-se aos princípios da Lei Geral de Proteção de Dados Pessoais
+
+(LGPD), Lei nº 13.709/2018, que estabelece diretrizes para o tratamento de dados pessoais. No
+
+contexto do INSUMED,  tal preocupação é especialmente relevante devido à natureza das
+
+informações manipuladas pela plataforma, o que exige cuidados com a confidencialidade, a
+
+integridade e o acesso adequado aos dados.
+
+
+
+
+
+                                                                                  pág. 103
+
+===== PDF 105 =====
+CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+                Figura 87 - Criptografia de Senhas
+
+              Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+          Figura 88 - Controle de Acesso por Middlewares
+
+              Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+                    Figura 89 - Login Unificado
+
+              Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+                                                                     pág. 104
+
+===== PDF 106 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+14.5 Tratamento de Erros e Códigos HTTP
+
+
+Tabela 46:
+
+ Código      Significado                       Aplicação no Insumed
+
+ 200        OK-Requisição    realizada   com  Consulta  de   informações,  como
+             sucesso                          insumos e agendamentos.
+
+ 201         Created-Registro    criado   com  Cadastro de pacientes ou criação de
+             sucesso                                 solicitações.
+
+ 204       No  Content-Requisição  realizada  Exclusão ou atualização de registros
+           com  sucesso,  sem  retorno  de  sem necessidade de retornar dados.
+             conteúdo
+
+ 400       Bad Request-Requisição inválida    Quando  os dados  enviados estão
+                                                       incorretos ou incompletos.
+
+ 401        Unauthorized-Não  autorizado  por  Quando   o   usuário   não   está
+                  falta de autenticação válida           autenticado ou o token é inválido.
+
+ 403        Forbidden-Acesso proibido         Quando o usuário tenta acessar uma
+                                                    funcionalidade  sem  a  permissão
+                                                    necessária.
+
+ 404        Not found-Recurso não encontrado   Quando  o   registro  ou  endpoint
+                                                          solicitado não existe.
+
+ 500          Internal Server Error-Erro interno do  Quando ocorre uma falha inesperada
+               servidor                         no servidor ou no processamento da
+                                                       requisição.
+
+
+
+
+Após ser feita uma realização de busca no banco de dados bem sucedida gera o status 200.
+
+
+
+
+
+                                    Figura 90 - Status 200
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+                                                                                  pág. 105
+
+===== PDF 107 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+Ao ser cadastrado um insumo corretamente e gerado o status 201.
+
+
+
+
+
+                                    Figura 91 - Status 201
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+O status é gerado após um convite criado pelo administrador universal ser cancelado.
+
+
+
+
+
+                                     Figura 92 - Erro 204
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+Após um campo não comprir as validações emposta no campo de cadastro de pacientes e gerado
+
+um erro com status 400
+
+
+
+
+
+                                    Figura 93 - Status 400
+
+                             Fonte: Elaborado pelos autores(2026)
+
+O erro 401 é gerado quando o sistema não consegue identificar o paciente por meio dos dados de
+
+autenticação da sessão, impedindo o envio da solicitação de insumos.
+
+
+
+
+
+                                    Figura 94 - Status 401
+
+                            Fonte: Elaborado pelos autores (2026)
+                                                                                  pág. 106
+
+===== PDF 108 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+O erro 403 é gerado quando o usuário está autenticado, mas não possui a permissão necessária
+
+para acessar a rota.
+
+
+
+
+
+                                    Figura 95 - Status 403
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+O sistema retorna o erro 404 após ser realizado uma busca no banco de dados e não conseguir
+
+ser encontrado o insumo.
+
+
+
+
+
+                                     Figura 96 - Erro 404
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+O erro 500 é gerado quando acontece alguma falha interna no servidor durante a execução da
+
+rota para buscar todos os pacientes.
+
+
+
+
+
+                                     Figura 97 - Erro 500
+
+                             Fonte: Elaborado pelos autores(2026)
+
+
+
+
+
+                                                                                  pág. 107
+
+===== PDF 109 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+   15.​Considerações Finais
+
+
+O  desenvolvimento do INSUMED  permitiu compreender a  importância da  tecnologia da
+
+informação como ferramenta de apoio à organização dos serviços de saúde, especialmente no
+
+que diz respeito à gestão e à distribuição de insumos médicos. Ao longo da pesquisa, foi possível
+
+identificar que as dificuldades enfrentadas pelos pacientes não estão relacionadas exclusivamente
+
+à disponibilidade dos materiais, mas também à falta de integração entre informações, à ausência
+
+de previsibilidade nas datas de retirada e às falhas de comunicação entre os usuários e as
+
+unidades responsáveis pelo atendimento.
+
+
+Diante desse cenário, o projeto teve como propósito desenvolver uma aplicação web capaz de
+
+centralizar e organizar as  principais etapas envolvidas na  solicitação, autorização e coleta
+
+periódica de insumos. A pesquisa exploratória realizada contribuiu para fundamentar a proposta,
+
+evidenciando dificuldades recorrentes enfrentadas pelos usuários e reforçando a necessidade de
+
+uma solução que aproximasse pacientes e profissionais de saúde por meio de um ambiente digital
+
+integrado.
+
+
+Durante o desenvolvimento, os objetivos estabelecidos foram traduzidos em funcionalidades que
+
+contemplam  diferentes etapas desse  processo, como o  envio de  prescrições médicas, o
+
+gerenciamento e a autorização de  solicitações, a consulta à disponibilidade de insumos, o
+
+agendamento de coletas, a emissão de comprovantes com QR Code, o envio de notificações e o
+
+acompanhamento do histórico. Além disso, recursos como a organização de agendas por turnos e
+
+vagas, a localização de pontos de coleta e a geração de agendamentos recorrentes foram
+
+incorporados com o propósito de proporcionar maior organização e previsibilidade ao atendimento.
+
+
+A construção da plataforma também representou uma oportunidade de aplicar, de maneira
+
+integrada, os conhecimentos adquiridos ao longo do Curso Técnico em Informática para Internet,
+
+envolvendo modelagem de sistemas, desenvolvimento de interfaces, programação, estruturação
+
+de banco de dados, integração entre serviços e implementação de mecanismos de segurança. A
+
+utilização de ferramentas e metodologias como UML, Design Thinking e Scrum contribuiu para
+
+orientar as etapas do projeto, desde a compreensão do problema até a implementação de suas
+
+funcionalidades.
+
+
+Os resultados alcançados demonstram a viabilidade técnica da proposta e evidenciam o potencial
+
+do INSUMED como instrumento de apoio à gestão operacional dos insumos para a saúde. Ao
+
+reunir informações que anteriormente poderiam estar dispersas em diferentes registros e canais
+
+de comunicação, o sistema busca reduzir desencontros de informações, evitar deslocamentos
+
+desnecessários e facilitar o acompanhamento das solicitações, beneficiando tanto os pacientes
+
+quanto os profissionais responsáveis pela administração das unidades.
+
+
+                                                                                  pág. 108
+
+===== PDF 110 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+Entretanto, é importante reconhecer que a implementação de uma ferramenta tecnológica, por si
+
+só, não soluciona todos os problemas relacionados à  distribuição de insumos médicos. A
+
+efetividade da proposta depende também da disponibilidade física dos materiais, da atualização
+
+adequada das informações, da adesão dos profissionais e pacientes e da infraestrutura necessária
+
+para sua utilização. Nesse sentido, o INSUMED não se propõe a substituir as responsabilidades
+
+dos serviços de saúde, mas a oferecer um recurso complementar para tornar seus processos mais
+
+organizados, transparentes e acessíveis.
+
+
+Como perspectivas futuras, destacam-se a possibilidade de ampliar a utilização da plataforma em
+
+diferentes unidades de saúde,  realizar testes de usabilidade com pacientes e profissionais,
+
+aprimorar os mecanismos de acompanhamento e monitoramento das solicitações e desenvolver
+
+novas funcionalidades a partir das necessidades identificadas durante sua utilização. Também se
+
+considera importante avaliar o desempenho do sistema em um cenário real de atendimento,
+
+permitindo verificar seus impactos nos processos de gestão e coleta de insumos.
+
+
+Por fim, o INSUMED representa não apenas a aplicação prática dos conhecimentos técnicos
+
+desenvolvidos durante a formação, mas também o resultado de um trabalho orientado por uma
+
+necessidade social concreta. Ao aproximar tecnologia e saúde, o projeto busca contribuir para a
+
+construção de processos mais eficientes e para a melhoria da experiência de pessoas que
+
+dependem do recebimento periódico de materiais essenciais. Dessa forma, espera-se que a
+
+iniciativa  possa  ultrapassar o  contexto acadêmico em que  foi desenvolvida e  encontrar
+
+oportunidades de aprimoramento e aplicação, mantendo como princípio central a utilização da
+
+tecnologia em benefício das pessoas.
+
+
+
+
+
+                                                                                  pág. 109
+
+===== PDF 111 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+Referências Bibliográficas:
+
+
+AGÊNCIA NACIONAL DE SAÚDE SUPLEMENTAR (ANS). Rol de Procedimentos e
+
+Eventos em Saúde. Rio de Janeiro: ANS, 2022. Disponível em: https://www.gov.br/ans.
+
+Acesso em: 2 jul. 2026.
+
+
+BRASIL. Constituição (1988). Constituição da República Federativa do Brasil de 1988.
+
+Brasília,    DF:    Presidência    da    República,    1988.     Disponível    em:
+
+https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm.  Acesso  em:  2   jul.
+
+2026.
+
+
+BRASIL. Lei nº 8.080, de 19 de setembro de 1990. Dispõe sobre as condições para a
+
+promoção, proteção e recuperação da saúde, a organização e o funcionamento dos
+
+serviços correspondentes e dá outras providências. Diário Oficial da União: Brasília, DF,
+
+20 set. 1990. Disponível em: https://www.planalto.gov.br/ccivil_03/leis/l8080.htm. Acesso
+
+em: 2 jul. 2026.
+
+
+BRASIL. Ministério da Saúde. Com apoio do SUS, ostomizados garantem inclusão.
+
+Brasília,                  2022.                    Disponível                em:
+
+https://www.gov.br/saude/pt-br/assuntos/noticias/2022/novembro/com-apoio-do-sus-ostom
+
+izados-garantem-inclusao. Acesso em: 2 jul. 2026.
+
+
+BRASIL. Ministério da Saúde. Política Nacional de Atenção Básica (PNAB). Brasília:
+
+Ministério da Saúde, 2017. Disponível em: https://aps.saude.gov.br/biblioteca. Acesso em:
+
+2 jul. 2026.
+
+
+CÂMARA DOS DEPUTADOS. Debatedores criticam descaso do sistema de saúde com
+
+pessoas       ostomizadas.         Brasília,       2022.        Disponível      em:
+
+https://www.camara.leg.br/noticias/923549-debatedores-criticam-descaso-do-sistema-de-
+
+saude-com-pessoas-ostomizadas/. Acesso em: 2 jul. 2026.
+
+
+CAMPO GRANDE NEWS. Com feridas abertas, idoso reclama de falta de materiais para
+
+curativo    em    USF.    Campo     Grande,     2024.     Disponível    em:
+
+https://www.campograndenews.com.br/direto-das-ruas/com-feridas-abertas-idoso-reclama
+
+-de-falta-de-materiais-para-curativo-em-usf. Acesso em: 2 jul. 2026.
+
+
+
+
+
+                                                                                  pág. 110
+
+===== PDF 112 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+CONSELHO NACIONAL DE SECRETÁRIOS DE SAÚDE (CONASS).  Assistência
+
+farmacêutica no SUS: desafios e perspectivas. Brasília: CONASS, 2023. Disponível em:
+
+https://www.conass.org.br. Acesso em: 2 jul. 2026.
+
+
+HNT. Paciente ostomizado denuncia falta de bolsas de colostomia no Hospital Júlio
+
+Müller.             Cuiabá,            2023.             Disponível           em:
+
+https://www.hnt.com.br/cidades/paciente-ostomizado-denuncia-falta-de-bolsas-de-colosto
+
+mia-no-hospital-julio-muller-veja-video/348961. Acesso em: 2 jul. 2026.
+
+
+JC ONLINE. Após meses em falta, Hospital Barão de Lucena recebe bolsas de ostomia.
+
+Recife,                   2024.                    Disponível                 em:
+
+https://jc.uol.com.br/colunas/saude-e-bem-estar/2024/09/17/apos-meses-em-falta-hospital
+
+-barao-de-lucena-recebe-bolsas-de-ostomia.html. Acesso em: 2 jul. 2026.
+
+
+MENDES, Eugênio Vilaça. As redes de atenção à saúde. 2. ed. Brasília: Organização
+
+Pan-Americana da Saúde, 2011.
+
+
+NOTIBRAS. Pacientes denunciam  falta de bolsas de ostomia no SUS há um ano.
+
+Brasília,                  2026.                    Disponível                em:
+
+https://www.notibras.com/site/pacientes-denunciam-falta-de-bolsas-de-ostomia-no-sus-ha
+
+-um-ano/. Acesso em: 2 jul. 2026.
+
+
+ORGANIZAÇÃO PAN-AMERICANA DA SAÚDE (OPAS). Redes integradas de serviços
+
+de saúde: conceitos, opções de política e roteiro para implementação nas Américas.
+
+Brasília: OPAS, 2011.
+
+
+SILVA, et al. Insuficiência de insumos para a realização de curativos na atenção primária
+
+à saúde: uma revisão integrativa. 2025.
+
+
+STARFIELD, Bárbara. Atenção primária: equilíbrio entre necessidades de saúde, serviços
+
+e tecnologia. Brasília: UNESCO; Ministério da Saúde, 2002.
+
+
+UOL VIVA BEM. Preta Gil retira bolsa de ostomia: entenda o procedimento e os direitos
+
+dos       pacientes.      São       Paulo,       2023.       Disponível      em:
+
+https://www.uol.com.br/vivabem/noticias/redacao/2023/12/01/preta-gil-retira-bolsa-ostomia
+
+-entenda-o-que-e-o-procedimento.htm. Acesso em: 2 jul. 2026.
+
+
+
+
+                                                                                   pág. 111
+
+===== PDF 113 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+LARMAN, Craig. Utilizando UML e padrões: uma introdução à análise e ao projeto
+
+orientados a objetos e ao Processo Unificado. Tradução de Luiz Augusto Meirelles
+
+Salgado e João Tortello. Porto Alegre: Bookman, 2004.
+
+
+HEUSER, Carlos Alberto. Projeto de banco de dados. 6. ed. Porto Alegre: Bookman,
+
+2009.
+
+
+BROWN, Tim. Design Thinking: uma metodologia poderosa para decretar o fim das
+
+velhas ideias. Rio de Janeiro: Elsevier, 2010.
+
+
+LIEDTKA, Jeanne; OGILVIE, Tim. A essência do Design Thinking: transforme a
+
+maneira como você desenvolve produtos, serviços, processos e estratégias. Rio de
+
+Janeiro: Alta Books, 2018.
+
+
+SCHWABER, Ken; SUTHERLAND, Jeff. Guia do Scrum: o guia definitivo para o
+
+Scrum – as regras do jogo. 2020.
+
+
+BRASIL. Lei nº 10.048, de 8 de novembro de 2000. Dá prioridade de atendimento
+
+às pessoas que especifica, e dá outras providências. Diário Oficial da União:
+
+
+Brasília,       DF,      9        nov.       2000.       Disponível      em:
+
+https://www.planalto.gov.br/ccivil_03/leis/l10048.htm. Acesso em: 25 out. 2026.
+
+
+BRASIL. Lei nº 10.741, de 1º de outubro de 2003. Dispõe sobre o Estatuto da
+
+Pessoa Idosa e dá outras providências. Diário Oficial da União: Brasília, DF, 3 out.
+
+2003.  Disponível em:  https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741.htm.
+
+Acesso em: 25 out. 2026.
+
+
+BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados
+
+Pessoais (LGPD). Diário Oficial da União: Brasília, DF, 15 ago. 2018. Disponível
+
+em:       https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm.
+
+Acesso em: 25 out. 2026.
+
+
+ORACLE.       MySQL        Workbench.          Disponível        em:
+
+https://www.mysql.com/products/workbench/. Acesso em: 25 out. 2026.
+
+
+EXPRESS.JS.         Using          middleware.          Disponível         em:
+
+https://expressjs.com/pt-br/guide/using-middleware/. Acesso em: 28 nov. 2026.
+
+
+                                                                                  pág. 112
+
+===== PDF 114 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+EXPRESS.JS.  Roteamento.  Disponível em:  https://expressjs.com/pt-br/guide/routing/.
+
+Acesso em: 28 nov. 2026.
+
+
+
+
+ANEXO 2 - script SQL   insumed_script_sql_google_docs
+
+
+
+
+ANEXO 1 – Entrevista
+
+
+
+
+
+                                   Figura 98: Questionário
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+                                   Figura 99: Questionário
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+                                                                                  pág. 113
+
+===== PDF 115 =====
+CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+                     Figura 100: Questionário
+
+              Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+                     Figura 101: Questionário
+
+              Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+                                                                     pág. 114
+
+===== PDF 116 =====
+CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+                     Figura 102: Questionário
+
+              Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+                     Figura 103: Questionário
+
+              Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+                                                                     pág. 115
+
+===== PDF 117 =====
+CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+                     Figura 104: Questionário
+
+              Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+                     Figura 105: Questionário
+
+              Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+                                                                     pág. 116
+
+===== PDF 118 =====
+CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+                     Figura 106: Questionário
+
+              Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+                     Figura 107: Questionário
+
+              Fonte: Elaborado pelos autores (2026)
+
+
+                                                                     pág. 117
+
+===== PDF 119 =====
+CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+                     Figura 108: Questionário
+
+              Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+                     Figura 109: Questionário
+
+              Fonte: Elaborado pelos autores (2026)
+
+                                                                     pág. 118
+
+===== PDF 120 =====
+CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+                     Figura 110: Questionário
+
+              Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+                     Figura 111: Questionário
+
+              Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+                                                                     pág. 119
+
+===== PDF 121 =====
+CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+                     Figura 112: Questionário
+
+              Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+                     Figura 113: Questionário
+
+              Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+                                                                     pág. 120
+
+===== PDF 122 =====
+CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+                     Figura 114: Questionário
+
+              Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+                     Figura 115: Questionário
+
+              Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+                                                                     pág. 121
+
+===== PDF 123 =====
+        CURSO TÉCNICO DE INFORMÁTICA PARA INTERNET
+
+
+
+
+
+                                   Figura 116: Questionário
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+                                   Figura 117: Questionário
+
+                            Fonte: Elaborado pelos autores (2026)
+
+
+
+
+
+https://docs.google.com/forms/d/e/1FAIpQLSdrTCjSP8pHGVtui6ukmrZ2Jwla
+
+rXCCYdfR0KOGX7La5aIFAg/viewform?usp=dialog
+
+
+
+
+                                                                                  pág. 122

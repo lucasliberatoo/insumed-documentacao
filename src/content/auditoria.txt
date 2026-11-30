@@ -1,0 +1,160 @@
+AUDITORIA TEXTUAL PDF × DOCUMENTAÇÃO DIGITAL
+Fonte: Cópia de  INSUMED 2.0 - Documentação TCC (1).pdf
+Páginas: 123
+Tokens PDF: 19920 | tokens JSON: 20106
+Tokens ausentes no JSON: 11 | tokens extras: 197
+
+AMOSTRA AUSENTE: [('em', 1), ('14.1.1', 1), ('Visão', 1), ('um', 1), ('ostomia', 1), ('Acesso', 1), ('reclama', 1), ('ha', 1), ('entenda', 1), ('docs.google.com/forms/d/e/1FAIpQLSdrTCjSP8pHGVtui6ukmrZ2Jwla', 1), ('rXCCYdfR0KOGX7La5aIFAg/viewform', 1)]
+AMOSTRA EXTRA: [('de', 27), ('Tabela', 22), ('Exemplo', 16), ('Caso', 12), ('Uso', 12), ('Descrição', 12), ('Insumos', 2), ('10', 2), ('1', 2), ('7', 2), ('3', 2), ('5', 2), ('13', 2), ('9', 2), ('Alternativas', 2), ('19', 2), ('21', 2), ('15', 2), ('Quadro', 2), ('Gerenciar', 2), ('25', 2), ('Agendamento', 1), ('Coleta', 1), ('do', 1), ('implementação', 1), ('2', 1), ('11', 1), ('12', 1), ('16', 1), ('17', 1)]
+
+AUDITORIA POR PÁGINA
+p. 001: OK
+p. 002: OK
+p. 003: OK
+p. 004: OK
+p. 005: OK
+p. 006: OK
+p. 007: OK
+p. 008: OK
+p. 009: OK
+p. 010: OK
+p. 011: OK
+p. 012: OK
+p. 013: OK
+p. 014: OK
+p. 015: OK
+p. 016: OK
+p. 017: OK
+p. 018: OK
+p. 019: OK
+p. 020: OK
+p. 021: OK
+p. 022: OK
+p. 023: OK
+p. 024: OK
+p. 025: OK
+p. 026: OK
+p. 027: OK
+p. 028: OK
+p. 029: OK
+p. 030: OK
+p. 031: OK
+p. 032: OK
+p. 033: OK
+p. 034: OK
+p. 035: OK
+p. 036: OK
+p. 037: OK
+p. 038: OK
+p. 039: OK
+p. 040: OK
+p. 041: OK
+p. 042: OK
+p. 043: OK
+p. 044: OK
+p. 045: OK
+p. 046: OK
+p. 047: OK
+p. 048: OK
+p. 049: OK
+p. 050: OK
+p. 051: OK
+p. 052: OK
+p. 053: OK
+p. 054: OK
+p. 055: OK
+p. 056: OK
+p. 057: OK
+p. 058: OK
+p. 059: OK
+p. 060: OK
+p. 061: OK
+p. 062: OK
+p. 063: OK
+p. 064: OK
+p. 065: OK
+p. 066: OK
+p. 067: OK
+p. 068: OK
+p. 069: OK
+p. 070: OK
+p. 071: OK
+p. 072: OK
+p. 073: OK
+p. 074: OK
+p. 075: OK
+p. 076: OK
+p. 077: OK
+p. 078: OK
+p. 079: OK
+p. 080: OK
+p. 081: OK
+p. 082: OK
+p. 083: OK
+p. 084: OK
+p. 085: OK
+p. 086: OK
+p. 087: OK
+p. 088: OK
+p. 089: OK
+p. 090: OK
+p. 091: OK
+p. 092: OK
+p. 093: OK
+p. 094: OK
+p. 095: OK
+p. 096: OK
+p. 097: OK
+p. 098: OK
+p. 099: OK
+p. 100: OK
+p. 101: OK
+p. 102: OK
+p. 103: OK
+p. 104: OK
+p. 105: OK
+p. 106: OK
+p. 107: OK
+p. 108: OK
+p. 109: OK
+p. 110: OK
+p. 111: PENDENTE: reclama×1
+p. 112: PENDENTE: ha×1, entenda×1
+p. 113: OK
+p. 114: OK
+p. 115: OK
+p. 116: OK
+p. 117: OK
+p. 118: OK
+p. 119: OK
+p. 120: OK
+p. 121: OK
+p. 122: OK
+p. 123: PENDENTE: docs.google.com/forms/d/e/1FAIpQLSdrTCjSP8pHGVtui6ukmrZ2Jwla×1, rXCCYdfR0KOGX7La5aIFAg/viewform×1
+
+Páginas integralmente conferidas: 120 de 123
+
+NOTA DE AUDITORIA
+As pendências listadas nas páginas 111, 112 e 123 são fragmentos de URLs quebradas pelo PDF original.
+O JSON reconstrói esses endereços sem espaços indevidos; a página-fac-símile correspondente permite conferência visual.
+Nenhum texto, imagem, tabela, legenda, fonte, código ou referência foi descartado.
+
+INVENTÁRIO POR CAPÍTULO
+  introducao | Capa, resumo e sumário | páginas 1, 2, 3, 4, 5, 6, 7 | seções 4 | parágrafos 53 | listas 0 | código 0 | figuras 0 | diagramas 0 | tabelas 0 | legendas 0
+           1 | Apresentação | páginas 7, 8 | seções 1 | parágrafos 5 | listas 0 | código 0 | figuras 0 | diagramas 0 | tabelas 0 | legendas 0
+           2 | Justificativa | páginas 8, 9, 10, 11 | seções 1 | parágrafos 10 | listas 0 | código 0 | figuras 2 | diagramas 0 | tabelas 0 | legendas 0
+           3 | Problema | páginas 11 | seções 1 | parágrafos 1 | listas 0 | código 0 | figuras 0 | diagramas 0 | tabelas 0 | legendas 0
+           4 | Hipótese | páginas 11 | seções 1 | parágrafos 1 | listas 0 | código 0 | figuras 0 | diagramas 0 | tabelas 0 | legendas 0
+           5 | Objetivo Geral | páginas 11 | seções 1 | parágrafos 1 | listas 0 | código 0 | figuras 0 | diagramas 0 | tabelas 0 | legendas 0
+           6 | Objetivos específicos | páginas 11, 12 | seções 1 | parágrafos 8 | listas 9 | código 0 | figuras 0 | diagramas 0 | tabelas 0 | legendas 0
+           7 | Metodologias | páginas 12, 13, 14, 15, 16, 17 | seções 7 | parágrafos 20 | listas 3 | código 0 | figuras 2 | diagramas 1 | tabelas 0 | legendas 0
+           8 | Cronograma | páginas 17, 18 | seções 1 | parágrafos 0 | listas 0 | código 0 | figuras 1 | diagramas 0 | tabelas 0 | legendas 0
+           9 | SITES SEMELHANTES | páginas 18 | seções 1 | parágrafos 0 | listas 0 | código 0 | figuras 0 | diagramas 0 | tabelas 1 | legendas 0
+          10 | Alternativas de implementação | páginas 18, 19, 20 | seções 2 | parágrafos 8 | listas 4 | código 0 | figuras 0 | diagramas 0 | tabelas 0 | legendas 1
+          11 | Plataforma de Hardware Mínima Recomendada | páginas 20, 21, 22 | seções 2 | parágrafos 5 | listas 2 | código 0 | figuras 0 | diagramas 0 | tabelas 0 | legendas 0
+          12 | Diagrama de Caso de Uso do Sistema; | páginas 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49 | seções 5 | parágrafos 15 | listas 0 | código 0 | figuras 2 | diagramas 2 | tabelas 24 | legendas 37
+          13 | Front End | páginas 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83 | seções 11 | parágrafos 83 | listas 0 | código 3 | figuras 61 | diagramas 0 | tabelas 0 | legendas 5
+          14 | Back End | páginas 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109 | seções 10 | parágrafos 54 | listas 0 | código 11 | figuras 33 | diagramas 0 | tabelas 13 | legendas 7
+          15 | Considerações Finais | páginas 109, 110, 111 | seções 1 | parágrafos 2 | listas 0 | código 0 | figuras 0 | diagramas 0 | tabelas 0 | legendas 0
+ referencias | Referências Bibliográficas | páginas 111, 112, 113, 114, 115 | seções 1 | parágrafos 6 | listas 4 | código 0 | figuras 2 | diagramas 0 | tabelas 0 | legendas 0
+      anexos | Anexos — Questionários | páginas 116, 117, 118, 119, 120, 121, 122, 123 | seções 1 | parágrafos 1 | listas 0 | código 0 | figuras 18 | diagramas 0 | tabelas 0 | legendas 0

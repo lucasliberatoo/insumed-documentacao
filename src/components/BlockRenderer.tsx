@@ -1,0 +1,214 @@
+import { useState, type ReactNode } from 'react'
+import { Check, Copy, Expand, FileText, Maximize2 } from 'lucide-react'
+import { blockElementId } from '../data'
+import type { DocBlock, MediaModalState } from '../types'
+
+interface BlockRendererProps {
+  block: DocBlock
+  chapterId: string
+  sectionIndex: number
+  blockIndex: number
+  onOpenMedia: (media: MediaModalState) => void
+  onOpenPage: (page: number) => void
+}
+
+const URL_PATTERN = /(https?:\/\/[^\s<>"')]+|www\.[^\s<>"')]+)/g
+
+function Linkified({ text }: { text: string }) {
+  return (
+    <>
+      {text.split(URL_PATTERN).map((part, index) => {
+        if (/^https?:\/\//i.test(part) || /^www\./i.test(part)) {
+          const href = /^www\./i.test(part) ? `https://${part}` : part
+          return (
+            <a key={index} href={href} target="_blank" rel="noreferrer noopener">
+              {part}
+            </a>
+          )
+        }
+        return <span key={index}>{part}</span>
+      })}
+    </>
+  )
+}
+
+function SourcePageLink({ page, onOpen }: { page: number; onOpen: (page: number) => void }) {
+  return (
+    <button type="button" className="source-page-link" onClick={() => onOpen(page)}>
+      p. {page} <FileText size={12} aria-hidden="true" />
+      <span className="sr-only">Abrir página original {page}</span>
+    </button>
+  )
+}
+
+export function BlockRenderer({
+  block,
+  chapterId,
+  sectionIndex,
+  blockIndex,
+  onOpenMedia,
+  onOpenPage,
+}: BlockRendererProps) {
+  const [copied, setCopied] = useState(false)
+  const id = blockElementId(chapterId, sectionIndex, blockIndex)
+  const showPageLink = block.type !== 'heading' && Boolean(block.sourcePage)
+
+  async function copyCode() {
+    const code = block.code ?? ''
+    let successful = false
+    try {
+      await navigator.clipboard.writeText(code)
+      successful = true
+    } catch {
+      const textarea = document.createElement('textarea')
+      textarea.value = code
+      textarea.setAttribute('readonly', '')
+      textarea.style.position = 'fixed'
+      textarea.style.opacity = '0'
+      document.body.appendChild(textarea)
+      textarea.select()
+      successful = document.execCommand('copy')
+      document.body.removeChild(textarea)
+    }
+    if (successful) {
+      setCopied(true)
+      window.setTimeout(() => setCopied(false), 1800)
+    }
+  }
+
+  function openImage() {
+    if (!block.image) return
+    onOpenMedia({
+      src: block.image,
+      title: block.caption || `Figura da página ${block.sourcePage ?? '—'}`,
+      caption: block.caption,
+      source: block.source,
+      page: block.sourcePage,
+      downloadName: `insumed-${block.type}-p${block.sourcePage ?? '000'}.webp`,
+    })
+  }
+
+  function openTableImage() {
+    if (!block.image) return
+    onOpenMedia({
+      src: block.image,
+      title: block.caption || `Tabela da página ${block.sourcePage ?? '—'}`,
+      caption: block.caption,
+      source: block.source,
+      page: block.sourcePage,
+      downloadName: `insumed-tabela-p${block.sourcePage ?? '000'}.webp`,
+    })
+  }
+
+  let content: ReactNode = null
+
+  if (block.type === 'heading') {
+    const level = Math.min(6, Math.max(2, (block.level ?? 1) + 1))
+    const Tag = `h${level}` as 'h2' | 'h3' | 'h4' | 'h5' | 'h6'
+    content = (
+      <Tag className={`doc-heading doc-heading--${level}`}>
+        {block.number && <span className="heading-number">{block.number}</span>}
+        {block.text}
+      </Tag>
+    )
+  } else if (block.type === 'paragraph') {
+    content = <p className="doc-paragraph"><Linkified text={block.text ?? ''} /></p>
+  } else if (block.type === 'list') {
+    content = (
+      <ul className="doc-list">
+        {(block.items ?? []).map((item, index) => (
+          <li key={index}><Linkified text={item} /></li>
+        ))}
+      </ul>
+    )
+  } else if (block.type === 'code') {
+    content = (
+      <div className="code-card">
+        <div className="code-toolbar">
+          <span>{block.language || 'text'}</span>
+          <button type="button" onClick={copyCode} aria-label="Copiar código">
+            {copied ? <Check size={15} /> : <Copy size={15} />}
+            {copied ? ' Copiado' : ' Copiar'}
+          </button>
+        </div>
+        <pre><code>{block.code}</code></pre>
+      </div>
+    )
+  } else if (block.type === 'figure') {
+    content = (
+      <figure className="figure-card">
+        {block.image && (
+          <button type="button" className="media-button" onClick={openImage} aria-label="Ampliar imagem">
+            <img
+              src={block.image}
+              alt={block.caption || `Imagem da página ${block.sourcePage ?? 'documentação'}`}
+              loading="lazy"
+              decoding="async"
+            />
+            <span className="media-overlay"><Maximize2 size={18} /> Ampliar</span>
+          </button>
+        )}
+        <figcaption>
+          {block.kind === 'diagram' && <span className="figure-kind">Diagrama</span>}
+          {block.caption && <span>{block.caption}</span>}
+          {block.source && <small>{block.source}</small>}
+        </figcaption>
+      </figure>
+    )
+  } else if (block.type === 'table') {
+    const rows = block.rows ?? []
+    const colCount = Math.max(0, ...rows.map((row) => row.length))
+    content = (
+      <div className="table-card">
+        {block.caption && <p className="table-caption">{block.caption}</p>}
+        {rows.length > 0 && (
+          <div className="table-scroll" tabIndex={0} role="region" aria-label={block.caption || 'Tabela'}>
+            <table>
+              {rows[0] && (
+                <thead>
+                  <tr>
+                    {rows[0].map((cell, index) => (
+                      <th key={index} scope="col">{cell}</th>
+                    ))}
+                  </tr>
+                </thead>
+              )}
+              <tbody>
+                {rows.slice(1).map((row, rowIndex) => (
+                  <tr key={rowIndex}>
+                    {Array.from({ length: colCount }, (_, index) => (
+                      <td key={index}>{row[index] ?? ''}</td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+        <div className="table-tools">
+          {block.image && (
+            <button type="button" onClick={openTableImage}>
+              <Expand size={14} /> Ver tabela original
+            </button>
+          )}
+          {block.source && <small>{block.source}</small>}
+        </div>
+      </div>
+    )
+  } else if (block.type === 'caption') {
+    content = <p className="doc-caption">{block.text}</p>
+  } else if (block.type === 'source') {
+    content = <p className="doc-source">{block.text}</p>
+  }
+
+  return (
+    <div id={id} className={`doc-block doc-block--${block.type}`}>
+      {content}
+      {showPageLink && block.sourcePage && (
+        <div className="block-foot">
+          <SourcePageLink page={block.sourcePage} onOpen={onOpenPage} />
+        </div>
+      )}
+    </div>
+  )
+}

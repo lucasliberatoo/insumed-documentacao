@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/data.ts","./src/hooks.ts","./src/main.tsx","./src/types.ts","./src/components/blockrenderer.tsx","./src/components/header.tsx","./src/components/mediamodal.tsx","./src/components/searchoverlay.tsx","./src/components/sidebar.tsx","./src/pages/chapterpage.tsx","./src/pages/inventorypage.tsx"],"version":"5.9.3"}
