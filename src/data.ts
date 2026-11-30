@@ -3,6 +3,17 @@ import type { Chapter, DocBlock, Documentation, InventoryItem, MediaModalState, 
 
 export const documentation = raw as unknown as Documentation
 
+export const officialLinks = [
+  { label: 'Site oficial', href: 'https://insumed-navy.vercel.app', icon: 'site' },
+  { label: 'Linktree', href: 'https://linktr.ee/insumedtcc', icon: 'link' },
+  { label: 'Instagram', href: 'https://www.instagram.com/insumedtcc', icon: 'instagram' },
+  { label: 'GitHub', href: 'https://github.com/insumedtcc2026', icon: 'github' },
+  { label: 'YouTube', href: 'https://www.youtube.com/@Insumed-y7h', icon: 'youtube' },
+  { label: 'Central de Ajuda', href: 'https://wa.me/5524981357165', icon: 'whatsapp' },
+  { label: 'Fale Conosco', href: 'https://wa.me/5524981758970', icon: 'whatsapp' },
+  { label: 'Suporte', href: 'https://wa.me/5524998732914', icon: 'whatsapp' },
+] as const
+
 export const chapters: Chapter[] = documentation.chapterOrder
   .map((id) => documentation.chapters[id])
   .filter(Boolean)
@@ -80,6 +91,7 @@ function blockLabel(block: DocBlock): string {
     case 'list': return 'Lista'
     case 'caption': return 'Legenda'
     case 'source': return 'Fonte'
+    case 'footnote': return 'Nota de rodapé'
     default: return 'Texto'
   }
 }
@@ -118,11 +130,27 @@ export function searchDocumentation(query: string): SearchEntry[] {
 export const preservationNotes = [
   {
     title: 'Texto integral',
-    detail: '144.417 caracteres extraídos do PDF e organizados em 573 blocos, sem resumo ou reescrita.',
+    detail: 'Todo o texto extraído do PDF foi organizado em 592 blocos, sem resumo, exclusão ou reescrita.',
   },
   {
     title: 'Figuras e tabelas',
     detail: '121 figuras extraídas dos xrefs originais e 38 tabelas reconstruídas em HTML, com recorte fiel do PDF.',
+  },
+  {
+    title: 'Fundos corrigidos',
+    detail: 'Figuras 6, 7, 36, 41 e 45 foram recompostas sobre branco a partir da máscara de transparência original.',
+  },
+  {
+    title: 'Figuras 98 e 99',
+    detail: 'Transferidas das referências para os anexos, onde o questionário realmente pertence.',
+  },
+  {
+    title: 'Nota de rodapé numerada',
+    detail: 'Os seis sites do Quadro 1 viraram uma nota clicável, com links oficiais e retorno ao trecho citado.',
+  },
+  {
+    title: 'Referências ABNT',
+    detail: '27 entradas separadas, com URLs reconstruídas e nenhum dado bibliográfico inventado.',
   },
   {
     title: 'Páginas-fac-símile',
@@ -134,6 +162,6 @@ export const preservationNotes = [
   },
   {
     title: 'URLs fragmentadas no PDF',
-    detail: 'Recontruídas sem espaços indevidos; o texto bruto mantém as quebras editoriais do documento original.',
+    detail: 'Recontruídas sem espaços indevidos; a auditoria textual confere as 123 páginas uma a uma.',
   },
 ]

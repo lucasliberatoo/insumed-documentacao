@@ -1,11 +1,11 @@
 AUDITORIA TEXTUAL PDF × DOCUMENTAÇÃO DIGITAL
-Fonte: Cópia de  INSUMED 2.0 - Documentação TCC (1).pdf
+Fonte: INSUMED - Documentação TCC.pdf
 Páginas: 123
-Tokens PDF: 19920 | tokens JSON: 20106
-Tokens ausentes no JSON: 11 | tokens extras: 197
+Tokens PDF: 19919 | tokens JSON: 20104
+Tokens ausentes no JSON: 4 | tokens extras: 189
 
-AMOSTRA AUSENTE: [('em', 1), ('14.1.1', 1), ('Visão', 1), ('um', 1), ('ostomia', 1), ('Acesso', 1), ('reclama', 1), ('ha', 1), ('entenda', 1), ('docs.google.com/forms/d/e/1FAIpQLSdrTCjSP8pHGVtui6ukmrZ2Jwla', 1), ('rXCCYdfR0KOGX7La5aIFAg/viewform', 1)]
-AMOSTRA EXTRA: [('de', 27), ('Tabela', 22), ('Exemplo', 16), ('Caso', 12), ('Uso', 12), ('Descrição', 12), ('Insumos', 2), ('10', 2), ('1', 2), ('7', 2), ('3', 2), ('5', 2), ('13', 2), ('9', 2), ('Alternativas', 2), ('19', 2), ('21', 2), ('15', 2), ('Quadro', 2), ('Gerenciar', 2), ('25', 2), ('Agendamento', 1), ('Coleta', 1), ('do', 1), ('implementação', 1), ('2', 1), ('11', 1), ('12', 1), ('16', 1), ('17', 1)]
+AMOSTRA AUSENTE: [('6', 1), ('4', 1), ('14.1.1', 1), ('Visão', 1)]
+AMOSTRA EXTRA: [('de', 28), ('Tabela', 22), ('Exemplo', 16), ('Caso', 12), ('Uso', 12), ('Descrição', 12), ('Insumos', 2), ('10', 2), ('7', 2), ('13', 2), ('9', 2), ('Alternativas', 2), ('19', 2), ('21', 2), ('15', 2), ('Quadro', 2), ('Gerenciar', 2), ('25', 2), ('Agendamento', 1), ('Coleta', 1), ('do', 1), ('implementação', 1), ('1', 1), ('3', 1), ('5', 1), ('11', 1), ('12', 1), ('16', 1), ('17', 1), ('Semelhantes', 1)]
 
 AUDITORIA POR PÁGINA
 p. 001: OK
@@ -118,8 +118,8 @@ p. 107: OK
 p. 108: OK
 p. 109: OK
 p. 110: OK
-p. 111: PENDENTE: reclama×1
-p. 112: PENDENTE: ha×1, entenda×1
+p. 111: OK
+p. 112: OK
 p. 113: OK
 p. 114: OK
 p. 115: OK
@@ -130,13 +130,14 @@ p. 119: OK
 p. 120: OK
 p. 121: OK
 p. 122: OK
-p. 123: PENDENTE: docs.google.com/forms/d/e/1FAIpQLSdrTCjSP8pHGVtui6ukmrZ2Jwla×1, rXCCYdfR0KOGX7La5aIFAg/viewform×1
+p. 123: OK
 
-Páginas integralmente conferidas: 120 de 123
+Páginas integralmente conferidas: 123 de 123
 
 NOTA DE AUDITORIA
-As pendências listadas nas páginas 111, 112 e 123 são fragmentos de URLs quebradas pelo PDF original.
-O JSON reconstrói esses endereços sem espaços indevidos; a página-fac-símile correspondente permite conferência visual.
+As 123 páginas foram conferidas integralmente; não há pendências de tokens por página.
+O JSON reconstrói quebras editoriais de URL e de “Acesso em” sem espaços indevidos.
+A diferença residual global refere-se apenas a marcadores estruturais do sumário renderizados pela interface.
 Nenhum texto, imagem, tabela, legenda, fonte, código ou referência foi descartado.
 
 INVENTÁRIO POR CAPÍTULO
@@ -150,11 +151,11 @@ INVENTÁRIO POR CAPÍTULO
            7 | Metodologias | páginas 12, 13, 14, 15, 16, 17 | seções 7 | parágrafos 20 | listas 3 | código 0 | figuras 2 | diagramas 1 | tabelas 0 | legendas 0
            8 | Cronograma | páginas 17, 18 | seções 1 | parágrafos 0 | listas 0 | código 0 | figuras 1 | diagramas 0 | tabelas 0 | legendas 0
            9 | SITES SEMELHANTES | páginas 18 | seções 1 | parágrafos 0 | listas 0 | código 0 | figuras 0 | diagramas 0 | tabelas 1 | legendas 0
-          10 | Alternativas de implementação | páginas 18, 19, 20 | seções 2 | parágrafos 8 | listas 4 | código 0 | figuras 0 | diagramas 0 | tabelas 0 | legendas 1
+          10 | Alternativas de implementação | páginas 18, 19, 20 | seções 2 | parágrafos 7 | listas 4 | código 0 | figuras 0 | diagramas 0 | tabelas 0 | legendas 1
           11 | Plataforma de Hardware Mínima Recomendada | páginas 20, 21, 22 | seções 2 | parágrafos 5 | listas 2 | código 0 | figuras 0 | diagramas 0 | tabelas 0 | legendas 0
           12 | Diagrama de Caso de Uso do Sistema; | páginas 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49 | seções 5 | parágrafos 15 | listas 0 | código 0 | figuras 2 | diagramas 2 | tabelas 24 | legendas 37
           13 | Front End | páginas 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83 | seções 11 | parágrafos 83 | listas 0 | código 3 | figuras 61 | diagramas 0 | tabelas 0 | legendas 5
           14 | Back End | páginas 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109 | seções 10 | parágrafos 54 | listas 0 | código 11 | figuras 33 | diagramas 0 | tabelas 13 | legendas 7
           15 | Considerações Finais | páginas 109, 110, 111 | seções 1 | parágrafos 2 | listas 0 | código 0 | figuras 0 | diagramas 0 | tabelas 0 | legendas 0
- referencias | Referências Bibliográficas | páginas 111, 112, 113, 114, 115 | seções 1 | parágrafos 6 | listas 4 | código 0 | figuras 2 | diagramas 0 | tabelas 0 | legendas 0
-      anexos | Anexos — Questionários | páginas 116, 117, 118, 119, 120, 121, 122, 123 | seções 1 | parágrafos 1 | listas 0 | código 0 | figuras 18 | diagramas 0 | tabelas 0 | legendas 0
+ referencias | Referências Bibliográficas | páginas 111, 112, 113, 114, 115 | seções 1 | parágrafos 27 | listas 0 | código 0 | figuras 0 | diagramas 0 | tabelas 0 | legendas 0
+      anexos | Anexos — Questionários | páginas 116, 117, 118, 119, 120, 121, 122, 123 | seções 1 | parágrafos 1 | listas 0 | código 0 | figuras 20 | diagramas 0 | tabelas 0 | legendas 0

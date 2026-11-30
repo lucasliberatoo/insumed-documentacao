@@ -1,11 +1,57 @@
 import { useEffect, useMemo, useState } from 'react'
 import { NavLink, useLocation } from 'react-router-dom'
-import { ChevronDown, ChevronRight, ClipboardList, ListTree } from 'lucide-react'
+import {
+  AlertCircle,
+  Beaker,
+  BookMarked,
+  BookOpen,
+  CalendarDays,
+  CheckCircle2,
+  ChevronDown,
+  ChevronRight,
+  ClipboardList,
+  Cpu,
+  Database,
+  FileText,
+  Grid2X2,
+  HeartPulse,
+  Layers,
+  Lightbulb,
+  ListChecks,
+  ListTree,
+  Monitor,
+  Paperclip,
+  Palette,
+  Sparkles,
+  Target,
+  type LucideIcon,
+} from 'lucide-react'
 import { chapters, chapterLabel, sectionElementId } from '../data'
 
 interface SidebarProps {
   open: boolean
   onNavigate: () => void
+}
+
+const chapterIcons: Record<string, LucideIcon> = {
+  introducao: BookOpen,
+  '1': Sparkles,
+  '2': HeartPulse,
+  '3': AlertCircle,
+  '4': Lightbulb,
+  '5': Target,
+  '6': ListChecks,
+  '7': Beaker,
+  '8': CalendarDays,
+  '9': Grid2X2,
+  '10': Layers,
+  '11': Monitor,
+  '12': Cpu,
+  '13': Palette,
+  '14': Database,
+  '15': CheckCircle2,
+  referencias: BookMarked,
+  anexos: Paperclip,
 }
 
 export function Sidebar({ open, onNavigate }: SidebarProps) {
@@ -58,6 +104,7 @@ export function Sidebar({ open, onNavigate }: SidebarProps) {
           {chapters.map((chapter) => {
             const isCurrent = currentId === chapter.id
             const isExpanded = expanded.has(chapter.id)
+            const Icon = chapterIcons[chapter.id] ?? FileText
             return (
               <li key={chapter.id} className={isCurrent ? 'chapter-item is-current' : 'chapter-item'}>
                 <div className="chapter-row">
@@ -66,8 +113,11 @@ export function Sidebar({ open, onNavigate }: SidebarProps) {
                     onClick={onNavigate}
                     className="chapter-link"
                   >
-                    <span className="chapter-number" aria-hidden="true">{chapterLabel(chapter.id)}</span>
-                    <span className="chapter-name">{chapter.title}</span>
+                    <span className="chapter-icon" aria-hidden="true"><Icon size={16} /></span>
+                    <span className="chapter-copy">
+                      <span className="chapter-number">{chapterLabel(chapter.id)}</span>
+                      <span className="chapter-name">{chapter.title}</span>
+                    </span>
                   </NavLink>
                   {chapter.sections.length > 0 && (
                     <button

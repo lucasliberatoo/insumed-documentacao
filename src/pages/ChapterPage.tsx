@@ -14,6 +14,7 @@ import {
 import { usePageMeta } from '../hooks'
 import { BlockRenderer } from '../components/BlockRenderer'
 import { MediaModal } from '../components/MediaModal'
+import { PageHero } from '../components/PageHero'
 import type { MediaModalState } from '../types'
 
 export function ChapterPage() {
@@ -29,10 +30,10 @@ export function ChapterPage() {
   const next = chapters[chapterIndex + 1]
 
   usePageMeta(
-    chapter ? `${chapterHeading(chapter)} — Documentação INSUMED 2.0` : 'Documentação INSUMED 2.0',
+    chapter ? `${chapterHeading(chapter)} — ${documentation.documentTitle}` : documentation.documentTitle,
     chapter
-      ? `${chapter.title}. Documentação integral do INSUMED 2.0, capítulo ${chapterId}: texto, figuras, tabelas, códigos e referências do PDF original.`
-      : 'Documentação integral do INSUMED 2.0.',
+      ? `${chapter.title}. ${documentation.documentTitle}: texto, figuras, tabelas, códigos e referências preservados do PDF original.`
+      : `${documentation.documentTitle}: texto, figuras, tabelas, códigos e referências preservados do PDF original.`,
   )
 
   useEffect(() => {
@@ -87,16 +88,19 @@ export function ChapterPage() {
 
   return (
     <>
-      <header className="legal-hero">
-        <div className="legal-hero__inner">
-          <p className="hero-eyebrow">INSUMED 2.0 · Documentação TCC</p>
-          <h1>{chapterHeading(chapter)}</h1>
-          <p className="hero-lead">
-            {chapterLabel(chapterId)} · {pageRange(inventory?.pages ?? chapter.pages.map((p) => p.number))}
-            {inventory && <> · {inventory.sections} {inventory.sections === 1 ? 'seção' : 'seções'}</>}
-          </p>
-        </div>
-      </header>
+      <PageHero>
+        <header className="legal-hero">
+          <div className="legal-hero__inner">
+            <img className="hero-logo" src="/insumed-logo.webp" alt="INSUMED" />
+            <p className="hero-eyebrow">INSUMED · Documentação Digital do TCC</p>
+            <h1>{chapterHeading(chapter)}</h1>
+            <p className="hero-lead">
+              {chapterLabel(chapterId)} · {pageRange(inventory?.pages ?? chapter.pages.map((p) => p.number))}
+              {inventory && <> · {inventory.sections} {inventory.sections === 1 ? 'seção' : 'seções'}</>}
+            </p>
+          </div>
+        </header>
+      </PageHero>
 
       <div className="content-wrap">
         {toc.length > 0 && (
@@ -105,14 +109,14 @@ export function ChapterPage() {
             <ol>
               {toc.map((item) => (
                 <li key={item.id}>
-                  <a
-                    href={`#${item.id}`}
+                  <Link
+                    to={`/${chapterId}#${item.id}`}
                     className={activeSection === item.index ? 'toc-link is-active' : 'toc-link'}
                     onClick={() => setActiveSection(item.index)}
                   >
                     {item.number && <span>{item.number}</span>}
                     {item.title}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ol>

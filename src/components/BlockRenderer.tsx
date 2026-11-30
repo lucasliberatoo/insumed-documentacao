@@ -1,5 +1,6 @@
 import { useState, type ReactNode } from 'react'
-import { Check, Copy, Expand, FileText, Maximize2 } from 'lucide-react'
+import { Link } from 'react-router-dom'
+import { ArrowUpRight, Check, Copy, Expand, FileText, Link2, Maximize2 } from 'lucide-react'
 import { blockElementId } from '../data'
 import type { DocBlock, MediaModalState } from '../types'
 
@@ -112,7 +113,22 @@ export function BlockRenderer({
       </Tag>
     )
   } else if (block.type === 'paragraph') {
-    content = <p className="doc-paragraph"><Linkified text={block.text ?? ''} /></p>
+    const paragraph = (
+      <p className={block.kind === 'reference' ? 'doc-paragraph doc-reference' : 'doc-paragraph'}>
+        <Linkified text={block.text ?? ''} />
+      </p>
+    )
+    if (!block.role) {
+      content = paragraph
+    } else {
+      const showLogo = block.role.startsWith('capa-')
+      content = (
+        <div className={`cover-block cover-block--${block.role}`}>
+          {showLogo && <img className="cover-logo" src="/insumed-logo.webp" alt="INSUMED" />}
+          {paragraph}
+        </div>
+      )
+    }
   } else if (block.type === 'list') {
     content = (
       <ul className="doc-list">
@@ -160,7 +176,20 @@ export function BlockRenderer({
     const colCount = Math.max(0, ...rows.map((row) => row.length))
     content = (
       <div className="table-card">
-        {block.caption && <p className="table-caption">{block.caption}</p>}
+        {block.caption && (
+          <p className="table-caption">
+            {block.caption}
+            {block.footnoteRef && block.footnoteLink && (
+              <Link
+                className="footnote-ref"
+                to={block.footnoteLink}
+                aria-label={`Ver nota de rodapé ${block.footnoteRef}`}
+              >
+                <sup>{block.footnoteRef}</sup>
+              </Link>
+            )}
+          </p>
+        )}
         {rows.length > 0 && (
           <div className="table-scroll" tabIndex={0} role="region" aria-label={block.caption || 'Tabela'}>
             <table>
@@ -199,10 +228,50 @@ export function BlockRenderer({
     content = <p className="doc-caption">{block.text}</p>
   } else if (block.type === 'source') {
     content = <p className="doc-source">{block.text}</p>
+  } else if (block.type === 'footnote') {
+    const number = block.footnoteNumber ?? 1
+    content = (
+      <aside className="footnote-card" aria-label={`Nota de rodapé ${number}`}>
+        <span className="footnote-number" aria-hidden="true">{number}</span>
+        <div className="footnote-body">
+          <p className="footnote-title">
+            Nota de rodapé {number} · sites citados no Quadro 1
+          </p>
+          <ol className="footnote-list">
+            {(block.items ?? []).map((item, index) => {
+              const href = block.links?.[index]
+              return (
+                <li key={item}>
+                  {href ? (
+                    <a href={href} target="_blank" rel="noreferrer noopener">
+                      <Link2 size={13} aria-hidden="true" />
+                      <span>{item}</span>
+                      <ArrowUpRight size={12} aria-hidden="true" />
+                    </a>
+                  ) : <span>{item}</span>}
+                </li>
+              )
+            })}
+          </ol>
+          {block.footnoteReturn && (
+            <Link className="footnote-return" to={block.footnoteReturn}>
+              Voltar ao trecho citado
+            </Link>
+          )}
+        </div>
+      </aside>
+    )
   }
 
+  const wrapperClass = [
+    'doc-block',
+    `doc-block--${block.type}`,
+    block.kind === 'reference' ? 'doc-block--reference' : '',
+    block.role ? 'doc-block--cover' : '',
+  ].filter(Boolean).join(' ')
+
   return (
-    <div id={id} className={`doc-block doc-block--${block.type}`}>
+    <div id={id} className={wrapperClass}>
       {content}
       {showPageLink && block.sourcePage && (
         <div className="block-foot">

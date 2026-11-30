@@ -1,5 +1,5 @@
 {
-  "source": "Cópia de  INSUMED 2.0 - Documentação TCC (1).pdf",
+  "source": "INSUMED - Documentação TCC.pdf",
   "pageCount": 123,
   "chapterOrder": [
     "introducao",
@@ -35,37 +35,44 @@
             {
               "type": "paragraph",
               "text": "Ana Clara de Oliveira Freitas Ana Lívia Silva de Menezes Alves Isabelly da Cruz Almeida Kayki da Silva de Oliveira Lucas Marcelo Liberato da Silva Sara Delespostis Nascimento INSUMED: Sistema Web para a Informatização da Gestão",
-              "sourcePage": 1
+              "sourcePage": 1,
+              "role": "capa-externa-autores"
             },
             {
               "type": "paragraph",
               "text": "Operacional e Agendamento da Coleta Periódica de Insumos para a Saúde Projeto Final apresentado como requisito parcial para obtenção da nota de conclusão de curso Técnico em Informática em Internet da Escola Técnica Estadual de Volta Redonda Professor Orientador: M.Sc. Luciane Carvalho Jasmin de Deus Volta Redonda, 2026",
-              "sourcePage": 1
+              "sourcePage": 1,
+              "role": "capa-externa-detalhes"
             },
             {
               "type": "paragraph",
               "text": "Ana Clara de Oliveira Freitas Ana Lívia Silva de Menezes Alves Isabelly da Cruz Almeida Kayki da Silva de Oliveira Lucas Marcelo Liberato da Silva Sara Delespostis Nascimento INSUMED: Sistema Web para a Informatização da Gestão Operacional e Agendamento da Coleta Periódica de",
-              "sourcePage": 2
+              "sourcePage": 2,
+              "role": "capa-interna-autores"
             },
             {
               "type": "paragraph",
               "text": "Insumos para a Saúde Projeto Final apresentado como requisito parcial para obtenção da nota de conclusão de curso Técnico de Informática para Internet, da Escola Técnica Estadual de Volta Redonda – FAETEC. Aprovado pela Banca Examinadora abaixo assinada, com grau ________.",
-              "sourcePage": 2
+              "sourcePage": 2,
+              "role": "capa-interna-aprovacao"
             },
             {
               "type": "paragraph",
               "text": "_____________________________________________________ Professora Mestre Luciane Carvalho Jasmin de Deus – Professor Orientador",
-              "sourcePage": 2
+              "sourcePage": 2,
+              "role": "capa-interna-assinaturas"
             },
             {
               "type": "paragraph",
               "text": "_____________________________________________________ Professor Mestre Anderson Evandro Simeão _____________________________________________________ Professor Mestre Henrique Barbosa de Souza Júnior Volta Redonda, 10 de dezembro de 2026",
-              "sourcePage": 2
+              "sourcePage": 2,
+              "role": "capa-interna-assinaturas"
             },
             {
               "type": "paragraph",
               "text": "INSUMED: Sistema Web para a Informatização da Gestão Operacional e Agendamento da Coleta Periódica de Insumos para a Saúde",
-              "sourcePage": 3
+              "sourcePage": 3,
+              "role": "folha-de-rosto"
             }
           ]
         },
@@ -1588,7 +1595,9 @@
                   586.5,
                   672.7
                 ]
-              ]
+              ],
+              "footnoteRef": 1,
+              "footnoteLink": "/10#bloco-10-0-2"
             }
           ]
         }
@@ -1625,9 +1634,26 @@
               "sourcePage": 18
             },
             {
-              "type": "paragraph",
-              "text": "1 Hospitalar Distribuidora 2 Reservio | Software grátis de agendamento online 3 MyChart | MyChart is Epic 4 Meu SUS Digital 5 Portal Médico | CREMERJ 6 Hospital Albert Israelita",
-              "sourcePage": 18
+              "type": "footnote",
+              "sourcePage": 18,
+              "items": [
+                "Hospitalar Distribuidora",
+                "Reservio | Software grátis de agendamento online",
+                "MyChart | MyChart is Epic",
+                "Meu SUS Digital",
+                "Portal Médico | CREMERJ",
+                "Hospital Albert Israelita"
+              ],
+              "links": [
+                "https://www.hospitalardistribuidora.com.br/",
+                "https://www.reservio.com/pt-br/software-de-agendamento-de-compromissos",
+                "https://www.epic.com/mychart",
+                "https://meususdigital.saude.gov.br/",
+                "https://portal.cremerj.org.br/",
+                "https://www.einstein.br/"
+              ],
+              "footnoteNumber": 1,
+              "footnoteReturn": "/9#bloco-9-0-1"
             },
             {
               "type": "paragraph",
@@ -12275,79 +12301,165 @@
             },
             {
               "type": "paragraph",
-              "text": "AGÊNCIA NACIONAL DE SAÚDE SUPLEMENTAR (ANS). Rol de Procedimentos e Eventos em Saúde. Rio de Janeiro: ANS, 2022. Disponível em: https://www.gov.br/ans. Acesso em: 2 jul. 2026. BRASIL. Constituição (1988). Constituição da República Federativa do Brasil de 1988. Brasília, DF: Presidência da República, 1988. Disponível em: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm. Acesso em: 2 jul. 2026. BRASIL. Lei nº 8.080, de 19 de setembro de 1990. Dispõe sobre as condições para a promoção, proteção e recuperação da saúde, a organização e o funcionamento dos serviços correspondentes e dá outras providências. Diário Oficial da União: Brasília, DF, 20 set. 1990. Disponível em: https://www.planalto.gov.br/ccivil_03/leis/l8080.htm. Acessoem: 2 jul. 2026. BRASIL. Ministério da Saúde. Com apoio do SUS, ostomizados garantem inclusão. Brasília, 2022. Disponível em: https://www.gov.br/saude/pt-br/assuntos/noticias/2022/novembro/com-apoio-do-sus-ostomizados-garantem-inclusao. Acesso em: 2 jul. 2026. BRASIL. Ministério da Saúde. Política Nacional de Atenção Básica (PNAB). Brasília: Ministério da Saúde, 2017. Disponível em: https://aps.saude.gov.br/biblioteca. Acesso em: 2 jul. 2026. CÂMARA DOS DEPUTADOS. Debatedores criticam descaso do sistema de saúde com pessoas ostomizadas. Brasília, 2022. Disponível em: https://www.camara.leg.br/noticias/923549-debatedores-criticam-descaso-do-sistema-de-saude-com-pessoas-ostomizadas/. Acesso em: 2 jul. 2026. CAMPO GRANDE NEWS. Com feridas abertas, idoso reclama de falta de materiais para curativo em USF. Campo Grande, 2024. Disponível em: https://www.campograndenews.com.br/direto-das-ruas/com-feridas-abertas-idoso-reclama",
-              "sourcePage": 111
-            },
-            {
-              "type": "list",
-              "items": [
-                "de-falta-de-materiais-para-curativo-em-usf. Acesso em: 2 jul. 2026."
-              ],
+              "text": "AGÊNCIA NACIONAL DE SAÚDE SUPLEMENTAR (ANS). Rol de Procedimentos e Eventos em Saúde. Rio de Janeiro: ANS, 2022. Disponível em: https://www.gov.br/ans. Acesso em: 2 jul. 2026.",
+              "kind": "reference",
               "sourcePage": 111
             },
             {
               "type": "paragraph",
-              "text": "CONSELHO NACIONAL DE SECRETÁRIOS DE SAÚDE (CONASS). Assistência farmacêutica no SUS: desafios e perspectivas. Brasília: CONASS, 2023. Disponível em: https://www.conass.org.br. Acesso em: 2 jul. 2026. HNT. Paciente ostomizado denuncia falta de bolsas de colostomia no Hospital Júlio Müller. Cuiabá, 2023. Disponível em: https://www.hnt.com.br/cidades/paciente-ostomizado-denuncia-falta-de-bolsas-de-colostomia-no-hospital-julio-muller-veja-video/348961. Acesso em: 2 jul. 2026. JC ONLINE. Após meses em falta, Hospital Barão de Lucena recebe bolsas de ostomia. Recife, 2024. Disponível em: https://jc.uol.com.br/colunas/saude-e-bem-estar/2024/09/17/apos-meses-em-falta-hospital",
-              "sourcePage": 112
+              "text": "BRASIL. Constituição (1988). Constituição da República Federativa do Brasil de 1988. Brasília, DF: Presidência da República, 1988. Disponível em: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm. Acesso em: 2 jul. 2026.",
+              "kind": "reference",
+              "sourcePage": 111
             },
             {
-              "type": "list",
-              "items": [
-                "barao-de-lucena-recebe-bolsas-de-ostomia.html. Acesso em: 2 jul. 2026."
-              ],
+              "type": "paragraph",
+              "text": "BRASIL. Lei nº 8.080, de 19 de setembro de 1990. Dispõe sobre as condições para a promoção, proteção e recuperação da saúde, a organização e o funcionamento dos serviços correspondentes e dá outras providências. Diário Oficial da União: Brasília, DF, 20 set. 1990. Disponível em: https://www.planalto.gov.br/ccivil_03/leis/l8080.htm. Acesso em: 2 jul. 2026.",
+              "kind": "reference",
+              "sourcePage": 111
+            },
+            {
+              "type": "paragraph",
+              "text": "BRASIL. Ministério da Saúde. Com apoio do SUS, ostomizados garantem inclusão. Brasília, 2022. Disponível em: https://www.gov.br/saude/pt-br/assuntos/noticias/2022/novembro/com-apoio-do-sus-ostomizados-garantem-inclusao. Acesso em: 2 jul. 2026.",
+              "kind": "reference",
+              "sourcePage": 111
+            },
+            {
+              "type": "paragraph",
+              "text": "BRASIL. Ministério da Saúde. Política Nacional de Atenção Básica (PNAB). Brasília: Ministério da Saúde, 2017. Disponível em: https://aps.saude.gov.br/biblioteca. Acesso em: 2 jul. 2026.",
+              "kind": "reference",
+              "sourcePage": 111
+            },
+            {
+              "type": "paragraph",
+              "text": "CÂMARA DOS DEPUTADOS. Debatedores criticam descaso do sistema de saúde com pessoas ostomizadas. Brasília, 2022. Disponível em: https://www.camara.leg.br/noticias/923549-debatedores-criticam-descaso-do-sistema-de-saude-com-pessoas-ostomizadas/. Acesso em: 2 jul. 2026.",
+              "kind": "reference",
+              "sourcePage": 111
+            },
+            {
+              "type": "paragraph",
+              "text": "CAMPO GRANDE NEWS. Com feridas abertas, idoso reclama de falta de materiais para curativo em USF. Campo Grande, 2024. Disponível em: https://www.campograndenews.com.br/direto-das-ruas/com-feridas-abertas-idoso-reclama-de-falta-de-materiais-para-curativo-em-usf. Acesso em: 2 jul. 2026.",
+              "kind": "reference",
+              "sourcePage": 111
+            },
+            {
+              "type": "paragraph",
+              "text": "CONSELHO NACIONAL DE SECRETÁRIOS DE SAÚDE (CONASS). Assistência farmacêutica no SUS: desafios e perspectivas. Brasília: CONASS, 2023. Disponível em: https://www.conass.org.br. Acesso em: 2 jul. 2026.",
+              "kind": "reference",
               "sourcePage": 112
             },
             {
               "type": "paragraph",
-              "text": "MENDES, Eugênio Vilaça. As redes de atenção à saúde. 2. ed. Brasília: Organização Pan-Americana da Saúde, 2011. NOTIBRAS. Pacientes denunciam falta de bolsas de ostomia no SUS há um ano. Brasília, 2026. Disponível em: https://www.notibras.com/site/pacientes-denunciam-falta-de-bolsas-de-ostomia-no-sus-ha",
-              "sourcePage": 112
-            },
-            {
-              "type": "list",
-              "items": [
-                "um-ano/. Acesso em: 2 jul. 2026."
-              ],
+              "text": "HNT. Paciente ostomizado denuncia falta de bolsas de colostomia no Hospital Júlio Müller. Cuiabá, 2023. Disponível em: https://www.hnt.com.br/cidades/paciente-ostomizado-denuncia-falta-de-bolsas-de-colostomia-no-hospital-julio-muller-veja-video/348961. Acesso em: 2 jul. 2026.",
+              "kind": "reference",
               "sourcePage": 112
             },
             {
               "type": "paragraph",
-              "text": "ORGANIZAÇÃO PAN-AMERICANA DA SAÚDE (OPAS). Redes integradas de serviços de saúde: conceitos, opções de política e roteiro para implementação nas Américas. Brasília: OPAS, 2011. SILVA, et al. Insuficiência de insumos para a realização de curativos na atenção primária à saúde: uma revisão integrativa. 2025. STARFIELD, Bárbara. Atenção primária: equilíbrio entre necessidades de saúde, serviços e tecnologia. Brasília: UNESCO; Ministério da Saúde, 2002. UOL VIVA BEM. Preta Gil retira bolsa de ostomia: entenda o procedimento e os direitos dos pacientes. São Paulo, 2023. Disponível em: https://www.uol.com.br/vivabem/noticias/redacao/2023/12/01/preta-gil-retira-bolsa-ostomia",
-              "sourcePage": 112
-            },
-            {
-              "type": "list",
-              "items": [
-                "entenda-o-que-e-o-procedimento.htm. Acesso em: 2 jul. 2026."
-              ],
+              "text": "JC ONLINE. Após meses em falta, Hospital Barão de Lucena recebe bolsas de ostomia. Recife, 2024. Disponível em: https://jc.uol.com.br/colunas/saude-e-bem-estar/2024/09/17/apos-meses-em-falta-hospital-barao-de-lucena-recebe-bolsas-de-ostomia.html. Acesso em: 2 jul. 2026.",
+              "kind": "reference",
               "sourcePage": 112
             },
             {
               "type": "paragraph",
-              "text": "LARMAN, Craig. Utilizando UML e padrões: uma introdução à análise e ao projeto orientados a objetos e ao Processo Unificado. Tradução de Luiz Augusto Meirelles Salgado e João Tortello. Porto Alegre: Bookman, 2004. HEUSER, Carlos Alberto. Projeto de banco de dados. 6. ed. Porto Alegre: Bookman, 2009. BROWN, Tim. Design Thinking: uma metodologia poderosa para decretar o fim das velhas ideias. Rio de Janeiro: Elsevier, 2010. LIEDTKA, Jeanne; OGILVIE, Tim. A essência do Design Thinking: transforme a maneira como você desenvolve produtos, serviços, processos e estratégias. Rio de Janeiro: Alta Books, 2018. SCHWABER, Ken; SUTHERLAND, Jeff. Guia do Scrum: o guia definitivo para o Scrum – as regras do jogo. 2020. BRASIL. Lei nº 10.048, de 8 de novembro de 2000. Dá prioridade de atendimento às pessoas que especifica, e dá outras providências. Diário Oficial da União: Brasília, DF, 9 nov. 2000. Disponível em: https://www.planalto.gov.br/ccivil_03/leis/l10048.htm. Acesso em: 25 out. 2026. BRASIL. Lei nº 10.741, de 1º de outubro de 2003. Dispõe sobre o Estatuto da Pessoa Idosa e dá outras providências. Diário Oficial da União: Brasília, DF, 3 out. 2003. Disponível em: https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741.htm. Acesso em: 25 out. 2026. BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Diário Oficial da União: Brasília, DF, 15 ago. 2018. Disponível em: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm. Acesso em: 25 out. 2026. ORACLE. MySQL Workbench. Disponível em: https://www.mysql.com/products/workbench/. Acesso em: 25 out. 2026. EXPRESS.JS. Using middleware. Disponível em: https://expressjs.com/pt-br/guide/using-middleware/. Acesso em: 28 nov. 2026.",
+              "text": "MENDES, Eugênio Vilaça. As redes de atenção à saúde. 2. ed. Brasília: Organização Pan-Americana da Saúde, 2011.",
+              "kind": "reference",
+              "sourcePage": 112
+            },
+            {
+              "type": "paragraph",
+              "text": "NOTIBRAS. Pacientes denunciam falta de bolsas de ostomia no SUS há um ano. Brasília, 2026. Disponível em: https://www.notibras.com/site/pacientes-denunciam-falta-de-bolsas-de-ostomia-no-sus-ha-um-ano/. Acesso em: 2 jul. 2026.",
+              "kind": "reference",
+              "sourcePage": 112
+            },
+            {
+              "type": "paragraph",
+              "text": "ORGANIZAÇÃO PAN-AMERICANA DA SAÚDE (OPAS). Redes integradas de serviços de saúde: conceitos, opções de política e roteiro para implementação nas Américas. Brasília: OPAS, 2011.",
+              "kind": "reference",
+              "sourcePage": 112
+            },
+            {
+              "type": "paragraph",
+              "text": "SILVA, et al. Insuficiência de insumos para a realização de curativos na atenção primária à saúde: uma revisão integrativa. 2025.",
+              "kind": "reference",
+              "sourcePage": 112
+            },
+            {
+              "type": "paragraph",
+              "text": "STARFIELD, Bárbara. Atenção primária: equilíbrio entre necessidades de saúde, serviços e tecnologia. Brasília: UNESCO; Ministério da Saúde, 2002.",
+              "kind": "reference",
+              "sourcePage": 112
+            },
+            {
+              "type": "paragraph",
+              "text": "UOL VIVA BEM. Preta Gil retira bolsa de ostomia: entenda o procedimento e os direitos dos pacientes. São Paulo, 2023. Disponível em: https://www.uol.com.br/vivabem/noticias/redacao/2023/12/01/preta-gil-retira-bolsa-ostomia-entenda-o-que-e-o-procedimento.htm. Acesso em: 2 jul. 2026.",
+              "kind": "reference",
+              "sourcePage": 112
+            },
+            {
+              "type": "paragraph",
+              "text": "LARMAN, Craig. Utilizando UML e padrões: uma introdução à análise e ao projeto orientados a objetos e ao Processo Unificado. Tradução de Luiz Augusto Meirelles Salgado e João Tortello. Porto Alegre: Bookman, 2004.",
+              "kind": "reference",
               "sourcePage": 113
             },
             {
               "type": "paragraph",
-              "text": "EXPRESS.JS. Roteamento. Disponível em: https://expressjs.com/pt-br/guide/routing/. Acesso em: 28 nov. 2026. ANEXO 2 - script SQL insumed_script_sql_google_docs ANEXO 1 – Entrevista",
+              "text": "HEUSER, Carlos Alberto. Projeto de banco de dados. 6. ed. Porto Alegre: Bookman, 2009.",
+              "kind": "reference",
+              "sourcePage": 113
+            },
+            {
+              "type": "paragraph",
+              "text": "BROWN, Tim. Design Thinking: uma metodologia poderosa para decretar o fim das velhas ideias. Rio de Janeiro: Elsevier, 2010.",
+              "kind": "reference",
+              "sourcePage": 113
+            },
+            {
+              "type": "paragraph",
+              "text": "LIEDTKA, Jeanne; OGILVIE, Tim. A essência do Design Thinking: transforme a maneira como você desenvolve produtos, serviços, processos e estratégias. Rio de Janeiro: Alta Books, 2018.",
+              "kind": "reference",
+              "sourcePage": 113
+            },
+            {
+              "type": "paragraph",
+              "text": "SCHWABER, Ken; SUTHERLAND, Jeff. Guia do Scrum: o guia definitivo para o Scrum – as regras do jogo. 2020.",
+              "kind": "reference",
+              "sourcePage": 113
+            },
+            {
+              "type": "paragraph",
+              "text": "BRASIL. Lei nº 10.048, de 8 de novembro de 2000. Dá prioridade de atendimento às pessoas que especifica, e dá outras providências. Diário Oficial da União: Brasília, DF, 9 nov. 2000. Disponível em: https://www.planalto.gov.br/ccivil_03/leis/l10048.htm. Acesso em: 25 out. 2026.",
+              "kind": "reference",
+              "sourcePage": 113
+            },
+            {
+              "type": "paragraph",
+              "text": "BRASIL. Lei nº 10.741, de 1º de outubro de 2003. Dispõe sobre o Estatuto da Pessoa Idosa e dá outras providências. Diário Oficial da União: Brasília, DF, 3 out. 2003. Disponível em: https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741.htm. Acesso em: 25 out. 2026.",
+              "kind": "reference",
+              "sourcePage": 113
+            },
+            {
+              "type": "paragraph",
+              "text": "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Diário Oficial da União: Brasília, DF, 15 ago. 2018. Disponível em: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm. Acesso em: 25 out. 2026.",
+              "kind": "reference",
+              "sourcePage": 113
+            },
+            {
+              "type": "paragraph",
+              "text": "ORACLE. MySQL Workbench. Disponível em: https://www.mysql.com/products/workbench/. Acesso em: 25 out. 2026.",
+              "kind": "reference",
+              "sourcePage": 113
+            },
+            {
+              "type": "paragraph",
+              "text": "EXPRESS.JS. Using middleware. Disponível em: https://expressjs.com/pt-br/guide/using-middleware/. Acesso em: 28 nov. 2026.",
+              "kind": "reference",
+              "sourcePage": 113
+            },
+            {
+              "type": "paragraph",
+              "text": "EXPRESS.JS. Roteamento. Disponível em: https://expressjs.com/pt-br/guide/routing/. Acesso em: 28 nov. 2026.",
+              "kind": "reference",
               "sourcePage": 114
-            },
-            {
-              "type": "figure",
-              "image": "/imagens/figuras/img-0102-x718.png",
-              "caption": "Figura 98: Questionário",
-              "source": "Fonte: Elaborado pelos autores (2026)",
-              "sourcePage": 114,
-              "width": 509,
-              "height": 206
-            },
-            {
-              "type": "figure",
-              "image": "/imagens/figuras/img-0103-x719.png",
-              "caption": "Figura 99: Questionário",
-              "source": "Fonte: Elaborado pelos autores (2026)",
-              "sourcePage": 114,
-              "width": 2048,
-              "height": 862
             }
           ]
         }
@@ -12395,6 +12507,38 @@
           "number": null,
           "level": 1,
           "blocks": [
+            {
+              "type": "heading",
+              "text": "ANEXO 1 – Entrevista",
+              "level": 2,
+              "kind": "annex",
+              "sourcePage": 114
+            },
+            {
+              "type": "heading",
+              "text": "ANEXO 2 - script SQL insumed_script_sql_google_docs",
+              "level": 2,
+              "kind": "annex",
+              "sourcePage": 114
+            },
+            {
+              "type": "figure",
+              "image": "/imagens/figuras/img-0102-x718.png",
+              "caption": "Figura 98: Questionário",
+              "source": "Fonte: Elaborado pelos autores (2026)",
+              "sourcePage": 114,
+              "width": 509,
+              "height": 206
+            },
+            {
+              "type": "figure",
+              "image": "/imagens/figuras/img-0103-x719.png",
+              "caption": "Figura 99: Questionário",
+              "source": "Fonte: Elaborado pelos autores (2026)",
+              "sourcePage": 114,
+              "width": 2048,
+              "height": 862
+            },
             {
               "type": "figure",
               "image": "/imagens/figuras/img-0104-x724.png",
@@ -12639,6 +12783,7 @@
       "tables": 0,
       "codeBlocks": 0,
       "captions": 0,
+      "footnotes": 0,
       "imagesEmbedded": 0
     },
     {
@@ -12657,6 +12802,7 @@
       "tables": 0,
       "codeBlocks": 0,
       "captions": 0,
+      "footnotes": 0,
       "imagesEmbedded": 0
     },
     {
@@ -12677,6 +12823,7 @@
       "tables": 0,
       "codeBlocks": 0,
       "captions": 0,
+      "footnotes": 0,
       "imagesEmbedded": 2
     },
     {
@@ -12694,6 +12841,7 @@
       "tables": 0,
       "codeBlocks": 0,
       "captions": 0,
+      "footnotes": 0,
       "imagesEmbedded": 0
     },
     {
@@ -12711,6 +12859,7 @@
       "tables": 0,
       "codeBlocks": 0,
       "captions": 0,
+      "footnotes": 0,
       "imagesEmbedded": 0
     },
     {
@@ -12728,6 +12877,7 @@
       "tables": 0,
       "codeBlocks": 0,
       "captions": 0,
+      "footnotes": 0,
       "imagesEmbedded": 0
     },
     {
@@ -12746,6 +12896,7 @@
       "tables": 0,
       "codeBlocks": 0,
       "captions": 0,
+      "footnotes": 0,
       "imagesEmbedded": 0
     },
     {
@@ -12768,6 +12919,7 @@
       "tables": 0,
       "codeBlocks": 0,
       "captions": 0,
+      "footnotes": 0,
       "imagesEmbedded": 2
     },
     {
@@ -12786,6 +12938,7 @@
       "tables": 0,
       "codeBlocks": 0,
       "captions": 0,
+      "footnotes": 0,
       "imagesEmbedded": 1
     },
     {
@@ -12803,6 +12956,7 @@
       "tables": 1,
       "codeBlocks": 0,
       "captions": 0,
+      "footnotes": 0,
       "imagesEmbedded": 0
     },
     {
@@ -12814,7 +12968,7 @@
         20
       ],
       "sections": 2,
-      "paragraphs": 8,
+      "paragraphs": 7,
       "headings": 2,
       "lists": 4,
       "figures": 0,
@@ -12822,6 +12976,7 @@
       "tables": 0,
       "codeBlocks": 0,
       "captions": 1,
+      "footnotes": 1,
       "imagesEmbedded": 0
     },
     {
@@ -12841,6 +12996,7 @@
       "tables": 0,
       "codeBlocks": 0,
       "captions": 0,
+      "footnotes": 0,
       "imagesEmbedded": 0
     },
     {
@@ -12885,6 +13041,7 @@
       "tables": 24,
       "codeBlocks": 0,
       "captions": 37,
+      "footnotes": 0,
       "imagesEmbedded": 2
     },
     {
@@ -12936,6 +13093,7 @@
       "tables": 0,
       "codeBlocks": 3,
       "captions": 5,
+      "footnotes": 0,
       "imagesEmbedded": 61
     },
     {
@@ -12979,6 +13137,7 @@
       "tables": 13,
       "codeBlocks": 11,
       "captions": 7,
+      "footnotes": 0,
       "imagesEmbedded": 33
     },
     {
@@ -12998,6 +13157,7 @@
       "tables": 0,
       "codeBlocks": 0,
       "captions": 0,
+      "footnotes": 0,
       "imagesEmbedded": 0
     },
     {
@@ -13011,15 +13171,16 @@
         115
       ],
       "sections": 1,
-      "paragraphs": 6,
+      "paragraphs": 27,
       "headings": 1,
-      "lists": 4,
-      "figures": 2,
+      "lists": 0,
+      "figures": 0,
       "diagrams": 0,
       "tables": 0,
       "codeBlocks": 0,
       "captions": 0,
-      "imagesEmbedded": 2
+      "footnotes": 0,
+      "imagesEmbedded": 0
     },
     {
       "id": "anexos",
@@ -13036,14 +13197,15 @@
       ],
       "sections": 1,
       "paragraphs": 1,
-      "headings": 0,
+      "headings": 2,
       "lists": 0,
-      "figures": 18,
+      "figures": 20,
       "diagrams": 0,
       "tables": 0,
       "codeBlocks": 0,
       "captions": 0,
-      "imagesEmbedded": 18
+      "footnotes": 0,
+      "imagesEmbedded": 20
     }
   ],
   "audit": {
@@ -13840,5 +14002,6 @@
         ]
       }
     ]
-  }
+  },
+  "documentTitle": "Documentação Digital do TCC Insumed"
 }

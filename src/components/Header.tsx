@@ -22,10 +22,10 @@ export function Header({ navOpen, onToggleNav, onOpenSearch }: HeaderProps) {
         </button>
 
         <NavLink to="/introducao" className="brand">
-          <span className="brand-mark" aria-hidden="true">IN</span>
+          <img className="brand-logo" src="/insumed-logo.webp" alt="" aria-hidden="true" />
           <span className="brand-copy">
             <strong>INSUMED</strong>
-            <small>Documentação TCC · 2.0</small>
+            <small>Documentação Digital do TCC</small>
           </span>
         </NavLink>
 

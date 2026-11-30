@@ -12,8 +12,24 @@ import unicodedata
 from collections import Counter
 from PIL import Image
 
-PDF = r"C:\Users\lucas\Downloads\Cópia de  INSUMED 2.0 - Documentação TCC (1).pdf"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DOWNLOADS = os.path.join(os.path.expanduser("~"), "Downloads")
+PDF = os.environ.get("INSUMED_PDF")
+if not PDF:
+    candidates = [
+        os.path.join(DOWNLOADS, name)
+        for name in os.listdir(DOWNLOADS)
+        if name.lower().endswith(".pdf")
+        and name.lower().startswith("cópia de")
+        and "insumed" in name.lower()
+        and "documentação tcc" in name.lower()
+        and "(1)" in name
+    ]
+    if len(candidates) != 1:
+        raise SystemExit(
+            "Defina INSUMED_PDF com o caminho do PDF original da documentação."
+        )
+    PDF = candidates[0]
 PUBLIC = os.path.join(ROOT, "public")
 IMG_DIR = os.path.join(PUBLIC, "imagens")
 PAGES_DIR = os.path.join(IMG_DIR, "paginas")
@@ -98,14 +114,37 @@ def heading_info(text, size, bold):
 
 
 def extracted_image(doc, xref, index):
+    """Extrai a imagem e resolve a máscara de transparência sobre fundo branco.
+
+    Algumas figuras do PDF (Padrão de Design, tipografia, gradientes e banners)
+    usam SMask. Gravar apenas o canal RGB transforma as áreas transparentes em
+    preto; compor sobre branco preserva o conteúdo e atende à identidade visual.
+    """
     info = doc.extract_image(xref)
     ext = info.get("ext", "png")
-    if ext == "jpg":
-        ext = "jpeg"
+    smask = info.get("smask")
     name = f"img-{index:04d}-x{xref}.{ext}"
     path = os.path.join(FIGURAS_DIR, name)
-    with open(path, "wb") as f:
-        f.write(info["image"])
+    if smask:
+        base = Image.open(io.BytesIO(info["image"])).convert("RGBA")
+        mask_info = doc.extract_image(smask)
+        mask = Image.open(io.BytesIO(mask_info["image"])).convert("L")
+        if mask.size != base.size:
+            mask = mask.resize(base.size)
+        base.putalpha(mask)
+        white = Image.new("RGBA", base.size, (255, 255, 255, 255))
+        composed = Image.alpha_composite(white, base).convert("RGB")
+        ext = "png"
+        name = f"img-{index:04d}-x{xref}.{ext}"
+        path = os.path.join(FIGURAS_DIR, name)
+        composed.save(path, "PNG")
+    else:
+        if ext == "jpg":
+            ext = "jpeg"
+            name = f"img-{index:04d}-x{xref}.{ext}"
+            path = os.path.join(FIGURAS_DIR, name)
+        with open(path, "wb") as f:
+            f.write(info["image"])
     return "/imagens/figuras/" + name
 
 

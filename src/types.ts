@@ -7,11 +7,13 @@ export type BlockType =
   | 'table'
   | 'caption'
   | 'source'
+  | 'footnote'
 
 export interface DocBlock {
   type: BlockType
   text?: string
   items?: string[]
+  links?: string[]
   code?: string
   language?: string
   caption?: string
@@ -26,6 +28,11 @@ export interface DocBlock {
   level?: number
   number?: string | null
   kind?: string
+  role?: string
+  footnoteNumber?: number
+  footnoteReturn?: string
+  footnoteRef?: number
+  footnoteLink?: string
 }
 
 export interface DocSection {
@@ -63,6 +70,7 @@ export interface InventoryItem {
   tables: number
   codeBlocks: number
   captions: number
+  footnotes: number
   imagesEmbedded: number
 }
 
@@ -85,6 +93,7 @@ export interface AuditInfo {
 
 export interface Documentation {
   source: string
+  documentTitle: string
   pageCount: number
   chapterOrder: string[]
   chapters: Record<string, Chapter>

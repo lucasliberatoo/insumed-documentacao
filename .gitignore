@@ -3,3 +3,7 @@ dist/
 .vite/
 *.local
 .DS_Store
+__pycache__/
+*.pyc
+tsconfig.tsbuildinfo
+tools/ocr_attachments.py
