@@ -5506,14 +5506,13 @@
               "sourcePage": 53
             },
             {
-              "type": "caption",
-              "text": "Figura 11 - Enviar Prescrição",
-              "sourcePage": 53
-            },
-            {
-              "type": "source",
-              "text": "Fonte: Elaborado pelos autores (2026)",
-              "sourcePage": 53
+              "type": "figure",
+              "image": "/imagens/figuras/img-0014-x459.png",
+              "caption": "Figura 11 - Enviar Prescrição",
+              "source": "Fonte: Elaborado pelos autores (2026)",
+              "sourcePage": 53,
+              "width": 2048,
+              "height": 1754
             },
             {
               "type": "paragraph",
@@ -5528,15 +5527,6 @@
               "sourcePage": 53,
               "width": 1520,
               "height": 862
-            },
-            {
-              "type": "figure",
-              "image": "/imagens/figuras/img-0014-x459.png",
-              "caption": "",
-              "source": "",
-              "sourcePage": 53,
-              "width": 2048,
-              "height": 1754
             },
             {
               "type": "paragraph",
@@ -6159,37 +6149,22 @@
               "sourcePage": 72
             },
             {
-              "type": "caption",
-              "text": "Figura 48 - Página Inicial com Cabeçalho e Demais Elementos Padronizados",
-              "sourcePage": 73
-            },
-            {
-              "type": "source",
-              "text": "Fonte: Elaborado pelos autores (2026).",
-              "sourcePage": 73
+              "type": "figure",
+              "image": "/imagens/figuras/img-0051-x546.png",
+              "caption": "Figura 48 - Página Inicial com Cabeçalho e Demais Elementos Padronizados",
+              "source": "Fonte: Elaborado pelos autores (2026).",
+              "sourcePage": 73,
+              "width": 1104,
+              "height": 2048
             },
             {
               "type": "figure",
               "image": "/imagens/figuras/img-0052-x547.png",
-              "caption": "Figura 49 - Página “Enviar Prescrição” com Cabeçalho e Demais Elementos Padronizados ao",
+              "caption": "Figura 49 - Página “Enviar Prescrição” com Cabeçalho e Demais Elementos Padronizados ao Fundo e Cor Verde indicando Sucesso ao Anexar Prescrição",
               "source": "Fonte: Elaborado pelos autores (2026).",
               "sourcePage": 73,
               "width": 1517,
               "height": 862
-            },
-            {
-              "type": "paragraph",
-              "text": "Fundo e Cor Verde indicando Sucesso ao Anexar Prescrição",
-              "sourcePage": 73
-            },
-            {
-              "type": "figure",
-              "image": "/imagens/figuras/img-0051-x546.png",
-              "caption": "",
-              "source": "",
-              "sourcePage": 73,
-              "width": 1104,
-              "height": 2048
             },
             {
               "type": "paragraph",
@@ -6777,15 +6752,15 @@
         },
         {
           "id": "141-1visao-geral",
-          "title": "1Visão geral",
-          "number": "14.1",
+          "title": "Visão Geral",
+          "number": "14.1.1",
           "level": 2,
           "blocks": [
             {
               "type": "heading",
               "level": 2,
-              "number": "14.1",
-              "text": "1Visão geral",
+              "number": "14.1.1",
+              "text": "Visão Geral",
               "sourcePage": 84
             },
             {

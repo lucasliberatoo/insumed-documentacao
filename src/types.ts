@@ -19,6 +19,10 @@ export interface DocBlock {
   caption?: string
   source?: string
   image?: string
+  originalImages?: Array<{
+    image: string
+    page: number
+  }>
   rows?: string[][]
   bounds?: number[]
   bands?: number[][]

@@ -143,15 +143,14 @@ export function BlockRenderer({
     })
   }
 
-  function openTableImage() {
-    if (!block.image) return
+  function openTableImage(original: { image: string; page: number }) {
     onOpenMedia({
-      src: block.image,
+      src: original.image,
       title: block.caption || `Tabela da página ${block.sourcePage ?? '—'}`,
       caption: block.caption,
       source: block.source,
-      page: block.sourcePage,
-      downloadName: `insumed-tabela-p${block.sourcePage ?? '000'}.webp`,
+      page: original.page,
+      downloadName: `insumed-tabela-p${String(original.page).padStart(3, '0')}.webp`,
     })
   }
 
@@ -248,6 +247,11 @@ export function BlockRenderer({
   } else if (block.type === 'table') {
     const rows = block.rows ?? []
     const colCount = Math.max(0, ...rows.map((row) => row.length))
+    const originalImages = block.originalImages ?? (
+      block.image && block.sourcePage
+        ? [{ image: block.image, page: block.sourcePage }]
+        : []
+    )
     content = (
       <div className="table-card">
         {block.caption && (
@@ -289,11 +293,18 @@ export function BlockRenderer({
           </div>
         )}
         <div className="table-tools">
-          {block.image && (
-            <button type="button" onClick={openTableImage}>
-              <Expand size={14} /> Ver tabela original
+          {originalImages.map((original, index) => (
+            <button
+              key={original.image}
+              type="button"
+              onClick={() => openTableImage(original)}
+              aria-label={`Ver tabela original da página ${original.page}`}
+            >
+              <Expand size={14} />
+              {originalImages.length === 1 ? 'Ver tabela original' : `Ver original · p. ${original.page}`}
+              {index === 0 && originalImages.length > 1 && <span className="sr-only">, primeira página</span>}
             </button>
-          )}
+          ))}
           {block.source && <small>{block.source}</small>}
         </div>
       </div>

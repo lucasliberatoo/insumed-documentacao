@@ -1,7 +1,189 @@
 import raw from './content/documentation.json'
 import type { Chapter, DocBlock, Documentation, InventoryItem, MediaModalState, SearchEntry } from './types'
 
-export const documentation = raw as unknown as Documentation
+function normalizeDatabaseTables(source: Documentation): Documentation {
+  const chapter = source.chapters['14']
+  const sectionIndex = chapter.sections.findIndex((section) => section.number === '14.2')
+  if (sectionIndex < 0) throw new Error('A seção 14.2 do banco de dados não foi encontrada.')
+
+  const section = chapter.sections[sectionIndex]
+  const tableSources = section.blocks.filter((block) => block.type === 'table' && block.rows)
+  const tables: Array<DocBlock & {
+    physicalName: string
+    lastFieldNumber: number
+  }> = []
+  let activeTable: (typeof tables)[number] | undefined
+  let nextNumber = 28
+
+  const clean = (value: string) => value.replace(/\s+/g, ' ').trim()
+  const markerNumber = (row: string[]) => {
+    const match = clean(row.join(' ')).match(/Tabela\s+(\d+)\s*:/i)
+    return match ? Number(match[1]) : null
+  }
+  const captionNumber = (caption?: string) => {
+    const match = clean(caption ?? '').match(/Tabela\s+(\d+)\s*:/i)
+    return match ? Number(match[1]) : null
+  }
+  const isTableTitle = (row: string[]) => {
+    const text = clean(row.join(' '))
+    return /FÍSICO\s*:/i.test(text) && /LÓGICO\s*:/i.test(text)
+  }
+  const isColumnHeader = (row?: string[]) => {
+    const firstCell = clean(row?.[0] ?? '')
+    return firstCell.startsWith('N') && firstCell.length <= 3
+  }
+
+  for (const sourceBlock of tableSources) {
+    const rows = sourceBlock.rows ?? []
+    let pendingNumber = captionNumber(sourceBlock.caption)
+    let index = 0
+
+    while (index < rows.length) {
+      const marker = markerNumber(rows[index])
+      if (marker) {
+        pendingNumber = marker
+        index += 1
+        continue
+      }
+      if (!isTableTitle(rows[index])) {
+        index += 1
+        continue
+      }
+
+      const titleText = clean(rows[index].join(' '))
+      let physicalName = clean(titleText.match(/FÍSICO\s*:\s*(.*?)\s+LÓGICO\s*:/i)?.[1] ?? '')
+      let logicalName = clean(titleText.match(/LÓGICO\s*:\s*(.*)$/i)?.[1] ?? '')
+      const reversedName = titleText.match(/LÓGICO\s*:\s*EVENTO\s+(\S+)\s+DE\s+NOTIFICAÇÃO/i)
+      if (!physicalName && reversedName) {
+        physicalName = reversedName[1]
+        logicalName = 'EVENTO DE NOTIFICAÇÃO'
+      }
+      const columnHeader = rows[index + 1]
+      if (!physicalName || !isColumnHeader(columnHeader)) {
+        index += 1
+        continue
+      }
+
+      let end = index + 2
+      while (end < rows.length && !isTableTitle(rows[end]) && !markerNumber(rows[end])) end += 1
+      const fieldRows = rows.slice(index + 2, end)
+      const firstFieldNumber = Number(fieldRows[0]?.[0])
+      const lastFieldNumber = Number(fieldRows[fieldRows.length - 1]?.[0])
+      const isContinuation =
+        firstFieldNumber > 1 &&
+        activeTable?.physicalName === physicalName &&
+        activeTable.lastFieldNumber === firstFieldNumber - 1
+
+      if (isContinuation && activeTable) {
+        activeTable.rows?.push(...fieldRows)
+        activeTable.lastFieldNumber = lastFieldNumber
+        if (
+          sourceBlock.image &&
+          sourceBlock.sourcePage &&
+          !activeTable.originalImages?.some((image) => image.image === sourceBlock.image)
+        ) {
+          activeTable.originalImages ??= []
+          activeTable.originalImages.push({
+            image: sourceBlock.image,
+            page: sourceBlock.sourcePage,
+          })
+        }
+      } else {
+        const number = pendingNumber ?? captionNumber(sourceBlock.caption) ?? nextNumber
+        const originalImages = sourceBlock.image && sourceBlock.sourcePage
+          ? [{ image: sourceBlock.image, page: sourceBlock.sourcePage }]
+          : []
+        activeTable = {
+          type: 'table',
+          caption: `Tabela ${number}: ${physicalName} — ${logicalName}`,
+          rows: [columnHeader, ...fieldRows],
+          image: sourceBlock.image,
+          originalImages,
+          sourcePage: sourceBlock.sourcePage,
+          source: sourceBlock.source,
+          physicalName,
+          lastFieldNumber: lastFieldNumber || 0,
+        }
+        tables.push(activeTable)
+        nextNumber = number + 1
+      }
+
+      pendingNumber = null
+      index = end
+    }
+  }
+
+  const expectedNumbers = Array.from({ length: 17 }, (_, index) => index + 28)
+  const actualNumbers = tables.map((table) => captionNumber(table.caption))
+  if (actualNumbers.some((number, index) => number !== expectedNumbers[index])) {
+    throw new Error('As tabelas físicas do banco de dados não puderam ser separadas na ordem original.')
+  }
+
+  let insertedTables = false
+  const blocks = section.blocks.flatMap((block) => {
+    if (block.type === 'table') {
+      if (insertedTables) return []
+      insertedTables = true
+      return tables.map(({ physicalName: _physicalName, lastFieldNumber: _lastFieldNumber, ...table }) => table)
+    }
+    if (block.type === 'caption' && /^Tabela\s+\d+\s*:/i.test(block.text ?? '')) return []
+    return [block]
+  })
+
+  const sections = chapter.sections.slice()
+  sections[sectionIndex] = { ...section, blocks }
+  return {
+    ...source,
+    chapters: {
+      ...source.chapters,
+      '14': { ...chapter, sections },
+    },
+  }
+}
+
+function restoreUserStorySection(source: Documentation): Documentation {
+  const chapter = source.chapters['12']
+  const sectionIndex = chapter.sections.findIndex((section) => section.number === '12.2')
+  if (sectionIndex < 0) throw new Error('A seção 12.2 dos casos de uso não foi encontrada.')
+
+  const section = chapter.sections[sectionIndex]
+  const storyStart = section.blocks.findIndex(
+    (block) => block.type === 'caption' && block.text?.startsWith('Exemplo 1:'),
+  )
+  if (storyStart < 0) throw new Error('O início da seção 12.3 não foi encontrado.')
+
+  const restoredSection = {
+    id: '123-historia-do-usuario-e-teste-de-aceitacao',
+    title: 'História do Usuário e Teste de Aceitação',
+    number: '12.3',
+    level: 2,
+    blocks: [
+      {
+        type: 'heading' as const,
+        level: 2,
+        number: '12.3',
+        text: 'História do Usuário e Teste de Aceitação',
+        sourcePage: 35,
+      },
+      ...section.blocks.slice(storyStart),
+    ],
+  }
+  const sections = chapter.sections.slice()
+  sections[sectionIndex] = { ...section, blocks: section.blocks.slice(0, storyStart) }
+  sections.splice(sectionIndex + 1, 0, restoredSection)
+
+  return {
+    ...source,
+    chapters: {
+      ...source.chapters,
+      '12': { ...chapter, sections },
+    },
+  }
+}
+
+export const documentation = restoreUserStorySection(
+  normalizeDatabaseTables(raw as unknown as Documentation),
+)
 
 export const officialLinks = [
   { label: 'Site oficial', href: 'https://insumed-navy.vercel.app', icon: 'site' },
