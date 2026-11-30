@@ -91,7 +91,6 @@ export function ChapterPage() {
       <PageHero>
         <header className="legal-hero">
           <div className="legal-hero__inner">
-            <img className="hero-logo" src="/insumed-logo.webp" alt="INSUMED" />
             <p className="hero-eyebrow">INSUMED · Documentação Digital do TCC</p>
             <h1>{chapterHeading(chapter)}</h1>
             <p className="hero-lead">
@@ -126,7 +125,6 @@ export function ChapterPage() {
         <article className="document-card">
           <div className="document-card__head">
             <Layers3 size={17} />
-            <span>Conteúdo integral</span>
             <span className="document-card__count">{chapter.sections.length} seções</span>
           </div>
 

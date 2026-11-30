@@ -13,7 +13,6 @@ import { Header } from './components/Header'
 import { Sidebar } from './components/Sidebar'
 import { SearchOverlay } from './components/SearchOverlay'
 import { ChapterPage } from './pages/ChapterPage'
-import { InventoryPage } from './pages/InventoryPage'
 import { HeroContext } from './heroContext'
 import { documentation, officialLinks } from './data'
 
@@ -128,7 +127,6 @@ export default function App() {
       <Routes>
         <Route element={<AppShell />}>
           <Route path="/" element={<Navigate to="/introducao" replace />} />
-          <Route path="/inventario" element={<InventoryPage />} />
           <Route path="/:chapterId" element={<ChapterPage />} />
           <Route path="*" element={<Navigate to="/introducao" replace />} />
         </Route>

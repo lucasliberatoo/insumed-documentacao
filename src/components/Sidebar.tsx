@@ -9,7 +9,6 @@ import {
   CheckCircle2,
   ChevronDown,
   ChevronRight,
-  ClipboardList,
   Cpu,
   Database,
   FileText,
@@ -91,15 +90,6 @@ export function Sidebar({ open, onNavigate }: SidebarProps) {
       </div>
 
       <nav className="sidebar-nav">
-        <NavLink
-          to="/inventario"
-          onClick={onNavigate}
-          className={({ isActive }) => isActive ? 'sidebar-inventory is-active' : 'sidebar-inventory'}
-        >
-          <ClipboardList size={16} />
-          Inventário e checklist
-        </NavLink>
-
         <ol className="chapter-list">
           {chapters.map((chapter) => {
             const isCurrent = currentId === chapter.id

@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom'
-import { BookOpen, ClipboardList, Menu, Search } from 'lucide-react'
+import { BookOpen, Menu, Search } from 'lucide-react'
 
 interface HeaderProps {
   navOpen: boolean
@@ -23,20 +23,12 @@ export function Header({ navOpen, onToggleNav, onOpenSearch }: HeaderProps) {
 
         <NavLink to="/introducao" className="brand">
           <img className="brand-logo" src="/insumed-logo.webp" alt="" aria-hidden="true" />
-          <span className="brand-copy">
-            <strong>INSUMED</strong>
-            <small>Documentação Digital do TCC</small>
-          </span>
         </NavLink>
 
         <nav className="header-links" aria-label="Navegação principal">
           <NavLink to="/introducao" className={({ isActive }) => isActive ? 'header-link is-active' : 'header-link'}>
             <BookOpen size={16} />
             Documentação
-          </NavLink>
-          <NavLink to="/inventario" className={({ isActive }) => isActive ? 'header-link is-active' : 'header-link'}>
-            <ClipboardList size={16} />
-            Inventário
           </NavLink>
         </nav>
 

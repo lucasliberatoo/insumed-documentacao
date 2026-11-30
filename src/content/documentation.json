@@ -1177,318 +1177,16 @@
               "type": "table",
               "caption": "Quadro 1 – Sites Semelhantes",
               "rows": [
-                [
-                  "FUNCIONA LIDADES",
-                  "Insumed",
-                  "1 a",
-                  "Hospitalar Distribuidor",
-                  "Reservio 2",
-                  "",
-                  "Mychart3",
-                  "SUS Digital4",
-                  "",
-                  "CREMERJ5",
-                  "Hospital Albert 6 Einstein"
-                ],
-                [
-                  "Cadastrar Usuário",
-                  "X",
-                  "X",
-                  "",
-                  "X",
-                  "X",
-                  "",
-                  "X",
-                  "X",
-                  "",
-                  "X"
-                ],
-                [
-                  "Realizar Login",
-                  "",
-                  "X",
-                  "",
-                  "X",
-                  "X",
-                  "",
-                  "X",
-                  "X",
-                  "",
-                  "X"
-                ],
-                [
-                  "Solicitar Insumo",
-                  "X",
-                  "X",
-                  "",
-                  "",
-                  "",
-                  "",
-                  "",
-                  "",
-                  "",
-                  "X"
-                ],
-                [
-                  "Gerenciar Insumos",
-                  "X",
-                  "",
-                  "",
-                  "X",
-                  "",
-                  "",
-                  "",
-                  "",
-                  "",
-                  ""
-                ],
-                [
-                  "Autorizar Insumos",
-                  "",
-                  "",
-                  "",
-                  "",
-                  "",
-                  "",
-                  "",
-                  "",
-                  "",
-                  ""
-                ],
-                [
-                  "Emitir Notificações",
-                  "",
-                  "X",
-                  "",
-                  "X",
-                  "X",
-                  "",
-                  "X",
-                  "X",
-                  "",
-                  "X"
-                ],
-                [
-                  "Agendamen to de Coleta",
-                  "",
-                  "",
-                  "",
-                  "X",
-                  "",
-                  "",
-                  "",
-                  "",
-                  "",
-                  "X"
-                ],
-                [
-                  "Visualizar Histórico",
-                  "",
-                  "X",
-                  "",
-                  "X",
-                  "X",
-                  "",
-                  "X",
-                  "",
-                  "",
-                  ""
-                ],
-                [
-                  "Localizar Pontos de Coleta",
-                  "",
-                  "X",
-                  "",
-                  "X",
-                  "",
-                  "",
-                  "X",
-                  "",
-                  "",
-                  "X"
-                ],
-                [
-                  "10.",
-                  "Alternativas",
-                  "de",
-                  "implementação",
-                  "Quadro 1 –",
-                  "Sites",
-                  "Semelhantes",
-                  "",
-                  "",
-                  "",
-                  ""
-                ],
-                [
-                  "FUNCIONALIDADES",
-                  "",
-                  "",
-                  "BÁSICA",
-                  "",
-                  "",
-                  "INTERMEDIÁRIA",
-                  "",
-                  "",
-                  "AVANÇADA",
-                  ""
-                ],
-                [
-                  "CADASTRAR",
-                  "USUÁRIO",
-                  "",
-                  "X",
-                  "",
-                  "",
-                  "X",
-                  "",
-                  "",
-                  "X",
-                  ""
-                ],
-                [
-                  "REALIZAR",
-                  "LOGIN",
-                  "",
-                  "X",
-                  "",
-                  "",
-                  "X",
-                  "",
-                  "",
-                  "X",
-                  ""
-                ],
-                [
-                  "SOLICITAR",
-                  "INSUMOS",
-                  "",
-                  "X",
-                  "",
-                  "",
-                  "X",
-                  "",
-                  "",
-                  "X",
-                  ""
-                ],
-                [
-                  "GERENCIAR",
-                  "INSUMOS",
-                  "",
-                  "",
-                  "",
-                  "",
-                  "X",
-                  "",
-                  "",
-                  "X",
-                  ""
-                ],
-                [
-                  "AUTORIZAR",
-                  "INSUMOS",
-                  "",
-                  "",
-                  "",
-                  "",
-                  "X",
-                  "",
-                  "",
-                  "X",
-                  ""
-                ],
-                [
-                  "EMITIR",
-                  "NOTIFICAÇÕES",
-                  "",
-                  "",
-                  "",
-                  "",
-                  "",
-                  "",
-                  "",
-                  "X",
-                  ""
-                ],
-                [
-                  "AGENDAMENTO COLETA",
-                  "",
-                  "DE",
-                  "X",
-                  "",
-                  "",
-                  "X",
-                  "",
-                  "",
-                  "X",
-                  ""
-                ],
-                [
-                  "VISUALIZAR",
-                  "HISTÓRICO",
-                  "",
-                  "",
-                  "",
-                  "",
-                  "",
-                  "",
-                  "",
-                  "X",
-                  ""
-                ],
-                [
-                  "LOCALIZAR COLETA",
-                  "PONTOS",
-                  "DE",
-                  "",
-                  "",
-                  "",
-                  "",
-                  "",
-                  "",
-                  "X",
-                  ""
-                ],
-                [
-                  "PRAZO",
-                  "",
-                  "",
-                  "1 MÊS",
-                  "",
-                  "",
-                  "3 MESES",
-                  "",
-                  "",
-                  "5 MESES",
-                  ""
-                ],
-                [
-                  "INVESTIMENTO",
-                  "",
-                  "",
-                  "R$ 6.720,00",
-                  "",
-                  "",
-                  "R$ 20.160,00",
-                  "",
-                  "",
-                  "R$ 33.600,00",
-                  ""
-                ],
-                [
-                  "",
-                  "",
-                  "",
-                  "Quadro",
-                  "2 – Alternativas",
-                  "",
-                  "de",
-                  "Implementação",
-                  "",
-                  "",
-                  ""
-                ]
+                ["FUNCIONALIDADES", "Insumed", "Hospitalar Distribuidor", "Reservio", "MyChart", "SUS Digital", "CREMERJ", "Hospital Albert Einstein"],
+                ["Cadastrar Usuário", "X", "X", "", "X", "X", "X", "X"],
+                ["Realizar Login", "", "X", "X", "X", "X", "X", "X"],
+                ["Solicitar Insumo", "X", "X", "", "", "", "", "X"],
+                ["Gerenciar Insumos", "X", "", "", "X", "", "", ""],
+                ["Autorizar Insumos", "", "", "", "", "", "", ""],
+                ["Emitir Notificações", "", "X", "", "X", "X", "", "X"],
+                ["Agendamento de Coleta", "", "", "", "X", "", "", "X"],
+                ["Visualizar Histórico", "", "X", "", "X", "X", "", ""],
+                ["Localizar Pontos de Coleta", "", "X", "", "X", "", "X", "X"]
               ],
               "image": "/imagens/tabelas/tabela-p018.webp",
               "sourcePage": 18,
@@ -1597,7 +1295,29 @@
                 ]
               ],
               "footnoteRef": 1,
-              "footnoteLink": "/10#bloco-10-0-2"
+              "footnoteLink": "/9#bloco-9-0-2"
+            },
+            {
+              "type": "footnote",
+              "sourcePage": 18,
+              "items": [
+                "Hospitalar Distribuidora",
+                "Reservio | Software grátis de agendamento online",
+                "MyChart | MyChart is Epic",
+                "Meu SUS Digital",
+                "Portal Médico | CREMERJ",
+                "Hospital Albert Israelita"
+              ],
+              "links": [
+                "https://www.hospitalardistribuidora.com.br/",
+                "https://www.reservio.com/pt-br/software-de-agendamento-de-compromissos",
+                "https://www.epic.com/mychart",
+                "https://meususdigital.saude.gov.br/",
+                "https://portal.cremerj.org.br/",
+                "https://www.einstein.br/"
+              ],
+              "footnoteNumber": 1,
+              "footnoteReturn": "/9#bloco-9-0-1"
             }
           ]
         }
@@ -1629,31 +1349,23 @@
               "sourcePage": 18
             },
             {
-              "type": "caption",
-              "text": "Quadro 2 – Alternativas de Implementação",
+              "type": "table",
+              "caption": "Quadro 2 – Alternativas de Implementação",
+              "rows": [
+                ["FUNCIONALIDADES", "BÁSICA", "INTERMEDIÁRIA", "AVANÇADA"],
+                ["CADASTRAR USUÁRIO", "X", "X", "X"],
+                ["REALIZAR LOGIN", "X", "X", "X"],
+                ["SOLICITAR INSUMOS", "X", "X", "X"],
+                ["GERENCIAR INSUMOS", "", "", "X"],
+                ["AUTORIZAR INSUMOS", "", "X", "X"],
+                ["EMITIR NOTIFICAÇÕES", "", "", "X"],
+                ["AGENDAMENTO DE COLETA", "X", "X", "X"],
+                ["VISUALIZAR HISTÓRICO", "", "", "X"],
+                ["LOCALIZAR PONTOS DE COLETA", "", "", "X"],
+                ["PRAZO", "1 MÊS", "3 MESES", "5 MESES"],
+                ["INVESTIMENTO", "R$ 6.720,00", "R$ 20.160,00", "R$ 33.600,00"]
+              ],
               "sourcePage": 18
-            },
-            {
-              "type": "footnote",
-              "sourcePage": 18,
-              "items": [
-                "Hospitalar Distribuidora",
-                "Reservio | Software grátis de agendamento online",
-                "MyChart | MyChart is Epic",
-                "Meu SUS Digital",
-                "Portal Médico | CREMERJ",
-                "Hospital Albert Israelita"
-              ],
-              "links": [
-                "https://www.hospitalardistribuidora.com.br/",
-                "https://www.reservio.com/pt-br/software-de-agendamento-de-compromissos",
-                "https://www.epic.com/mychart",
-                "https://meususdigital.saude.gov.br/",
-                "https://portal.cremerj.org.br/",
-                "https://www.einstein.br/"
-              ],
-              "footnoteNumber": 1,
-              "footnoteReturn": "/9#bloco-9-0-1"
             },
             {
               "type": "paragraph",
@@ -6307,9 +6019,8 @@
               "sourcePage": 69
             },
             {
-              "type": "code",
-              "code": "Cor dos títulos sobre fundo azul: branco (#FFFFFF), garantindo destaque e legibilidade.",
-              "language": "text",
+              "type": "paragraph",
+              "text": "Cor dos títulos sobre fundo azul: branco (#FFFFFF), garantindo destaque e legibilidade.",
               "sourcePage": 69
             },
             {
@@ -6318,30 +6029,13 @@
               "sourcePage": 69
             },
             {
-              "type": "code",
-              "code": "Cor do texto principal: cinza-azulado (#5B6475), utilizado na apresentação de informações e",
-              "language": "text",
+              "type": "paragraph",
+              "text": "Cor do texto principal: cinza-azulado (#5B6475), utilizado na apresentação de informações e conteúdos gerais.",
               "sourcePage": 69
             },
             {
               "type": "paragraph",
-              "text": "conteúdos gerais.",
-              "sourcePage": 69
-            },
-            {
-              "type": "code",
-              "code": "Cor do texto em destaque: grafite escuro (#1F2430), empregado em informações que",
-              "language": "text",
-              "sourcePage": 69
-            },
-            {
-              "type": "paragraph",
-              "text": "necessitam de maior evidência visual. As combinações de cores são definidas considerando a legibilidade e o contraste entre os textos e seus respectivos fundos, de modo a facilitar a identificação das informações e a leitura dos conteúdos",
-              "sourcePage": 69
-            },
-            {
-              "type": "paragraph",
-              "text": ".",
+              "text": "Cor do texto em destaque: grafite escuro (#1F2430), empregado em informações que necessitam de maior evidência visual. As combinações de cores são definidas considerando a legibilidade e o contraste entre os textos e seus respectivos fundos, de modo a facilitar a identificação das informações e a leitura dos conteúdos.",
               "sourcePage": 69
             },
             {
@@ -7147,10 +6841,6 @@
               "type": "code",
               "code": "Backend-Insumed/\n├── node_modules/\n├── public/\n├── src/\n│ ├── controllers/\n│ ├── database/\n│ ├── middlewares/\n│ ├── notificacoes/\n│ └── utils/\n├── .env\n├── routes.js\n├── server.js\n├── knexfile.js\n├── package.json\n├── package-lock.json\n├── gitignore\n├── README.md\n└── vercel.json",
               "language": "text",
-              "sourcePage": 85
-            },
-            {
-              "type": "figure",
               "image": "/imagens/figuras/img-0070-x596.png",
               "caption": "Figura 66 - Estrutura de Pastas",
               "source": "Fonte: Elaborado pelos autores (2026)",
@@ -11424,7 +11114,9 @@
               "sourcePage": 97
             },
             {
-              "type": "figure",
+              "type": "code",
+              "code": "[\n  {\n    \"pac_id\": \"[REDACTED]\",\n    \"pac_nome\": \"[REDACTED]\",\n    \"pac_email\": \"[REDACTED]\",\n    \"pac_telefone\": \"[REDACTED]\",\n    \"pac_sexo\": \"[REDACTED]\",\n    \"pac_cpf\": \"[REDACTED]\",\n    \"pac_endereco\": \"[REDACTED]\",\n    \"pac_data_nasc\": \"[REDACTED]\",\n    \"pac_raca\": \"[REDACTED]\",\n    \"pac_cep\": \"[REDACTED]\",\n    \"pac_avatar\": \"[REDACTED]\",\n    \"pac_pcd\": \"[REDACTED]\",\n    \"pac_gestante\": \"[REDACTED]\",\n    \"pac_prioridade_conferida\": \"[REDACTED]\"\n  }\n]",
+              "language": "json",
               "image": "/imagens/figuras/img-0071-x621.png",
               "caption": "Figura 67 - Código de Confirmação",
               "source": "",
@@ -11438,7 +11130,9 @@
               "sourcePage": 98
             },
             {
-              "type": "figure",
+              "type": "code",
+              "code": "{\n  \"error\": \"Token inválido ou expirado\"\n}",
+              "language": "json",
               "image": "/imagens/figuras/img-0072-x625.png",
               "caption": "Figura 68 - Código Erro de Autenticação",
               "source": "Fonte: Elaborado pelos autores (2026)",
@@ -11463,7 +11157,9 @@
               "sourcePage": 98
             },
             {
-              "type": "figure",
+              "type": "code",
+              "code": "{\n  \"sol_id\": 169,\n  \"pac_id\": \"[REDACTED]\",\n  \"pos_id\": 9,\n  \"sol_status\": \"Reenvio\",\n  \"sol_data_solicitacao\": \"2026-10-22T19:16:38.413Z\",\n  \"sol_data_vencimento\": null,\n  \"sol_motivo_nao_autorizado\": null,\n  \"sol_motivo_reenvio\": \"PRESCRICAO_VENCIDA\",\n  \"sol_insumo_quant\": \"0\",\n  \"sol_observacao\": null,\n  \"sol_prescricao_tipo\": \"image/jpeg\",\n  \"sol_periodicidade_dias\": null,\n  \"pac_nome\": \"[REDACTED]\",\n  \"pac_cpf\": \"[REDACTED]\",\n  \"pac_avatar\": \"[REDACTED]\",\n  \"ins_nome\": null,\n  \"pos_nome\": \"UBS Caieiras\",\n  \"itens\": [],\n  \"insumos_resumo\": null\n}",
+              "language": "json",
               "image": "/imagens/figuras/img-0073-x626.png",
               "caption": "Figura 69 - Código de Confirmação",
               "source": "Fonte: Elaborado pelos autores (2026)",
@@ -11477,7 +11173,9 @@
               "sourcePage": 98
             },
             {
-              "type": "figure",
+              "type": "code",
+              "code": "{\n  \"error\": \"Token não fornecido\"\n}",
+              "language": "json",
               "image": "/imagens/figuras/img-0074-x627.png",
               "caption": "Figura 70 - Código Erro de Autenticação",
               "source": "Fonte: Elaborado pelos autores (2026)",
@@ -11502,7 +11200,9 @@
               "sourcePage": 99
             },
             {
-              "type": "figure",
+              "type": "code",
+              "code": "{\n  \"nome\": \"[REDACTED]\",\n  \"email\": \"[REDACTED]\",\n  \"telefone\": \"[REDACTED]\",\n  \"cpf\": \"[REDACTED]\",\n  \"data_nasc\": \"[REDACTED]\",\n  \"sexo\": \"[REDACTED]\",\n  \"endereco\": \"[REDACTED]\",\n  \"raca\": \"[REDACTED]\",\n  \"senha\": \"[REDACTED]\",\n  \"cep\": \"[REDACTED]\"\n}",
+              "language": "json",
               "image": "/imagens/figuras/img-0075-x630.png",
               "caption": "Figura 71 - Post pacientes",
               "source": "Fonte: Elaborado pelos autores (2026)",
@@ -11516,7 +11216,9 @@
               "sourcePage": 99
             },
             {
-              "type": "figure",
+              "type": "code",
+              "code": "{\n  \"msg\": \"Usuário cadastrado com êxito\"\n}",
+              "language": "json",
               "image": "/imagens/figuras/img-0076-x631.png",
               "caption": "Figura 72 - Código de Confirmação",
               "source": "Fonte: Elaborado pelos autores (2026)",
@@ -11530,7 +11232,9 @@
               "sourcePage": 99
             },
             {
-              "type": "figure",
+              "type": "code",
+              "code": "{\n  \"sucesso\": false,\n  \"erros\": [\n    \"Informe o nome completo.\",\n    \"Informe o e-mail.\",\n    \"Informe o telefone.\",\n    \"Informe o CPF.\",\n    \"Informe a data de nascimento.\",\n    \"Informe o CEP.\",\n    \"Informe o endereço completo.\",\n    \"Informe a senha.\"\n  ]\n}",
+              "language": "json",
               "image": "/imagens/figuras/img-0077-x632.png",
               "caption": "Figura 73 - Código Erro de Validação",
               "source": "Fonte: Elaborado pelos autores (2026)",
@@ -11555,7 +11259,9 @@
               "sourcePage": 100
             },
             {
-              "type": "figure",
+              "type": "code",
+              "code": "{\n  \"pos_id\": 15,\n  \"sol_prescricao\": \"[REDACTED: Base64 PDF]\",\n  \"sol_observacao\": \"Solicitação de teste via Postman\",\n  \"sol_prescricao_tipo\": \"application/pdf\"\n}",
+              "language": "json",
               "image": "/imagens/figuras/img-0078-x635.png",
               "caption": "Figura 74 - Requisição Post",
               "source": "Fonte: Elaborado pelos autores (2026)",
@@ -11569,7 +11275,9 @@
               "sourcePage": 100
             },
             {
-              "type": "figure",
+              "type": "code",
+              "code": "{\n  \"message\": \"Solicitação enviada com sucesso\",\n  \"solicitacao\": {\n    \"sol_id\": 189,\n    \"pac_id\": \"[REDACTED]\",\n    \"pos_id\": 15,\n    \"sol_data_solicitacao\": \"2026-11-25T13:13:22.429Z\",\n    \"sol_status\": \"Pendente\",\n    \"sol_observacao\": \"Solicitação de teste via Postman\"\n  }\n}",
+              "language": "json",
               "image": "/imagens/figuras/img-0079-x636.png",
               "caption": "Figura 75 - Código de Confirmação",
               "source": "Fonte: Elaborado pelos autores (2026)",
@@ -11583,7 +11291,9 @@
               "sourcePage": 100
             },
             {
-              "type": "figure",
+              "type": "code",
+              "code": "{\n  \"error\": \"Acesso restrito a pacientes\"\n}",
+              "language": "json",
               "image": "/imagens/figuras/img-0080-x637.png",
               "caption": "Figura 76 - Código Erro de Permissão de Acesso",
               "source": "Fonte: Elaborado pelos autores (2026)",
@@ -11608,7 +11318,9 @@
               "sourcePage": 101
             },
             {
-              "type": "figure",
+              "type": "code",
+              "code": "{\n  \"senha_atual\": \"[REDACTED]\",\n  \"nova_senha\": \"[REDACTED]\",\n  \"confirmacao_senha\": \"[REDACTED]\"\n}",
+              "language": "json",
               "image": "/imagens/figuras/img-0081-x640.png",
               "caption": "Figura 77 - Requisição PUT/minha-senha",
               "source": "Fonte: Elaborado pelos autores (2026)",
@@ -11622,7 +11334,9 @@
               "sourcePage": 101
             },
             {
-              "type": "figure",
+              "type": "code",
+              "code": "{\n  \"message\": \"Senha alterada com sucesso.\"\n}",
+              "language": "json",
               "image": "/imagens/figuras/img-0082-x641.png",
               "caption": "Figura 78 - Código de Confirmação",
               "source": "Fonte: Elaborado pelos autores (2026)",
@@ -11636,7 +11350,9 @@
               "sourcePage": 101
             },
             {
-              "type": "figure",
+              "type": "code",
+              "code": "{\n  \"sucesso\": false,\n  \"erros\": [\n    \"A senha atual está incorreta.\"\n  ]\n}",
+              "language": "json",
               "image": "/imagens/figuras/img-0083-x642.png",
               "caption": "Figura 79 - Código Erro de Validação",
               "source": "Fonte: Elaborado pelos autores (2026)",
@@ -11661,7 +11377,9 @@
               "sourcePage": 102
             },
             {
-              "type": "figure",
+              "type": "code",
+              "code": "{\n  \"tipo\": \"entrada\",\n  \"quantidade\": 34\n}",
+              "language": "json",
               "image": "/imagens/figuras/img-0084-x645.png",
               "caption": "Figura 80 - Código Atualização",
               "source": "Fonte: Elaborado pelos autores (2026)",
@@ -11675,7 +11393,9 @@
               "sourcePage": 102
             },
             {
-              "type": "figure",
+              "type": "code",
+              "code": "{\n  \"message\": \"Entrada registrada com sucesso\",\n  \"ins_id\": 51,\n  \"ins_quantidade\": 46,\n  \"ins_reservado\": 0,\n  \"ins_disponivel\": 46\n}",
+              "language": "json",
               "image": "/imagens/figuras/img-0085-x646.png",
               "caption": "Figura 81 - Código de Sucesso",
               "source": "Fonte: Elaborado pelos autores (2026)",
@@ -11689,7 +11409,9 @@
               "sourcePage": 102
             },
             {
-              "type": "figure",
+              "type": "code",
+              "code": "{\n  \"message\": \"Insumo não encontrado\"\n}",
+              "language": "json",
               "image": "/imagens/figuras/img-0086-x647.png",
               "caption": "Figura 82 - Código de Erro",
               "source": "Fonte: Elaborado pelos autores (2026)",
@@ -11733,7 +11455,9 @@
               "sourcePage": 103
             },
             {
-              "type": "figure",
+              "type": "code",
+              "code": "{\n  \"error\": \"Só é possível cancelar convites ainda não usados e dentro da validade.\"\n}",
+              "language": "json",
               "image": "/imagens/figuras/img-0088-x651.png",
               "caption": "Figura 84 - Código Erro de Requisição",
               "source": "Fonte: Elaborado pelos autores (2026)",
@@ -11758,7 +11482,9 @@
               "sourcePage": 103
             },
             {
-              "type": "figure",
+              "type": "code",
+              "code": "{\n  \"message\": \"O dia voltou a ficar aberto.\"\n}",
+              "language": "json",
               "image": "/imagens/figuras/img-0089-x652.png",
               "caption": "Figura 85 - Código de Sucesso",
               "source": "Fonte: Elaborado pelos autores (2026)",
@@ -11772,7 +11498,9 @@
               "sourcePage": 104
             },
             {
-              "type": "figure",
+              "type": "code",
+              "code": "{\n  \"error\": \"Dia fechado não encontrado.\"\n}",
+              "language": "json",
               "image": "/imagens/figuras/img-0090-x655.png",
               "caption": "Figura 86 - Código Erro de Recurso Não Encontrado",
               "source": "Fonte: Elaborado pelos autores (2026)",
@@ -11797,46 +11525,41 @@
             },
             {
               "type": "paragraph",
-              "text": "A segurança do INSUMED foi considerada desde o desenvolvimento do Back-End, em razão de a plataforma manipular informações pessoais e dados sensíveis relacionados à saúde. Nesse sentido, foram adotados mecanismos de autenticação, controle de acesso e proteção das informações armazenadas e transmitidas. As senhas dos usuários são protegidas por meio do bcrypt, algoritmo de hash que impede o armazenamento das credenciais em texto puro. Para a autenticação, foi implementado o JSON Web Token (JWT), que permite identificar usuários autenticados por meio de tokens assinados e com tempo de expiração definido. O controle de acesso às funcionalidades é realizado por middlewares, responsáveis por verificar a autenticação e as permissões associadas aos diferentes perfis de usuário. Dessa maneira, cada requisição passa pelas verificações necessárias antes de acessar determinadas funcionalidades da API. Além disso, são utilizadas validações de dados no servidor e consultas parametrizadas, a fim de reduzir os riscos de ataques de SQL Injection, bem como configurações de segurança por meio do Helmet e do CORS. As informações sensíveis de configuração, como credenciais e chaves de",
+              "text": "A segurança do INSUMED foi considerada desde o desenvolvimento do Back-End, em razão de a plataforma manipular informações pessoais e dados sensíveis relacionados à saúde. Nesse sentido, foram adotados mecanismos de autenticação, controle de acesso e proteção das informações armazenadas e transmitidas. As senhas dos usuários são protegidas por meio do bcrypt, algoritmo de hash que impede o armazenamento das credenciais em texto puro. Para a autenticação, foi implementado o JSON Web Token (JWT), que permite identificar usuários autenticados por meio de tokens assinados e com tempo de expiração definido. O controle de acesso às funcionalidades é realizado por middlewares, responsáveis por verificar a autenticação e as permissões associadas aos diferentes perfis de usuário. Dessa maneira, cada requisição passa pelas verificações necessárias antes de acessar determinadas funcionalidades da API. Além disso, são utilizadas validações de dados no servidor e consultas parametrizadas, a fim de reduzir os riscos de ataques de SQL Injection, bem como configurações de segurança por meio do Helmet e do CORS. As informações sensíveis de configuração, como credenciais e chaves de acesso, são mantidas em variáveis de ambiente (.env), o que evita sua exposição direta no código-fonte e nos repositórios. Essas medidas relacionam-se aos princípios da Lei Geral de Proteção de Dados Pessoais (LGPD), Lei nº 13.709/2018, que estabelece diretrizes para o tratamento de dados pessoais. No contexto do INSUMED, tal preocupação é especialmente relevante devido à natureza das informações manipuladas pela plataforma, o que exige cuidados com a confidencialidade, a integridade e o acesso adequado aos dados.",
               "sourcePage": 104
             },
             {
               "type": "code",
-              "code": "acesso, são mantidas em variáveis de ambiente (.env), o que evita sua exposição direta no",
-              "language": "text",
-              "sourcePage": 104
-            },
-            {
-              "type": "paragraph",
-              "text": "código-fonte e nos repositórios. Essas medidas relacionam-se aos princípios da Lei Geral de Proteção de Dados Pessoais (LGPD), Lei nº 13.709/2018, que estabelece diretrizes para o tratamento de dados pessoais. No contexto do INSUMED, tal preocupação é especialmente relevante devido à natureza das informações manipuladas pela plataforma, o que exige cuidados com a confidencialidade, a integridade e o acesso adequado aos dados.",
-              "sourcePage": 104
-            },
-            {
-              "type": "figure",
               "image": "/imagens/figuras/img-0091-x658.png",
               "caption": "Figura 87 - Criptografia de Senhas",
               "source": "Fonte: Elaborado pelos autores (2026)",
               "sourcePage": 105,
               "width": 1108,
-              "height": 751
+              "height": 751,
+              "language": "javascript",
+              "code": "const regexEmail = /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/;\nconst regexCep   = /^\\d{5}-?\\d{3}$/;\nconst regexCpf   = /^\\d{3}\\.?\\d{3}\\.?\\d{3}-?\\d{2}$/;\n\nif (!cpf || !regexCpf.test(cpf)) {\n  return res.status(400).json({ erros: [\"CPF inválido\"] });\n}\n\nconst hashSenha = await bcrypt.hash(senha, 10);\nawait knex('pacientes').insert({\n  pac_nome: nome,\n  pac_senha: hashSenha,\n  ...\n});"
             },
             {
-              "type": "figure",
+              "type": "code",
               "image": "/imagens/figuras/img-0092-x659.png",
               "caption": "Figura 88 - Controle de Acesso por Middlewares",
               "source": "Fonte: Elaborado pelos autores (2026)",
               "sourcePage": 105,
               "width": 1098,
-              "height": 744
+              "height": 744,
+              "language": "javascript",
+              "code": "routes.post('/agendamentos', authorization, autorizarAdmin,\n  agendamentosControllers.criar);\n\n// autorizar.js: valida o token\nconst [scheme, token] = req.headers.authorization.split(' ');\nreq.session = jsonwebtoken.verify(token,\n  process.env.ACCESS_TOKEN_SECRET);\nnext();\n\n// autorizarAdmin.js: valida o perfil\nif (req.session?.tipo !== 'ADMIN') {\n  return res.status(403).send({\n    error: 'Acesso restrito a administradores' });\n}"
             },
             {
-              "type": "figure",
+              "type": "code",
               "image": "/imagens/figuras/img-0093-x660.png",
               "caption": "Figura 89 - Login Unificado",
               "source": "Fonte: Elaborado pelos autores (2026)",
               "sourcePage": 105,
               "width": 1096,
-              "height": 253
+              "height": 253,
+              "language": "javascript",
+              "code": "if (tipo === \"PACIENTE\")\n  navigate(\"/home\");\nelse if (tipo === \"AUTORIZADOR\")\n  navigate(\"/VerPrescricoesAprovadas\");\nelse if (tipo === \"ADMIN\")\n  navigate(\"/homeadmin\");"
             }
           ]
         },
@@ -11957,13 +11680,15 @@
               "sourcePage": 106
             },
             {
-              "type": "figure",
+              "type": "code",
               "image": "/imagens/figuras/img-0094-x663.png",
               "caption": "Figura 90 - Status 200",
               "source": "",
               "sourcePage": 106,
               "width": 683,
-              "height": 107
+              "height": 107,
+              "language": "javascript",
+              "code": "async pacientesall(req, res) {\n  try {\n    const pacientes = (await knex('pacientes')).map(semSenha);\n    return res.status(200).send(pacientes);"
             },
             {
               "type": "paragraph",
@@ -11971,13 +11696,15 @@
               "sourcePage": 107
             },
             {
-              "type": "figure",
+              "type": "code",
               "image": "/imagens/figuras/img-0095-x666.png",
               "caption": "Figura 91 - Status 201",
               "source": "Fonte: Elaborado pelos autores (2026)",
               "sourcePage": 107,
               "width": 837,
-              "height": 84
+              "height": 84,
+              "language": "javascript",
+              "code": "return res\n  .status(201)\n  .send({ message: \"Insumo criado com sucesso\", insumo: result[0] });"
             },
             {
               "type": "paragraph",
@@ -11985,13 +11712,15 @@
               "sourcePage": 107
             },
             {
-              "type": "figure",
+              "type": "code",
               "image": "/imagens/figuras/img-0096-x667.png",
               "caption": "Figura 92 - Erro 204",
               "source": "Fonte: Elaborado pelos autores (2026)",
               "sourcePage": 107,
               "width": 741,
-              "height": 77
+              "height": 77,
+              "language": "javascript",
+              "code": "await knex('convite_equipe').where('cnv_id', convite.cnv_id).update\n({ cnv_cancelado_em: knex.fn.now() });\nreturn res.status(204).end();"
             },
             {
               "type": "paragraph",
@@ -11999,13 +11728,15 @@
               "sourcePage": 107
             },
             {
-              "type": "figure",
+              "type": "code",
               "image": "/imagens/figuras/img-0097-x668.png",
               "caption": "Figura 93 - Status 400",
               "source": "Fonte: Elaborado pelos autores(2026)",
               "sourcePage": 107,
               "width": 650,
-              "height": 100
+              "height": 100,
+              "language": "javascript",
+              "code": "const erroValidacao = validadores[campo]?.();\nif (erroValidacao) {\n  return res.status(400).json({ erro: erroValidacao });\n}"
             },
             {
               "type": "paragraph",
@@ -12013,13 +11744,15 @@
               "sourcePage": 107
             },
             {
-              "type": "figure",
+              "type": "code",
               "image": "/imagens/figuras/img-0098-x669.png",
               "caption": "Figura 94 - Status 401",
               "source": "Fonte: Elaborado pelos autores (2026)",
               "sourcePage": 107,
               "width": 698,
-              "height": 208
+              "height": 208,
+              "language": "javascript",
+              "code": "async createSolicitacao(req, res) {\n  try {\n    const pac_id = req.session.id;\n\n    if (!pac_id) {\n      return res.status(401).json({ error: 'Paciente não identificado' });\n    }"
             },
             {
               "type": "paragraph",
@@ -12027,13 +11760,15 @@
               "sourcePage": 108
             },
             {
-              "type": "figure",
+              "type": "code",
               "image": "/imagens/figuras/img-0099-x672.png",
               "caption": "Figura 95 - Status 403",
               "source": "Fonte: Elaborado pelos autores (2026)",
               "sourcePage": 108,
               "width": 707,
-              "height": 152
+              "height": 152,
+              "language": "javascript",
+              "code": "async proximoAgendamento(req, res) {\n  try {\n    if (req.session.tipo !== 'PACIENTE') {\n      return res.status(403).send({ error: 'Rota exclusiva de paciente' });\n    }"
             },
             {
               "type": "paragraph",
@@ -12041,13 +11776,15 @@
               "sourcePage": 108
             },
             {
-              "type": "figure",
+              "type": "code",
               "image": "/imagens/figuras/img-0100-x673.png",
               "caption": "Figura 96 - Erro 404",
               "source": "Fonte: Elaborado pelos autores (2026)",
               "sourcePage": 108,
               "width": 721,
-              "height": 111
+              "height": 111,
+              "language": "javascript",
+              "code": "const insumo = await consulta.first();\nif (!insumo) {\n  return res.status(404).send({ message: 'Insumo não encontrado' });\n}"
             },
             {
               "type": "paragraph",
@@ -12055,13 +11792,15 @@
               "sourcePage": 108
             },
             {
-              "type": "figure",
+              "type": "code",
               "image": "/imagens/figuras/img-0101-x674.png",
               "caption": "Figura 97 - Erro 500",
               "source": "Fonte: Elaborado pelos autores(2026)",
               "sourcePage": 108,
               "width": 657,
-              "height": 103
+              "height": 103,
+              "language": "javascript",
+              "code": "} catch (error) {\n  return res.status(500).send({ message: 'Erro ao buscar pacientes' });\n}"
             }
           ]
         }

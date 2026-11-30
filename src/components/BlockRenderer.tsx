@@ -14,6 +14,60 @@ interface BlockRendererProps {
 }
 
 const URL_PATTERN = /(https?:\/\/[^\s<>"')]+|www\.[^\s<>"')]+)/g
+const JAVASCRIPT_KEYWORDS = new Set([
+  'async', 'await', 'catch', 'const', 'else', 'function', 'if', 'let', 'new', 'return', 'throw', 'try', 'var',
+])
+const JAVASCRIPT_TOKEN_PATTERN =
+  /(\/\/[^\n]*|"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|`(?:\\.|[^`\\])*`|\b(?:async|await|catch|const|else|function|if|let|new|return|throw|try|var)\b|\b\d+(?:\.\d+)?\b|[A-Za-z_$][\w$]*(?=\s*\()|===|!==|=>|==|!=|<=|>=|\?\.|&&|\|\||[{}()[\].,;:]|[=+\-*\/!<>])/g
+const JSON_TOKEN_PATTERN = /("(?:\\.|[^"\\])*"|-?\d+(?:\.\d+)?(?:[eE][+-]?\d+)?|\b(?:true|false|null)\b|[\{\}\[\],:])/g
+
+function HighlightedCode({ code, language }: { code: string; language?: string }) {
+  if (language?.toLowerCase() === 'json') {
+    const tokens = code.split(JSON_TOKEN_PATTERN)
+    return (
+      <>
+        {tokens.map((token, index) => {
+          if (!token) return null
+          let tokenClass: string | undefined
+          if (token.startsWith('"')) {
+            tokenClass = tokens[index + 1]?.trimStart().startsWith(':')
+              ? 'code-token-property'
+              : 'code-token-string'
+          } else if (/^(true|false|null)$/.test(token)) tokenClass = 'code-token-keyword'
+          else if (/^-?\d/.test(token)) tokenClass = 'code-token-number'
+          else if (['{', '}', '[', ']', ',', ':'].includes(token)) tokenClass = 'code-token-operator'
+          return tokenClass
+            ? <span key={index} className={tokenClass}>{token}</span>
+            : <span key={index}>{token}</span>
+        })}
+      </>
+    )
+  }
+
+  if (!['js', 'javascript', 'ts', 'typescript'].includes(language?.toLowerCase() ?? '')) {
+    return <>{code}</>
+  }
+
+  return (
+    <>
+      {code.split(JAVASCRIPT_TOKEN_PATTERN).map((token, index) => {
+        if (!token) return null
+        let tokenClass: string | undefined
+        if (token.startsWith('//')) tokenClass = 'code-token-comment'
+        else if (/^(["'`])/.test(token)) tokenClass = 'code-token-string'
+        else if (JAVASCRIPT_KEYWORDS.has(token)) tokenClass = 'code-token-keyword'
+        else if (/^\d/.test(token)) tokenClass = 'code-token-number'
+        else if (/^[A-Za-z_$][\w$]*$/.test(token)) tokenClass = 'code-token-function'
+        else if (/^(===|!==|=>|==|!=|<=|>=|\?\.|&&|\|\||[=+\-*\/!<>])$/.test(token)) {
+          tokenClass = 'code-token-operator'
+        }
+        return tokenClass
+          ? <span key={index} className={tokenClass}>{token}</span>
+          : <span key={index}>{token}</span>
+      })}
+    </>
+  )
+}
 
 function Linkified({ text }: { text: string }) {
   return (
@@ -138,7 +192,7 @@ export function BlockRenderer({
       </ul>
     )
   } else if (block.type === 'code') {
-    content = (
+    const codeCard = (
       <div className="code-card">
         <div className="code-toolbar">
           <span>{block.language || 'text'}</span>
@@ -147,9 +201,29 @@ export function BlockRenderer({
             {copied ? ' Copiado' : ' Copiar'}
           </button>
         </div>
-        <pre><code>{block.code}</code></pre>
+        <pre><code><HighlightedCode code={block.code ?? ''} language={block.language} /></code></pre>
+        {block.image && (
+          <div className="code-tools">
+            <button
+              type="button"
+              onClick={openImage}
+              aria-label={`Ver imagem original${block.caption ? `: ${block.caption}` : ''}`}
+            >
+              <Expand size={14} /> Ver imagem original
+            </button>
+          </div>
+        )}
       </div>
     )
+    content = block.image ? (
+      <figure className="figure-card figure-card--code">
+        {codeCard}
+        <figcaption>
+          {block.caption && <span>{block.caption}</span>}
+          {block.source && <small>{block.source}</small>}
+        </figcaption>
+      </figure>
+    ) : codeCard
   } else if (block.type === 'figure') {
     content = (
       <figure className="figure-card">
