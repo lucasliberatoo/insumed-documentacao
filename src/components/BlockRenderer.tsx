@@ -252,23 +252,46 @@ export function BlockRenderer({
         ? [{ image: block.image, page: block.sourcePage }]
         : []
     )
-    content = (
-      <div className="table-card">
-        {block.caption && (
-          <p className="table-caption">
-            {block.caption}
-            {block.footnoteRef && block.footnoteLink && (
-              <Link
-                className="footnote-ref"
-                to={block.footnoteLink}
-                aria-label={`Ver nota de rodapé ${block.footnoteRef}`}
-              >
-                <sup>{block.footnoteRef}</sup>
-              </Link>
-            )}
-          </p>
+    const tableCaption = block.caption && (
+      <p className="table-caption">
+        {block.caption}
+        {block.footnoteRef && block.footnoteLink && (
+          <Link
+            className="footnote-ref"
+            to={block.footnoteLink}
+            aria-label={`Ver nota de rodapé ${block.footnoteRef}`}
+          >
+            <sup>{block.footnoteRef}</sup>
+          </Link>
         )}
-        {rows.length > 0 && (
+      </p>
+    )
+    content = (
+      <div className={`table-card${block.originalOnly ? ' table-card--original' : ''}`}>
+        {!block.captionBelow && tableCaption}
+        {block.originalOnly ? (
+          <div className="table-originals">
+            {originalImages.map((original) => (
+              <figure className="table-original" key={original.image}>
+                <button
+                  type="button"
+                  className="media-button"
+                  onClick={() => openTableImage(original)}
+                  aria-label={`Ampliar tabela original da página ${original.page}`}
+                >
+                  <img
+                    src={original.image}
+                    alt={`Tabela original da página ${original.page}`}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span className="media-overlay"><Maximize2 size={18} /> Ampliar</span>
+                </button>
+                <figcaption>Página original {original.page}</figcaption>
+              </figure>
+            ))}
+          </div>
+        ) : rows.length > 0 && (
           <div className="table-scroll" tabIndex={0} role="region" aria-label={block.caption || 'Tabela'}>
             <table>
               {rows[0] && (
@@ -292,21 +315,24 @@ export function BlockRenderer({
             </table>
           </div>
         )}
-        <div className="table-tools">
-          {originalImages.map((original, index) => (
-            <button
-              key={original.image}
-              type="button"
-              onClick={() => openTableImage(original)}
-              aria-label={`Ver tabela original da página ${original.page}`}
-            >
-              <Expand size={14} />
-              {originalImages.length === 1 ? 'Ver tabela original' : `Ver original · p. ${original.page}`}
-              {index === 0 && originalImages.length > 1 && <span className="sr-only">, primeira página</span>}
-            </button>
-          ))}
-          {block.source && <small>{block.source}</small>}
-        </div>
+        {block.captionBelow && tableCaption}
+        {!block.originalOnly && (
+          <div className="table-tools">
+            {originalImages.map((original, index) => (
+              <button
+                key={original.image}
+                type="button"
+                onClick={() => openTableImage(original)}
+                aria-label={`Ver tabela original da página ${original.page}`}
+              >
+                <Expand size={14} />
+                {originalImages.length === 1 ? 'Ver tabela original' : `Ver original · p. ${original.page}`}
+                {index === 0 && originalImages.length > 1 && <span className="sr-only">, primeira página</span>}
+              </button>
+            ))}
+            {block.source && <small>{block.source}</small>}
+          </div>
+        )}
       </div>
     )
   } else if (block.type === 'caption') {

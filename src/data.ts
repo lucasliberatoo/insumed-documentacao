@@ -181,8 +181,124 @@ function restoreUserStorySection(source: Documentation): Documentation {
   }
 }
 
-export const documentation = restoreUserStorySection(
-  normalizeDatabaseTables(raw as unknown as Documentation),
+function restoreOriginalPlanningTables(source: Documentation): Documentation {
+  const chapter = source.chapters['12']
+  const useCasesIndex = chapter.sections.findIndex((section) => section.number === '12.2')
+  const storiesIndex = chapter.sections.findIndex((section) => section.number === '12.3')
+  const trackingIndex = chapter.sections.findIndex((section) => section.number === '12.4')
+  if (useCasesIndex < 0 || storiesIndex < 0 || trackingIndex < 0) {
+    throw new Error('As seções 12.2–12.4 não foram encontradas.')
+  }
+
+  const sections = chapter.sections.slice()
+  const useCases = sections[useCasesIndex]
+  const useCasePages = new Set(
+    useCases.blocks
+      .filter((block) => block.type === 'table')
+      .map((block) => block.sourcePage)
+      .filter((page): page is number => page !== undefined),
+  )
+  sections[useCasesIndex] = {
+    ...useCases,
+    blocks: useCases.blocks.flatMap((block) => {
+      if (
+        block.type === 'caption' &&
+        /^Tabela\s+\d+\s*:/i.test(block.text ?? '') &&
+        useCasePages.has(block.sourcePage ?? -1)
+      ) {
+        return []
+      }
+      if (block.type !== 'table') return [block]
+      if (!block.image || !block.sourcePage) {
+        throw new Error(`A tabela de caso de uso da página ${block.sourcePage ?? 'desconhecida'} não tem imagem original.`)
+      }
+      const image = block.sourcePage === 36
+        ? '/imagens/tabelas/tabela-p036-caso.webp'
+        : block.image
+      return [{
+        ...block,
+        image,
+        originalOnly: true,
+        originalImages: [{ image, page: block.sourcePage }],
+      }]
+    }),
+  }
+
+  const stories = sections[storiesIndex]
+  const storyPages = new Set<number>()
+  let insertedFirstStory = false
+  sections[storiesIndex] = {
+    ...stories,
+    blocks: stories.blocks.flatMap((block) => {
+      if (block.type === 'caption' && /^Exemplo\s+\d+\s*:/i.test(block.text ?? '')) {
+        const page = block.sourcePage
+        if (page && storyPages.has(page)) return []
+        if (page) storyPages.add(page)
+        if (page === 36 && !insertedFirstStory) {
+          insertedFirstStory = true
+          return [
+            block,
+            {
+              type: 'figure',
+              image: '/imagens/tabelas/tabela-p036-historia.webp',
+              caption: 'História 1 e Teste de Aceitação',
+              originalImages: [{ image: '/imagens/tabelas/tabela-p036-historia.webp', page }],
+              sourcePage: page,
+              kind: 'table-original',
+            },
+          ]
+        }
+        return [block]
+      }
+      if (block.type !== 'table') return [block]
+      if (!block.image || !block.sourcePage) {
+        throw new Error(`A tabela de história do usuário da página ${block.sourcePage ?? 'desconhecida'} não tem imagem original.`)
+      }
+      return [{
+        ...block,
+        originalOnly: true,
+        originalImages: [{ image: block.image, page: block.sourcePage }],
+      }]
+    }),
+  }
+  if (!insertedFirstStory) throw new Error('A imagem original da História 1 não foi inserida.')
+
+  const tracking = sections[trackingIndex]
+  const trackingHeading = tracking.blocks.find((block) => block.type === 'heading')
+  const trackingTable = tracking.blocks.find((block) => block.type === 'table')
+  if (!trackingHeading || !trackingTable?.image || !trackingTable.sourcePage) {
+    throw new Error('A tabela original do modelo de acompanhamento da HU não foi encontrada.')
+  }
+  const trackingImages = [
+    { image: '/imagens/tabelas/tabela-p046.webp', page: 46 },
+    { image: trackingTable.image, page: trackingTable.sourcePage },
+  ]
+  sections[trackingIndex] = {
+    ...tracking,
+    blocks: [
+      trackingHeading,
+      {
+        ...trackingTable,
+        image: trackingImages[0].image,
+        sourcePage: trackingImages[0].page,
+        originalOnly: true,
+        captionBelow: true,
+        originalImages: trackingImages,
+      },
+    ],
+  }
+
+  return {
+    ...source,
+    chapters: {
+      ...source.chapters,
+      '12': { ...chapter, sections },
+    },
+  }
+}
+
+export const documentation = restoreOriginalPlanningTables(
+  restoreUserStorySection(normalizeDatabaseTables(raw as unknown as Documentation)),
 )
 
 export const officialLinks = [
@@ -316,7 +432,7 @@ export const preservationNotes = [
   },
   {
     title: 'Figuras e tabelas',
-    detail: '121 figuras extraídas dos xrefs originais e 38 tabelas reconstruídas em HTML, com recorte fiel do PDF.',
+    detail: '121 figuras extraídas dos xrefs originais; casos de uso, histórias de usuário e acompanhamento da HU exibem as tabelas originais.',
   },
   {
     title: 'Fundos corrigidos',

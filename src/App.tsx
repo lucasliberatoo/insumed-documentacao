@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { BrowserRouter, Navigate, Outlet, Route, Routes } from 'react-router-dom'
 import {
-  ExternalLink,
   Github,
   Globe2,
   Instagram,
@@ -14,7 +13,7 @@ import { Sidebar } from './components/Sidebar'
 import { SearchOverlay } from './components/SearchOverlay'
 import { ChapterPage } from './pages/ChapterPage'
 import { HeroContext } from './heroContext'
-import { documentation, officialLinks } from './data'
+import { officialLinks } from './data'
 
 const footerIcons = {
   site: Globe2,
@@ -25,37 +24,76 @@ const footerIcons = {
   whatsapp: MessageCircle,
 }
 
+const footerSocialLinks = officialLinks.filter((link) =>
+  link.icon === 'instagram' || link.icon === 'github' || link.icon === 'youtube',
+)
+
+const footerGroups = [
+  {
+    title: 'Atendimento',
+    links: officialLinks.filter((link) => link.icon === 'whatsapp'),
+  },
+  {
+    title: 'Jurídico',
+    links: [
+      { label: 'Termos de Uso', href: 'https://insumed-navy.vercel.app/termos' },
+      { label: 'Política de Privacidade', href: 'https://insumed-navy.vercel.app/privacidade' },
+      { label: 'Segurança de Dados', href: 'https://insumed-navy.vercel.app/seguranca' },
+    ],
+  },
+  {
+    title: 'Redes sociais',
+    links: footerSocialLinks,
+  },
+]
+
 function SiteFooter() {
   return (
     <footer className="site-footer">
       <div className="footer-inner">
-        <div className="footer-brand">
-          <img src="/insumed-logo.webp" alt="INSUMED" />
-          <div>
-            <strong>{documentation.documentTitle}</strong>
-            <p>Textos, figuras, tabelas, códigos e referências preservados do PDF original.</p>
-            <small>Fonte oficial: {documentation.source}</small>
+        <div className="footer-top">
+          <div className="footer-logo-mark">
+            <img src="/insumed-footer-mark.webp" alt="INSUMED" />
+          </div>
+
+          <nav className="footer-socials" aria-label="Redes sociais do INSUMED">
+            {footerSocialLinks.map((link) => {
+              const Icon = footerIcons[link.icon]
+              return (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  aria-label={`${link.label} do INSUMED (abre em nova aba)`}
+                >
+                  <Icon size={26} aria-hidden="true" />
+                </a>
+              )
+            })}
+          </nav>
+
+          <div className="footer-groups">
+            {footerGroups.map((group) => (
+              <section className="footer-group" key={group.title}>
+                <h2>{group.title}</h2>
+                <ul>
+                  {group.links.map((link) => (
+                    <li key={link.href}>
+                      <a href={link.href} target="_blank" rel="noreferrer noopener">
+                        {link.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            ))}
           </div>
         </div>
 
-        <nav className="footer-links" aria-label="Links oficiais do INSUMED">
-          {officialLinks.map((link) => {
-            const Icon = footerIcons[link.icon]
-            return (
-              <a
-                key={link.href}
-                href={link.href}
-                target="_blank"
-                rel="noreferrer noopener"
-                aria-label={`${link.label} — abre em nova aba`}
-              >
-                <Icon size={15} aria-hidden="true" />
-                <span>{link.label}</span>
-                <ExternalLink size={12} aria-hidden="true" />
-              </a>
-            )
-          })}
-        </nav>
+        <div className="footer-wordmark" aria-hidden="true">
+          INSUMED
+        </div>
       </div>
     </footer>
   )

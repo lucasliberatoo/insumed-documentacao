@@ -19,6 +19,8 @@ export interface DocBlock {
   caption?: string
   source?: string
   image?: string
+  originalOnly?: boolean
+  captionBelow?: boolean
   originalImages?: Array<{
     image: string
     page: number
