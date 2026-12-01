@@ -9,6 +9,16 @@ export type BlockType =
   | 'source'
   | 'footnote'
 
+export interface InteractivePieChartData {
+  question: string
+  responseCount: number
+  segments: Array<{
+    label: string
+    count: number
+    color: string
+  }>
+}
+
 export interface DocBlock {
   type: BlockType
   text?: string
@@ -19,6 +29,7 @@ export interface DocBlock {
   caption?: string
   source?: string
   image?: string
+  interactiveChart?: InteractivePieChartData
   originalOnly?: boolean
   captionBelow?: boolean
   originalImages?: Array<{

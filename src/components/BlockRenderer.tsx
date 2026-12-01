@@ -2,6 +2,7 @@ import { useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowUpRight, Check, Copy, Expand, FileText, Link2, Maximize2 } from 'lucide-react'
 import { blockElementId } from '../data'
+import { InteractivePieChart } from './InteractivePieChart'
 import type { DocBlock, MediaModalState } from '../types'
 
 interface BlockRendererProps {
@@ -226,7 +227,17 @@ export function BlockRenderer({
   } else if (block.type === 'figure') {
     content = (
       <figure className="figure-card">
-        {block.image && (
+        {block.interactiveChart && (
+          <div className="figure-interactive">
+            <InteractivePieChart chart={block.interactiveChart} />
+            {block.image && (
+              <button type="button" className="figure-original-button" onClick={openImage}>
+                <Expand size={14} /> Ver gráfico original
+              </button>
+            )}
+          </div>
+        )}
+        {!block.interactiveChart && block.image && (
           <button type="button" className="media-button" onClick={openImage} aria-label="Ampliar imagem">
             <img
               src={block.image}

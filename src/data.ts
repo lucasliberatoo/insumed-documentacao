@@ -1,5 +1,13 @@
 import raw from './content/documentation.json'
-import type { Chapter, DocBlock, Documentation, InventoryItem, MediaModalState, SearchEntry } from './types'
+import type {
+  Chapter,
+  DocBlock,
+  Documentation,
+  InteractivePieChartData,
+  InventoryItem,
+  MediaModalState,
+  SearchEntry,
+} from './types'
 
 function normalizeDatabaseTables(source: Documentation): Documentation {
   const chapter = source.chapters['14']
@@ -297,8 +305,107 @@ function restoreOriginalPlanningTables(source: Documentation): Documentation {
   }
 }
 
-export const documentation = restoreOriginalPlanningTables(
-  restoreUserStorySection(normalizeDatabaseTables(raw as unknown as Documentation)),
+function removePrintedCoverFromIntroduction(source: Documentation): Documentation {
+  const chapter = source.chapters.introducao
+  if (!chapter) throw new Error('O capítulo de introdução não foi encontrado.')
+
+  const summaryIndex = chapter.sections.findIndex(
+    (section) => section.title.trim().toLocaleLowerCase('pt-BR') === 'resumo',
+  )
+  if (summaryIndex < 0) throw new Error('A seção Resumo da introdução não foi encontrada.')
+
+  const removedSections = chapter.sections.slice(0, summaryIndex)
+  const removedBlocks = removedSections.flatMap((section) => section.blocks)
+  if (removedBlocks.some((block) => block.type !== 'paragraph' || block.image)) {
+    throw new Error('O conteúdo anterior ao Resumo contém blocos inesperados.')
+  }
+
+  const sections = chapter.sections.slice(summaryIndex)
+  const remainingPages = [...new Set(
+    sections.flatMap((section) => section.blocks.map((block) => block.sourcePage))
+      .filter((page): page is number => page !== undefined),
+  )].sort((a, b) => a - b)
+  const updatedTitle = 'Resumo, Abstract e sumário'
+  const inventory = source.inventory.map((item) => item.id === 'introducao'
+    ? {
+      ...item,
+      title: updatedTitle,
+      pages: remainingPages,
+      sections: item.sections - removedSections.length,
+      paragraphs: item.paragraphs - removedBlocks.length,
+    }
+    : item)
+
+  return {
+    ...source,
+    inventory,
+    chapters: {
+      ...source.chapters,
+      introducao: { ...chapter, title: updatedTitle, sections },
+    },
+  }
+}
+
+function makeJustificationGraphsInteractive(source: Documentation): Documentation {
+  const chapter = source.chapters['2']
+  const section = chapter?.sections.find((item) => item.number === '2')
+  if (!chapter || !section) throw new Error('A seção de justificativa não foi encontrada.')
+
+  const chartData: Record<string, InteractivePieChartData> = {
+    '1': {
+      question: 'Você gostaria de poder consultar a próxima data de retirada dos materiais pela internet?',
+      responseCount: 8,
+      segments: [
+        { label: 'Sim', count: 8, color: '#3367d5' },
+        { label: 'Não', count: 0, color: '#dc3912' },
+        { label: 'Talvez', count: 0, color: '#ff9900' },
+      ],
+    },
+    '2': {
+      question: 'Você já esqueceu a data de retirada de algum material de saúde?',
+      responseCount: 8,
+      segments: [
+        { label: 'Sim, frequentemente', count: 6, color: '#3367d5' },
+        { label: 'Às vezes', count: 1, color: '#dc3912' },
+        { label: 'Raramente', count: 0, color: '#ff9900' },
+        { label: 'Nunca', count: 1, color: '#109618' },
+      ],
+    },
+  }
+
+  let chartCount = 0
+  const sections = chapter.sections.map((item) => {
+    if (item !== section) return item
+    return {
+      ...item,
+      blocks: item.blocks.map((block) => {
+        const chartNumber = block.caption?.match(/^Gráfico\s+([12])\s*:/i)?.[1]
+        if (!chartNumber) return block
+        if (block.type !== 'figure' || !block.image) {
+          throw new Error(`O Gráfico ${chartNumber} da justificativa não tem uma imagem original.`)
+        }
+        chartCount += 1
+        return { ...block, interactiveChart: chartData[chartNumber] }
+      }),
+    }
+  })
+  if (chartCount !== 2) throw new Error('Os Gráficos 1 e 2 da justificativa não foram encontrados.')
+
+  return {
+    ...source,
+    chapters: {
+      ...source.chapters,
+      '2': { ...chapter, sections },
+    },
+  }
+}
+
+export const documentation = removePrintedCoverFromIntroduction(
+  makeJustificationGraphsInteractive(
+    restoreOriginalPlanningTables(
+      restoreUserStorySection(normalizeDatabaseTables(raw as unknown as Documentation)),
+    ),
+  ),
 )
 
 export const officialLinks = [
@@ -377,6 +484,10 @@ function blockText(block: DocBlock): string {
   ]
   if (block.items) parts.push(...block.items)
   if (block.rows) parts.push(...block.rows.flat())
+  if (block.interactiveChart) {
+    parts.push(block.interactiveChart.question)
+    parts.push(...block.interactiveChart.segments.map((segment) => `${segment.label} ${segment.count}`))
+  }
   return parts.filter(Boolean).join(' ').replace(/\s+/g, ' ').trim()
 }
 

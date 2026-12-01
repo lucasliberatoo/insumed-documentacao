@@ -21,7 +21,7 @@ export function Header({ navOpen, onToggleNav, onOpenSearch }: HeaderProps) {
           <Menu size={20} />
         </button>
 
-        <NavLink to="/introducao" className="brand">
+        <NavLink to="/" className="brand">
           <img className="brand-logo" src="/insumed-logo.webp" alt="" aria-hidden="true" />
         </NavLink>
 
